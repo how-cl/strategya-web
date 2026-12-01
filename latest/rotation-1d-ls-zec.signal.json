@@ -6,20 +6,28 @@
   "strategy": {
     "file": "EVOL Rotation 1D v1.6.3 +ZEC +HYPE +TSLA +stop candidato 2026-11-11.pine",
     "preset": "Winner (v1.1) · Aggressive · short sleeve ON · +ZEC (M2, 4h) · TSLA off · fixed stop 25%",
-    "symbol": "BINANCE:BTCUSDT",
+    "symbol": "BINANCE:ZECUSDT",
     "md5": "8bccc8b550adc6e66a488a91e95e45df"
   },
-  "decision_bar_label": "2026-11-30T00:00Z",
-  "decision_close_utc": "2026-11-30T00:00:00Z",
-  "valid_until_utc": "2026-12-01T00:00:00Z",
-  "generated_at_utc": "2026-11-30T00:04:00Z",
+  "decision_bar_label": "2026-12-01T00:00Z",
+  "decision_close_utc": "2026-12-01T00:00:00Z",
+  "valid_until_utc": "2026-12-02T00:00:00Z",
+  "generated_at_utc": "2026-12-01T00:04:00Z",
   "data_as_of": {
-    "BTC": "2026-11-30"
+    "ZEC": "2026-12-01"
   },
   "cash_asset": "USDT",
-  "reference_price": null,
-  "action": "HOLD",
-  "positions": [],
+  "reference_price": 844.36,
+  "action": "BUY",
+  "positions": [
+    {
+      "asset": "ZEC",
+      "side": "long",
+      "weight": 1.0,
+      "since": "2026-12-01",
+      "entry_price": 844.36
+    }
+  ],
   "previous_positions": [],
   "last_trade": {
     "asset": "ZEC",
@@ -30,6 +38,6 @@
     "return_pct": -0.09
   },
   "status": "ok",
-  "notes": "",
-  "checksum": "sha256:dc9042929f97b6dfadb94133255d5d105db40f7c2ee70d2a215f19fd9c040bde"
+  "notes": "Pending fill: the last candle decided; the order executes at the next candle open, which in a 24/7 market is right after the decision close. entry_price = decision close (provisional).",
+  "checksum": "sha256:f0a07668639e4ffdb2b9b042797cdae9d1074ffc9b711c04740110197572fe29"
 }
