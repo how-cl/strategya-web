@@ -11,9 +11,9 @@
  "rule": "Long when the close crosses above the upper band of the Gaussian Channel (hlc3, 4 poles, period 144, multiplier 1.414); cash when it crosses back below.",
  "credit": "Gaussian Channel [DW] by DonovanWall (MPL-2.0): https://www.tradingview.com/script/WpVY7GKW-Gaussian-Channel-DW/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-01T00:05:00Z",
- "decision_bar": "2026-11-30",
- "valid_until_utc": "2026-12-02T00:45:00Z",
+ "generated_at_utc": "2026-12-02T00:05:00Z",
+ "decision_bar": "2026-12-01",
+ "valid_until_utc": "2026-12-03T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-12",
@@ -26,37 +26,37 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-05-30",
-   "until": "2026-11-30",
-   "cagr_pct": 52.3,
+   "since": "2026-06-01",
+   "until": "2026-12-01",
+   "cagr_pct": 52.6,
    "max_dd_pct": 13.5,
-   "mar": 3.87,
-   "sharpe": 1.38,
+   "mar": 3.89,
+   "sharpe": 1.39,
    "hold": {
-    "cagr_pct": -22.9,
+    "cagr_pct": -20.4,
     "max_dd_pct": 43.6,
-    "mar": -0.53,
-    "sharpe": -0.15,
-    "return_pct": -12.28
+    "mar": -0.47,
+    "sharpe": -0.1,
+    "return_pct": -10.81
    },
    "trades": 1,
    "win_rate_pct": 100.0,
-   "time_in_market_pct": 29.2,
+   "time_in_market_pct": 29.3,
    "return_pct": 23.6
   },
   "1y": {
-   "since": "2025-11-30",
-   "until": "2026-11-30",
+   "since": "2025-12-01",
+   "until": "2026-12-01",
    "cagr_pct": 18.1,
    "max_dd_pct": 13.5,
    "mar": 1.34,
    "sharpe": 0.78,
    "hold": {
-    "cagr_pct": -45.7,
+    "cagr_pct": -42.8,
     "max_dd_pct": 57.6,
-    "mar": -0.79,
-    "sharpe": -0.68,
-    "return_pct": -45.63
+    "mar": -0.74,
+    "sharpe": -0.6,
+    "return_pct": -42.77
    },
    "trades": 3,
    "win_rate_pct": 33.3,
@@ -64,37 +64,37 @@
    "return_pct": 18.09
   },
   "2y": {
-   "since": "2024-11-30",
-   "until": "2026-11-30",
-   "cagr_pct": -27.3,
+   "since": "2024-12-01",
+   "until": "2026-12-01",
+   "cagr_pct": -27.1,
    "max_dd_pct": 57.3,
-   "mar": -0.48,
+   "mar": -0.47,
    "sharpe": -0.78,
    "hold": {
-    "cagr_pct": -44.8,
+    "cagr_pct": -44.7,
     "max_dd_pct": 76.3,
     "mar": -0.59,
     "sharpe": -0.41,
-    "return_pct": -69.46
+    "return_pct": -69.39
    },
    "trades": 15,
    "win_rate_pct": 6.7,
-   "time_in_market_pct": 24.9,
-   "return_pct": -47.06
+   "time_in_market_pct": 24.8,
+   "return_pct": -46.88
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-11-30",
-   "cagr_pct": 32.9,
+   "until": "2026-12-01",
+   "cagr_pct": 32.8,
    "max_dd_pct": 64.8,
    "mar": 0.51,
    "sharpe": 0.78,
    "hold": {
-    "cagr_pct": 66.0,
+    "cagr_pct": 65.9,
     "max_dd_pct": 76.3,
-    "mar": 0.87,
+    "mar": 0.86,
     "sharpe": 1.01,
-    "return_pct": 626.43
+    "return_pct": 625.63
    },
    "trades": 33,
    "win_rate_pct": 21.2,
@@ -103,7 +103,7 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-11-30",
+   "until": "2026-12-01",
    "cagr_pct": 18.4,
    "max_dd_pct": 64.8,
    "mar": 0.28,
@@ -113,7 +113,7 @@
     "max_dd_pct": 94.6,
     "mar": -0.18,
     "sharpe": 0.26,
-    "return_pct": -59.47
+    "return_pct": -59.52
    },
    "trades": 36,
    "win_rate_pct": 19.4,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-11-30",
-   "cagr_pct": 109.1,
+   "until": "2026-12-01",
+   "cagr_pct": 109.0,
    "max_dd_pct": 64.8,
    "mar": 1.68,
    "sharpe": 1.38,
    "hold": {
-    "cagr_pct": 63.3,
+    "cagr_pct": 63.2,
     "max_dd_pct": 96.3,
     "mar": 0.66,
     "sharpe": 0.99,
-    "return_pct": 2100.09
+    "return_pct": 2097.67
    },
    "trades": 43,
    "win_rate_pct": 20.9,

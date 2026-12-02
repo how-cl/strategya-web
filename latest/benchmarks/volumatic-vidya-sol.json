@@ -11,9 +11,9 @@
  "rule": "Long when the close crosses above the upper band of Volumatic VIDYA (VIDYA 10, momentum 20, bands at 2 \u00d7 ATR 200); cash when it crosses below the lower band. Volume is only drawn, it does not change the signal.",
  "credit": "Volumatic Variable Index Dynamic Average by BigBeluga (CC BY-NC-SA 4.0): https://www.tradingview.com/script/llhVjhA5-Volumatic-Variable-Index-Dynamic-Average-BigBeluga/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-01T00:05:00Z",
- "decision_bar": "2026-11-30",
- "valid_until_utc": "2026-12-02T00:45:00Z",
+ "generated_at_utc": "2026-12-02T00:05:00Z",
+ "decision_bar": "2026-12-01",
+ "valid_until_utc": "2026-12-03T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-29",
@@ -26,37 +26,37 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-05-30",
-   "until": "2026-11-30",
-   "cagr_pct": 18.5,
+   "since": "2026-06-01",
+   "until": "2026-12-01",
+   "cagr_pct": 18.6,
    "max_dd_pct": 21.8,
    "mar": 0.85,
-   "sharpe": 0.64,
+   "sharpe": 0.65,
    "hold": {
-    "cagr_pct": -22.9,
+    "cagr_pct": -20.4,
     "max_dd_pct": 43.6,
-    "mar": -0.53,
-    "sharpe": -0.15,
-    "return_pct": -12.28
+    "mar": -0.47,
+    "sharpe": -0.1,
+    "return_pct": -10.81
    },
    "trades": 1,
    "win_rate_pct": 100.0,
-   "time_in_market_pct": 37.8,
+   "time_in_market_pct": 38.0,
    "return_pct": 8.91
   },
   "1y": {
-   "since": "2025-11-30",
-   "until": "2026-11-30",
+   "since": "2025-12-01",
+   "until": "2026-12-01",
    "cagr_pct": 8.9,
    "max_dd_pct": 21.8,
    "mar": 0.41,
    "sharpe": 0.46,
    "hold": {
-    "cagr_pct": -45.7,
+    "cagr_pct": -42.8,
     "max_dd_pct": 57.6,
-    "mar": -0.79,
-    "sharpe": -0.68,
-    "return_pct": -45.63
+    "mar": -0.74,
+    "sharpe": -0.6,
+    "return_pct": -42.77
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -64,37 +64,37 @@
    "return_pct": 8.91
   },
   "2y": {
-   "since": "2024-11-30",
-   "until": "2026-11-30",
-   "cagr_pct": -25.5,
+   "since": "2024-12-01",
+   "until": "2026-12-01",
+   "cagr_pct": -25.4,
    "max_dd_pct": 57.2,
-   "mar": -0.45,
+   "mar": -0.44,
    "sharpe": -0.52,
    "hold": {
-    "cagr_pct": -44.8,
+    "cagr_pct": -44.7,
     "max_dd_pct": 76.3,
     "mar": -0.59,
     "sharpe": -0.41,
-    "return_pct": -69.46
+    "return_pct": -69.39
    },
    "trades": 4,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 32.3,
-   "return_pct": -44.53
+   "time_in_market_pct": 32.1,
+   "return_pct": -44.35
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-11-30",
-   "cagr_pct": 11.8,
+   "until": "2026-12-01",
+   "cagr_pct": 11.7,
    "max_dd_pct": 68.4,
    "mar": 0.17,
    "sharpe": 0.48,
    "hold": {
-    "cagr_pct": 66.0,
+    "cagr_pct": 65.9,
     "max_dd_pct": 76.3,
-    "mar": 0.87,
+    "mar": 0.86,
     "sharpe": 1.01,
-    "return_pct": 626.43
+    "return_pct": 625.63
    },
    "trades": 10,
    "win_rate_pct": 50.0,
@@ -103,7 +103,7 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-11-30",
+   "until": "2026-12-01",
    "cagr_pct": 1.6,
    "max_dd_pct": 74.9,
    "mar": 0.02,
@@ -113,7 +113,7 @@
     "max_dd_pct": 94.6,
     "mar": -0.18,
     "sharpe": 0.26,
-    "return_pct": -59.47
+    "return_pct": -59.52
    },
    "trades": 11,
    "win_rate_pct": 45.5,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-11-30",
+   "until": "2026-12-01",
    "cagr_pct": 32.8,
    "max_dd_pct": 82.5,
    "mar": 0.4,
    "sharpe": 0.76,
    "hold": {
-    "cagr_pct": 63.3,
+    "cagr_pct": 63.2,
     "max_dd_pct": 96.3,
     "mar": 0.66,
     "sharpe": 0.99,
-    "return_pct": 2100.09
+    "return_pct": 2097.67
    },
    "trades": 16,
    "win_rate_pct": 50.0,
