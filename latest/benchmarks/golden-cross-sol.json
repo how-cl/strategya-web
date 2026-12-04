@@ -11,141 +11,141 @@
  "rule": "Long when the 50-day SMA crosses above the 200-day SMA; cash when it crosses below.",
  "credit": "Classic moving-average crossover (public domain)",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-03T00:05:00Z",
- "decision_bar": "2026-12-02",
- "valid_until_utc": "2026-12-04T00:45:00Z",
+ "generated_at_utc": "2026-12-04T00:06:00Z",
+ "decision_bar": "2026-12-03",
+ "valid_until_utc": "2026-12-05T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-02",
-  "action": "SELL at next open"
+  "action": "STAY IN CASH"
  },
  "last_trade": {
-  "entry_date": "2025-08-06",
-  "exit_date": "2025-11-23",
-  "return_pct": -22.42
+  "entry_date": "2026-09-03",
+  "exit_date": "2026-12-03",
+  "return_pct": -29.92
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-02",
-   "until": "2026-12-02",
-   "cagr_pct": -50.7,
+   "since": "2026-06-03",
+   "until": "2026-12-03",
+   "cagr_pct": -50.8,
    "max_dd_pct": 43.6,
    "mar": -1.16,
-   "sharpe": -1.56,
+   "sharpe": -1.57,
    "hold": {
-    "cagr_pct": -9.7,
-    "max_dd_pct": 43.6,
-    "mar": -0.22,
-    "sharpe": 0.11,
-    "return_pct": -4.96
-   },
-   "trades": 0,
-   "win_rate_pct": null,
-   "time_in_market_pct": 49.5,
-   "return_pct": -29.83
-  },
-  "1y": {
-   "since": "2025-12-02",
-   "until": "2026-12-02",
-   "cagr_pct": -29.8,
-   "max_dd_pct": 43.6,
-   "mar": -0.68,
-   "sharpe": -1.11,
-   "hold": {
-    "cagr_pct": -49.2,
-    "max_dd_pct": 57.6,
-    "mar": -0.85,
-    "sharpe": -0.81,
-    "return_pct": -49.13
-   },
-   "trades": 0,
-   "win_rate_pct": null,
-   "time_in_market_pct": 24.9,
-   "return_pct": -29.83
-  },
-  "2y": {
-   "since": "2024-12-02",
-   "until": "2026-12-02",
-   "cagr_pct": -45.5,
-   "max_dd_pct": 75.0,
-   "mar": -0.61,
-   "sharpe": -0.83,
-   "hold": {
-    "cagr_pct": -44.1,
-    "max_dd_pct": 76.3,
-    "mar": -0.58,
-    "sharpe": -0.39,
-    "return_pct": -68.74
+    "cagr_pct": -7.8,
+    "max_dd_pct": 43.7,
+    "mar": -0.18,
+    "sharpe": 0.14,
+    "return_pct": -3.98
    },
    "trades": 1,
    "win_rate_pct": 0.0,
-   "time_in_market_pct": 41.3,
-   "return_pct": -70.27
+   "time_in_market_pct": 49.5,
+   "return_pct": -29.89
+  },
+  "1y": {
+   "since": "2025-12-03",
+   "until": "2026-12-03",
+   "cagr_pct": -29.9,
+   "max_dd_pct": 43.6,
+   "mar": -0.69,
+   "sharpe": -1.11,
+   "hold": {
+    "cagr_pct": -52.5,
+    "max_dd_pct": 57.6,
+    "mar": -0.91,
+    "sharpe": -0.92,
+    "return_pct": -52.47
+   },
+   "trades": 1,
+   "win_rate_pct": 0.0,
+   "time_in_market_pct": 24.9,
+   "return_pct": -29.89
+  },
+  "2y": {
+   "since": "2024-12-03",
+   "until": "2026-12-03",
+   "cagr_pct": -46.5,
+   "max_dd_pct": 75.0,
+   "mar": -0.62,
+   "sharpe": -0.86,
+   "hold": {
+    "cagr_pct": -45.8,
+    "max_dd_pct": 76.3,
+    "mar": -0.6,
+    "sharpe": -0.44,
+    "return_pct": -70.61
+   },
+   "trades": 2,
+   "win_rate_pct": 0.0,
+   "time_in_market_pct": 41.2,
+   "return_pct": -71.33
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-02",
+   "until": "2026-12-03",
    "cagr_pct": -3.6,
    "max_dd_pct": 77.5,
    "mar": -0.05,
    "sharpe": 0.26,
    "hold": {
-    "cagr_pct": 64.7,
+    "cagr_pct": 63.6,
     "max_dd_pct": 76.3,
-    "mar": 0.85,
-    "sharpe": 1.01,
-    "return_pct": 606.21
+    "mar": 0.83,
+    "sharpe": 1.0,
+    "return_pct": 588.29
    },
-   "trades": 5,
-   "win_rate_pct": 20.0,
+   "trades": 6,
+   "win_rate_pct": 16.7,
    "time_in_market_pct": 53.7,
-   "return_pct": -13.24
+   "return_pct": -13.32
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-02",
-   "cagr_pct": -2.8,
+   "until": "2026-12-03",
+   "cagr_pct": -2.9,
    "max_dd_pct": 77.5,
    "mar": -0.04,
    "sharpe": 0.23,
    "hold": {
-    "cagr_pct": -17.3,
+    "cagr_pct": -17.7,
     "max_dd_pct": 94.6,
-    "mar": -0.18,
-    "sharpe": 0.26,
-    "return_pct": -60.6
+    "mar": -0.19,
+    "sharpe": 0.25,
+    "return_pct": -61.6
    },
-   "trades": 5,
-   "win_rate_pct": 20.0,
+   "trades": 6,
+   "win_rate_pct": 16.7,
    "time_in_market_pct": 42.8,
-   "return_pct": -13.24
+   "return_pct": -13.32
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-02",
+   "until": "2026-12-03",
    "cagr_pct": -2.2,
    "max_dd_pct": 77.5,
    "mar": -0.03,
    "sharpe": 0.21,
    "hold": {
-    "cagr_pct": 62.5,
+    "cagr_pct": 61.8,
     "max_dd_pct": 96.3,
-    "mar": 0.65,
+    "mar": 0.64,
     "sharpe": 0.99,
-    "return_pct": 2038.85
+    "return_pct": 1984.58
    },
-   "trades": 5,
-   "win_rate_pct": 20.0,
-   "time_in_market_pct": 33.4,
-   "return_pct": -13.24
+   "trades": 6,
+   "win_rate_pct": 16.7,
+   "time_in_market_pct": 33.3,
+   "return_pct": -13.32
   }
  },
  "history": {
   "facts": {
-   "closed_trades": 5,
+   "closed_trades": 6,
    "winning_trades": 1,
-   "win_rate_pct": 20.0,
-   "avg_trade_days": 135.6,
+   "win_rate_pct": 16.7,
+   "avg_trade_days": 128.2,
    "best_trade": {
     "entry_date": "2023-10-23",
     "exit_date": "2024-09-07",
@@ -156,8 +156,8 @@
     "exit_date": "2023-06-20",
     "return_pct": -36.63
    },
-   "max_losing_streak": 2,
-   "return_without_top3_pct": null,
+   "max_losing_streak": 3,
+   "return_without_top3_pct": -69.5,
    "years": [
     {
      "year": 2021,
@@ -194,8 +194,8 @@
    "worst_year_vs_hold": 2021
   },
   "text": {
-   "en": "Since 2020 this rule closed 5 trades and won 1 (20%). A trade lasts about 4 months on average. Its best trade was +330% (October 2023 to September 2024) and its worst \u221237% (April 2023 to June 2023). It spent all of 2022 in cash, while buying and holding Solana returned \u221294%. It spent all of 2021 in cash, while buying and holding Solana returned +11,178%. The slowest rule on the table: it trades very little and arrives late to both rallies and falls.",
-   "es": "Desde 2020 esta regla cerr\u00f3 5 operaciones y gan\u00f3 en 1 (20\u00a0%). Una operaci\u00f3n dura en promedio unos 4 meses. La mejor fue +330\u00a0% (octubre de 2023 a septiembre de 2024) y la peor \u221237\u00a0% (abril de 2023 a junio de 2023). Pas\u00f3 todo 2022 en caja, mientras comprar y mantener Solana rindi\u00f3 \u221294\u00a0%. Pas\u00f3 todo 2021 en caja, mientras comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Es la regla m\u00e1s lenta de la tabla: opera muy poco y llega tarde tanto a las subidas como a las ca\u00eddas."
+   "en": "Since 2020 this rule closed 6 trades and won 1 (17%). A trade lasts about 4 months on average. Its best trade was +330% (October 2023 to September 2024) and its worst \u221237% (April 2023 to June 2023). Without its three best trades, the other 3 together lose 70%. Its worst streak was 3 losses in a row. It spent all of 2022 in cash, while buying and holding Solana returned \u221294%. It spent all of 2021 in cash, while buying and holding Solana returned +11,178%. The slowest rule on the table: it trades very little and arrives late to both rallies and falls.",
+   "es": "Desde 2020 esta regla cerr\u00f3 6 operaciones y gan\u00f3 en 1 (17\u00a0%). Una operaci\u00f3n dura en promedio unos 4 meses. La mejor fue +330\u00a0% (octubre de 2023 a septiembre de 2024) y la peor \u221237\u00a0% (abril de 2023 a junio de 2023). Sin sus tres mejores operaciones, las otras 3 juntas pierden 70\u00a0%. Su peor racha fue de 3 p\u00e9rdidas seguidas. Pas\u00f3 todo 2022 en caja, mientras comprar y mantener Solana rindi\u00f3 \u221294\u00a0%. Pas\u00f3 todo 2021 en caja, mientras comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Es la regla m\u00e1s lenta de la tabla: opera muy poco y llega tarde tanto a las subidas como a las ca\u00eddas."
   }
  },
  "validation": {
