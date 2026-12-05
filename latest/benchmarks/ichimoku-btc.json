@@ -11,9 +11,9 @@
  "rule": "Long when price closes above the cloud and Tenkan is above Kijun (9, 26, 52); cash when price closes below the cloud.",
  "credit": "Classic Ichimoku Kinko Hyo, 9 / 26 / 52, displacement 26",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-04T00:06:00Z",
- "decision_bar": "2026-12-03",
- "valid_until_utc": "2026-12-05T00:45:00Z",
+ "generated_at_utc": "2026-12-05T00:05:00Z",
+ "decision_bar": "2026-12-04",
+ "valid_until_utc": "2026-12-06T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-11-05",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-03",
-   "until": "2026-12-03",
+   "since": "2026-06-04",
+   "until": "2026-12-04",
    "cagr_pct": 19.9,
    "max_dd_pct": 12.2,
    "mar": 1.63,
    "sharpe": 0.81,
    "hold": {
-    "cagr_pct": -32.0,
-    "max_dd_pct": 39.0,
-    "mar": -0.82,
-    "sharpe": -0.73,
-    "return_pct": -17.6
+    "cagr_pct": -49.2,
+    "max_dd_pct": 47.5,
+    "mar": -1.04,
+    "sharpe": -1.25,
+    "return_pct": -28.78
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -45,18 +45,18 @@
    "return_pct": 9.52
   },
   "1y": {
-   "since": "2025-12-03",
-   "until": "2026-12-03",
+   "since": "2025-12-04",
+   "until": "2026-12-04",
    "cagr_pct": -4.0,
    "max_dd_pct": 12.5,
    "mar": -0.32,
    "sharpe": -0.07,
    "hold": {
-    "cagr_pct": -43.5,
-    "max_dd_pct": 45.5,
-    "mar": -0.96,
-    "sharpe": -1.05,
-    "return_pct": -43.43
+    "cagr_pct": -50.6,
+    "max_dd_pct": 53.1,
+    "mar": -0.95,
+    "sharpe": -1.27,
+    "return_pct": -50.59
    },
    "trades": 3,
    "win_rate_pct": 33.3,
@@ -64,56 +64,56 @@
    "return_pct": -3.96
   },
   "2y": {
-   "since": "2024-12-03",
-   "until": "2026-12-03",
-   "cagr_pct": 0.3,
+   "since": "2024-12-04",
+   "until": "2026-12-04",
+   "cagr_pct": -1.1,
    "max_dd_pct": 31.7,
-   "mar": 0.01,
-   "sharpe": 0.14,
+   "mar": -0.03,
+   "sharpe": 0.08,
    "hold": {
-    "cagr_pct": -25.8,
-    "max_dd_pct": 57.6,
-    "mar": -0.45,
-    "sharpe": -0.46,
-    "return_pct": -44.86
+    "cagr_pct": -32.1,
+    "max_dd_pct": 63.5,
+    "mar": -0.51,
+    "sharpe": -0.64,
+    "return_pct": -53.85
    },
    "trades": 6,
    "win_rate_pct": 33.3,
-   "time_in_market_pct": 45.3,
-   "return_pct": 0.66
+   "time_in_market_pct": 45.1,
+   "return_pct": -2.13
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-03",
+   "until": "2026-12-04",
    "cagr_pct": 21.8,
    "max_dd_pct": 34.6,
    "mar": 0.63,
    "sharpe": 0.76,
    "hold": {
-    "cagr_pct": 34.3,
-    "max_dd_pct": 57.6,
-    "mar": 0.6,
-    "sharpe": 0.87,
-    "return_pct": 218.07
+    "cagr_pct": 29.3,
+    "max_dd_pct": 63.5,
+    "mar": 0.46,
+    "sharpe": 0.78,
+    "return_pct": 173.82
    },
    "trades": 14,
    "win_rate_pct": 42.9,
-   "time_in_market_pct": 58.3,
+   "time_in_market_pct": 58.2,
    "return_pct": 116.56
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-03",
+   "until": "2026-12-04",
    "cagr_pct": 12.6,
    "max_dd_pct": 37.3,
    "mar": 0.34,
    "sharpe": 0.54,
    "hold": {
-    "cagr_pct": 2.1,
+    "cagr_pct": -1.0,
     "max_dd_pct": 66.9,
-    "mar": 0.03,
-    "sharpe": 0.29,
-    "return_pct": 10.75
+    "mar": -0.01,
+    "sharpe": 0.24,
+    "return_pct": -4.66
    },
    "trades": 16,
    "win_rate_pct": 37.5,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-03",
+   "until": "2026-12-04",
    "cagr_pct": 34.0,
    "max_dd_pct": 51.1,
    "mar": 0.67,
    "sharpe": 0.91,
    "hold": {
-    "cagr_pct": 16.7,
+    "cagr_pct": 14.7,
     "max_dd_pct": 81.2,
-    "mar": 0.21,
-    "sharpe": 0.57,
-    "return_pct": 295.02
+    "mar": 0.18,
+    "sharpe": 0.54,
+    "return_pct": 240.06
    },
    "trades": 28,
    "win_rate_pct": 39.3,
