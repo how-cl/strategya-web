@@ -11,9 +11,9 @@
  "rule": "Long on the AlphaTrend BUY signal (multiplier 1, period 14, MFI); cash on its SELL signal.",
  "credit": "AlphaTrend by KivancOzbilgic, open source on TradingView: https://www.tradingview.com/script/o50NYLAZ-AlphaTrend/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-05T00:05:00Z",
- "decision_bar": "2026-12-04",
- "valid_until_utc": "2026-12-06T00:45:00Z",
+ "generated_at_utc": "2026-12-06T00:05:00Z",
+ "decision_bar": "2026-12-05",
+ "valid_until_utc": "2026-12-07T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-13",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-04",
-   "until": "2026-12-04",
+   "since": "2026-06-05",
+   "until": "2026-12-05",
    "cagr_pct": 23.2,
    "max_dd_pct": 13.4,
    "mar": 1.73,
    "sharpe": 0.74,
    "hold": {
-    "cagr_pct": -30.0,
-    "max_dd_pct": 52.8,
-    "mar": -0.57,
-    "sharpe": -0.27,
-    "return_pct": -16.36
+    "cagr_pct": -20.8,
+    "max_dd_pct": 53.6,
+    "mar": -0.39,
+    "sharpe": -0.08,
+    "return_pct": -11.02
    },
    "trades": 2,
    "win_rate_pct": 50.0,
@@ -45,18 +45,18 @@
    "return_pct": 11.03
   },
   "1y": {
-   "since": "2025-12-04",
-   "until": "2026-12-04",
+   "since": "2025-12-05",
+   "until": "2026-12-05",
    "cagr_pct": -27.8,
    "max_dd_pct": 43.6,
    "mar": -0.64,
    "sharpe": -0.86,
    "hold": {
-    "cagr_pct": -58.6,
-    "max_dd_pct": 60.7,
-    "mar": -0.96,
-    "sharpe": -1.09,
-    "return_pct": -58.56
+    "cagr_pct": -57.5,
+    "max_dd_pct": 61.4,
+    "mar": -0.94,
+    "sharpe": -1.05,
+    "return_pct": -57.51
    },
    "trades": 5,
    "win_rate_pct": 20.0,
@@ -64,37 +64,37 @@
    "return_pct": -27.77
   },
   "2y": {
-   "since": "2024-12-04",
-   "until": "2026-12-04",
-   "cagr_pct": -33.4,
+   "since": "2024-12-05",
+   "until": "2026-12-05",
+   "cagr_pct": -34.3,
    "max_dd_pct": 64.9,
-   "mar": -0.51,
-   "sharpe": -0.83,
+   "mar": -0.53,
+   "sharpe": -0.87,
    "hold": {
-    "cagr_pct": -49.9,
-    "max_dd_pct": 78.0,
-    "mar": -0.64,
-    "sharpe": -0.52,
-    "return_pct": -74.86
+    "cagr_pct": -51.0,
+    "max_dd_pct": 78.4,
+    "mar": -0.65,
+    "sharpe": -0.55,
+    "return_pct": -75.99
    },
    "trades": 9,
    "win_rate_pct": 22.2,
-   "time_in_market_pct": 35.8,
-   "return_pct": -55.58
+   "time_in_market_pct": 35.7,
+   "return_pct": -56.84
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-04",
+   "until": "2026-12-05",
    "cagr_pct": 40.4,
    "max_dd_pct": 70.8,
    "mar": 0.57,
    "sharpe": 0.85,
    "hold": {
-    "cagr_pct": 56.3,
-    "max_dd_pct": 78.0,
-    "mar": 0.72,
+    "cagr_pct": 55.6,
+    "max_dd_pct": 78.4,
+    "mar": 0.71,
     "sharpe": 0.94,
-    "return_pct": 476.68
+    "return_pct": 466.87
    },
    "trades": 17,
    "win_rate_pct": 41.2,
@@ -103,17 +103,17 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-04",
+   "until": "2026-12-05",
    "cagr_pct": 6.1,
    "max_dd_pct": 75.2,
    "mar": 0.08,
    "sharpe": 0.41,
    "hold": {
-    "cagr_pct": -20.6,
+    "cagr_pct": -20.8,
     "max_dd_pct": 94.6,
     "mar": -0.22,
-    "sharpe": 0.22,
-    "return_pct": -67.83
+    "sharpe": 0.21,
+    "return_pct": -68.37
    },
    "trades": 20,
    "win_rate_pct": 40.0,
@@ -122,21 +122,21 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-04",
-   "cagr_pct": 102.9,
+   "until": "2026-12-05",
+   "cagr_pct": 102.8,
    "max_dd_pct": 75.2,
    "mar": 1.37,
    "sharpe": 1.27,
    "hold": {
-    "cagr_pct": 57.3,
+    "cagr_pct": 56.9,
     "max_dd_pct": 96.3,
-    "mar": 0.6,
+    "mar": 0.59,
     "sharpe": 0.96,
-    "return_pct": 1646.55
+    "return_pct": 1616.84
    },
    "trades": 22,
    "win_rate_pct": 45.5,
-   "time_in_market_pct": 45.0,
+   "time_in_market_pct": 44.9,
    "return_pct": 8597.38
   }
  },
