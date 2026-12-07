@@ -1,6 +1,6 @@
 {
   "schema": "strategya.catalog/0.5",
-  "generated_at_utc": "2026-12-06T12:03:00Z",
+  "generated_at_utc": "2026-12-07T00:06:00Z",
   "base_url": "https://how-cl.github.io/strategya-web/latest/",
   "disclaimer": "All figures are simulated backtest, not real performance.",
   "products": [
@@ -21,16 +21,16 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/btc-1d.series.json",
       "summary": {
         "multiplier": 4.537751737453351,
-        "cagr_pct": 52.4,
+        "cagr_pct": 52.3,
         "max_dd_pct": 13.2,
         "mar": 3.97,
         "sharpe": 1.7,
         "hold": {
-          "multiplier": 1.484133967428003,
-          "cagr_pct": 11.6,
+          "multiplier": 1.599548131754252,
+          "cagr_pct": 14.0,
           "max_dd_pct": 65.4,
-          "mar": 0.18,
-          "sharpe": 0.47
+          "mar": 0.21,
+          "sharpe": 0.51
         },
         "trades": 12,
         "win_rate_pct": 66.7,
@@ -52,109 +52,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.1781443947745323,
           "cagr_pct": 38.7,
           "max_dd_pct": 6.9,
           "mar": 5.59,
           "sharpe": 1.54,
           "hold": {
-            "multiplier": 0.705555201602713,
-            "cagr_pct": -50.1,
+            "multiplier": 0.7625692662613316,
+            "cagr_pct": -41.8,
             "max_dd_pct": 50.3,
-            "mar": -1.0,
-            "sharpe": -1.29
+            "mar": -0.83,
+            "sharpe": -0.91
           },
           "trades": 1,
           "win_rate_pct": 100.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.2587970591801847,
           "cagr_pct": 25.9,
           "max_dd_pct": 6.9,
           "mar": 3.74,
           "sharpe": 1.27,
           "hold": {
-            "multiplier": 0.4822421438521689,
-            "cagr_pct": -51.8,
+            "multiplier": 0.5202869802914246,
+            "cagr_pct": -48.0,
             "max_dd_pct": 55.6,
-            "mar": -0.93,
-            "sharpe": -1.32
+            "mar": -0.86,
+            "sharpe": -1.13
           },
           "trades": 2,
           "win_rate_pct": 100.0
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
+          "since": "2024-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.4653121185998317,
           "cagr_pct": 21.1,
           "max_dd_pct": 10.0,
           "mar": 2.1,
           "sharpe": 1.12,
           "hold": {
-            "multiplier": 0.44435948273274406,
-            "cagr_pct": -33.4,
+            "multiplier": 0.46549377366382716,
+            "cagr_pct": -31.8,
             "max_dd_pct": 65.4,
-            "mar": -0.51,
-            "sharpe": -0.68
+            "mar": -0.49,
+            "sharpe": -0.62
           },
           "trades": 5,
           "win_rate_pct": 80.0
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 6.762517656378842,
           "cagr_pct": 62.7,
           "max_dd_pct": 17.5,
           "mar": 3.59,
           "sharpe": 1.89,
           "hold": {
-            "multiplier": 2.592487098861089,
-            "cagr_pct": 27.5,
+            "multiplier": 2.79409270765944,
+            "cagr_pct": 29.9,
             "max_dd_pct": 65.4,
-            "mar": 0.42,
-            "sharpe": 0.75
+            "mar": 0.46,
+            "sharpe": 0.79
           },
           "trades": 14,
           "win_rate_pct": 71.4
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 6.337438351767006,
           "cagr_pct": 45.5,
           "max_dd_pct": 17.5,
-          "mar": 2.61,
+          "mar": 2.6,
           "sharpe": 1.63,
           "hold": {
-            "multiplier": 0.9026889747321241,
-            "cagr_pct": -2.1,
+            "multiplier": 0.972886878662438,
+            "cagr_pct": -0.6,
             "max_dd_pct": 66.9,
-            "mar": -0.03,
-            "sharpe": 0.21
+            "mar": -0.01,
+            "sharpe": 0.24
           },
           "trades": 16,
           "win_rate_pct": 62.5
         },
         "full": {
           "since": "2018-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 54.29125,
           "cagr_pct": 56.4,
           "max_dd_pct": 28.8,
           "mar": 1.96,
           "sharpe": 1.62,
           "hold": {
-            "multiplier": 3.219634529147982,
-            "cagr_pct": 14.0,
+            "multiplier": 3.470010463378176,
+            "cagr_pct": 15.0,
             "max_dd_pct": 81.2,
-            "mar": 0.17,
-            "sharpe": 0.53
+            "mar": 0.18,
+            "sharpe": 0.54
           },
           "trades": 30,
           "win_rate_pct": 53.3
@@ -178,16 +178,16 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/btc-1d-ls.series.json",
       "summary": {
         "multiplier": 5.89714439978403,
-        "cagr_pct": 63.9,
+        "cagr_pct": 63.8,
         "max_dd_pct": 13.2,
-        "mar": 4.85,
+        "mar": 4.84,
         "sharpe": 1.82,
         "hold": {
-          "multiplier": 1.484133967428003,
-          "cagr_pct": 11.6,
+          "multiplier": 1.599548131754252,
+          "cagr_pct": 14.0,
           "max_dd_pct": 65.4,
-          "mar": 0.18,
-          "sharpe": 0.47
+          "mar": 0.21,
+          "sharpe": 0.51
         },
         "trades": 14,
         "win_rate_pct": 71.4,
@@ -209,109 +209,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 1.0732136306466826,
-          "cagr_pct": 15.1,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 1.071232997631397,
+          "cagr_pct": 14.7,
           "max_dd_pct": 11.2,
-          "mar": 1.35,
-          "sharpe": 0.65,
+          "mar": 1.31,
+          "sharpe": 0.64,
           "hold": {
-            "multiplier": 0.705555201602713,
-            "cagr_pct": -50.1,
+            "multiplier": 0.7625692662613316,
+            "cagr_pct": -41.8,
             "max_dd_pct": 50.3,
-            "mar": -1.0,
-            "sharpe": -1.29
+            "mar": -0.83,
+            "sharpe": -0.91
           },
           "trades": 1,
           "win_rate_pct": 100.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.6359002323223133,
           "cagr_pct": 63.6,
           "max_dd_pct": 11.2,
           "mar": 5.67,
           "sharpe": 1.75,
           "hold": {
-            "multiplier": 0.4822421438521689,
-            "cagr_pct": -51.8,
+            "multiplier": 0.5202869802914246,
+            "cagr_pct": -48.0,
             "max_dd_pct": 55.6,
-            "mar": -0.93,
-            "sharpe": -1.32
+            "mar": -0.86,
+            "sharpe": -1.13
           },
           "trades": 4,
           "win_rate_pct": 100.0
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
+          "since": "2024-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.9042817498946631,
           "cagr_pct": 38.0,
           "max_dd_pct": 11.2,
           "mar": 3.39,
           "sharpe": 1.41,
           "hold": {
-            "multiplier": 0.44435948273274406,
-            "cagr_pct": -33.4,
+            "multiplier": 0.46549377366382716,
+            "cagr_pct": -31.8,
             "max_dd_pct": 65.4,
-            "mar": -0.51,
-            "sharpe": -0.68
+            "mar": -0.49,
+            "sharpe": -0.62
           },
           "trades": 7,
           "win_rate_pct": 85.7
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 8.209800586297998,
-          "cagr_pct": 71.0,
+          "cagr_pct": 70.9,
           "max_dd_pct": 17.5,
           "mar": 4.06,
           "sharpe": 1.9,
           "hold": {
-            "multiplier": 2.592487098861089,
-            "cagr_pct": 27.5,
+            "multiplier": 2.79409270765944,
+            "cagr_pct": 29.9,
             "max_dd_pct": 65.4,
-            "mar": 0.42,
-            "sharpe": 0.75
+            "mar": 0.46,
+            "sharpe": 0.79
           },
           "trades": 17,
           "win_rate_pct": 70.6
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 12.310725288671069,
-          "cagr_pct": 66.5,
+          "cagr_pct": 66.4,
           "max_dd_pct": 17.5,
           "mar": 3.81,
           "sharpe": 1.81,
           "hold": {
-            "multiplier": 0.9026889747321241,
-            "cagr_pct": -2.1,
+            "multiplier": 0.972886878662438,
+            "cagr_pct": -0.6,
             "max_dd_pct": 66.9,
-            "mar": -0.03,
-            "sharpe": 0.21
+            "mar": -0.01,
+            "sharpe": 0.24
           },
           "trades": 22,
           "win_rate_pct": 63.6
         },
         "full": {
           "since": "2020-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 58.979699999999994,
           "cagr_pct": 80.1,
           "max_dd_pct": 28.8,
           "mar": 2.79,
           "sharpe": 1.92,
           "hold": {
-            "multiplier": 5.982447905455605,
-            "cagr_pct": 29.5,
+            "multiplier": 6.44767492726553,
+            "cagr_pct": 30.9,
             "max_dd_pct": 76.6,
-            "mar": 0.38,
-            "sharpe": 0.74
+            "mar": 0.4,
+            "sharpe": 0.75
           },
           "trades": 30,
           "win_rate_pct": 63.3
@@ -340,11 +340,11 @@
         "mar": 9.43,
         "sharpe": 1.96,
         "hold": {
-          "multiplier": 1.5759588617329054,
-          "cagr_pct": 13.5,
+          "multiplier": 1.6265822208302063,
+          "cagr_pct": 14.5,
           "max_dd_pct": 65.4,
-          "mar": 0.21,
-          "sharpe": 0.49
+          "mar": 0.22,
+          "sharpe": 0.51
         },
         "trades": 13,
         "win_rate_pct": 76.9,
@@ -374,11 +374,11 @@
           "mar": 6.72,
           "sharpe": 1.55,
           "hold": {
-            "multiplier": 0.7398290641023596,
-            "cagr_pct": -45.2,
+            "multiplier": 0.7635940450876446,
+            "cagr_pct": -41.6,
             "max_dd_pct": 50.3,
-            "mar": -0.9,
-            "sharpe": -1.07
+            "mar": -0.83,
+            "sharpe": -0.91
           },
           "trades": 2,
           "win_rate_pct": 50.0
@@ -392,11 +392,11 @@
           "mar": 2.73,
           "sharpe": 1.26,
           "hold": {
-            "multiplier": 0.5018756844708678,
-            "cagr_pct": -49.8,
+            "multiplier": 0.5179970653102355,
+            "cagr_pct": -48.2,
             "max_dd_pct": 55.6,
-            "mar": -0.9,
-            "sharpe": -1.22
+            "mar": -0.87,
+            "sharpe": -1.13
           },
           "trades": 3,
           "win_rate_pct": 66.7
@@ -410,11 +410,11 @@
           "mar": 1.36,
           "sharpe": 0.95,
           "hold": {
-            "multiplier": 0.45869210057100257,
-            "cagr_pct": -32.3,
+            "multiplier": 0.47342632713372396,
+            "cagr_pct": -31.2,
             "max_dd_pct": 65.4,
-            "mar": -0.49,
-            "sharpe": -0.66
+            "mar": -0.48,
+            "sharpe": -0.62
           },
           "trades": 7,
           "win_rate_pct": 57.1
@@ -428,11 +428,11 @@
           "mar": 4.86,
           "sharpe": 2.13,
           "hold": {
-            "multiplier": 2.7169586136334263,
-            "cagr_pct": 29.0,
+            "multiplier": 2.8042334625461898,
+            "cagr_pct": 30.0,
             "max_dd_pct": 65.4,
-            "mar": 0.44,
-            "sharpe": 0.77
+            "mar": 0.46,
+            "sharpe": 0.79
           },
           "trades": 15,
           "win_rate_pct": 80.0
@@ -446,11 +446,11 @@
           "mar": 2.06,
           "sharpe": 1.65,
           "hold": {
-            "multiplier": 0.962036935452033,
-            "cagr_pct": -0.8,
+            "multiplier": 0.9929397352844497,
+            "cagr_pct": -0.1,
             "max_dd_pct": 67.1,
-            "mar": -0.01,
-            "sharpe": 0.23
+            "mar": -0.0,
+            "sharpe": 0.24
           },
           "trades": 21,
           "win_rate_pct": 61.9
@@ -464,10 +464,10 @@
           "mar": 1.76,
           "sharpe": 1.64,
           "hold": {
-            "multiplier": 3.4025608597517807,
-            "cagr_pct": 14.7,
+            "multiplier": 3.5118588017451606,
+            "cagr_pct": 15.1,
             "max_dd_pct": 81.2,
-            "mar": 0.18,
+            "mar": 0.19,
             "sharpe": 0.54
           },
           "trades": 35,
@@ -497,11 +497,11 @@
         "mar": 8.68,
         "sharpe": 2.12,
         "hold": {
-          "multiplier": 1.5759588617329054,
-          "cagr_pct": 13.5,
+          "multiplier": 1.6265822208302063,
+          "cagr_pct": 14.5,
           "max_dd_pct": 65.4,
-          "mar": 0.21,
-          "sharpe": 0.49
+          "mar": 0.22,
+          "sharpe": 0.51
         },
         "trades": 19,
         "win_rate_pct": 68.4,
@@ -531,11 +531,11 @@
           "mar": 2.94,
           "sharpe": 1.13,
           "hold": {
-            "multiplier": 0.7398290641023596,
-            "cagr_pct": -45.2,
+            "multiplier": 0.7635940450876446,
+            "cagr_pct": -41.6,
             "max_dd_pct": 50.3,
-            "mar": -0.9,
-            "sharpe": -1.07
+            "mar": -0.83,
+            "sharpe": -0.91
           },
           "trades": 4,
           "win_rate_pct": 25.0
@@ -549,11 +549,11 @@
           "mar": 6.58,
           "sharpe": 2.09,
           "hold": {
-            "multiplier": 0.5018756844708678,
-            "cagr_pct": -49.8,
+            "multiplier": 0.5179970653102355,
+            "cagr_pct": -48.2,
             "max_dd_pct": 55.6,
-            "mar": -0.9,
-            "sharpe": -1.22
+            "mar": -0.87,
+            "sharpe": -1.13
           },
           "trades": 8,
           "win_rate_pct": 50.0
@@ -567,11 +567,11 @@
           "mar": 2.44,
           "sharpe": 1.41,
           "hold": {
-            "multiplier": 0.45869210057100257,
-            "cagr_pct": -32.3,
+            "multiplier": 0.47342632713372396,
+            "cagr_pct": -31.2,
             "max_dd_pct": 65.4,
-            "mar": -0.49,
-            "sharpe": -0.66
+            "mar": -0.48,
+            "sharpe": -0.62
           },
           "trades": 12,
           "win_rate_pct": 50.0
@@ -585,11 +585,11 @@
           "mar": 5.74,
           "sharpe": 2.27,
           "hold": {
-            "multiplier": 2.7169586136334263,
-            "cagr_pct": 29.0,
+            "multiplier": 2.8042334625461898,
+            "cagr_pct": 30.0,
             "max_dd_pct": 65.4,
-            "mar": 0.44,
-            "sharpe": 0.77
+            "mar": 0.46,
+            "sharpe": 0.79
           },
           "trades": 21,
           "win_rate_pct": 71.4
@@ -603,11 +603,11 @@
           "mar": 1.64,
           "sharpe": 1.7,
           "hold": {
-            "multiplier": 0.962036935452033,
-            "cagr_pct": -0.8,
+            "multiplier": 0.9929397352844497,
+            "cagr_pct": -0.1,
             "max_dd_pct": 67.1,
-            "mar": -0.01,
-            "sharpe": 0.23
+            "mar": -0.0,
+            "sharpe": 0.24
           },
           "trades": 34,
           "win_rate_pct": 55.9
@@ -621,10 +621,10 @@
           "mar": 2.21,
           "sharpe": 2.04,
           "hold": {
-            "multiplier": 6.250175068082032,
-            "cagr_pct": 30.3,
+            "multiplier": 6.450944811871283,
+            "cagr_pct": 30.9,
             "max_dd_pct": 76.7,
-            "mar": 0.39,
+            "mar": 0.4,
             "sharpe": 0.75
           },
           "trades": 42,
@@ -649,21 +649,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/eth-1d.series.json",
       "summary": {
         "multiplier": 6.741302186080714,
-        "cagr_pct": 70.1,
+        "cagr_pct": 70.0,
         "max_dd_pct": 10.9,
-        "mar": 6.44,
+        "mar": 6.43,
         "sharpe": 1.77,
         "hold": {
-          "multiplier": 0.6980032753842278,
-          "cagr_pct": -9.5,
+          "multiplier": 0.7516376921138826,
+          "cagr_pct": -7.6,
           "max_dd_pct": 72.5,
-          "mar": -0.13,
-          "sharpe": 0.16
+          "mar": -0.11,
+          "sharpe": 0.19
         },
         "trades": 13,
         "win_rate_pct": 69.2,
         "max_dd_daily_pct": 14.1,
-        "mar_daily": 4.98,
+        "mar_daily": 4.97,
         "max_dd_source": "monthly_curve",
         "last_change": {
           "date": "2026-10-08",
@@ -680,109 +680,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.4427421337139765,
           "cagr_pct": 107.8,
           "max_dd_pct": 7.3,
           "mar": 14.82,
           "sharpe": 2.08,
           "hold": {
-            "multiplier": 0.8398256915498294,
-            "cagr_pct": -29.4,
+            "multiplier": 0.912256560212526,
+            "cagr_pct": -16.7,
             "max_dd_pct": 52.1,
-            "mar": -0.56,
-            "sharpe": -0.34
+            "mar": -0.32,
+            "sharpe": -0.03
           },
           "trades": 1,
           "win_rate_pct": 100.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.3924184967172288,
           "cagr_pct": 39.3,
           "max_dd_pct": 8.6,
           "mar": 4.58,
           "sharpe": 1.25,
           "hold": {
-            "multiplier": 0.44006512717669716,
-            "cagr_pct": -56.0,
+            "multiplier": 0.4713402631942753,
+            "cagr_pct": -52.9,
             "max_dd_pct": 60.4,
-            "mar": -0.93,
-            "sharpe": -1.05
+            "mar": -0.88,
+            "sharpe": -0.92
           },
           "trades": 3,
           "win_rate_pct": 66.7
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 2.4796688588141773,
-          "cagr_pct": 57.5,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 2.3471736844871014,
+          "cagr_pct": 53.2,
           "max_dd_pct": 13.1,
-          "mar": 4.4,
-          "sharpe": 1.59,
+          "mar": 4.07,
+          "sharpe": 1.51,
           "hold": {
-            "multiplier": 0.3513103666913241,
-            "cagr_pct": -40.7,
+            "multiplier": 0.3580911607529127,
+            "cagr_pct": -40.2,
             "max_dd_pct": 72.5,
-            "mar": -0.56,
-            "sharpe": -0.42
+            "mar": -0.55,
+            "sharpe": -0.4
           },
           "trades": 6,
           "win_rate_pct": 66.7
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 9.615614808662407,
-          "cagr_pct": 78.0,
+          "cagr_pct": 77.9,
           "max_dd_pct": 14.1,
-          "mar": 5.54,
+          "mar": 5.53,
           "sharpe": 1.86,
           "hold": {
-            "multiplier": 1.107836113101288,
-            "cagr_pct": 2.6,
+            "multiplier": 1.1929619941016714,
+            "cagr_pct": 4.6,
             "max_dd_pct": 72.5,
-            "mar": 0.04,
-            "sharpe": 0.35
+            "mar": 0.06,
+            "sharpe": 0.38
           },
           "trades": 15,
           "win_rate_pct": 73.3
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 11.120426317852589,
-          "cagr_pct": 63.1,
+          "cagr_pct": 63.0,
           "max_dd_pct": 20.8,
           "mar": 3.03,
           "sharpe": 1.56,
           "hold": {
-            "multiplier": 0.3531445689064517,
-            "cagr_pct": -19.0,
+            "multiplier": 0.38028011918609284,
+            "cagr_pct": -17.8,
             "max_dd_pct": 74.0,
-            "mar": -0.26,
-            "sharpe": 0.03
+            "mar": -0.24,
+            "sharpe": 0.06
           },
           "trades": 17,
           "win_rate_pct": 70.6
         },
         "full": {
           "since": "2018-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 62.9792,
-          "cagr_pct": 59.1,
+          "cagr_pct": 59.0,
           "max_dd_pct": 28.8,
           "mar": 2.05,
           "sharpe": 1.37,
           "hold": {
-            "multiplier": 1.7613213420045297,
-            "cagr_pct": 6.5,
+            "multiplier": 1.8966608829256018,
+            "cagr_pct": 7.4,
             "max_dd_pct": 94.0,
-            "mar": 0.07,
-            "sharpe": 0.5
+            "mar": 0.08,
+            "sharpe": 0.51
           },
           "trades": 33,
           "win_rate_pct": 57.6
@@ -808,14 +808,14 @@
         "multiplier": 9.281102764311882,
         "cagr_pct": 85.9,
         "max_dd_pct": 13.2,
-        "mar": 6.5,
+        "mar": 6.49,
         "sharpe": 1.83,
         "hold": {
-          "multiplier": 2.546312949640288,
-          "cagr_pct": 29.7,
+          "multiplier": 2.7517985611510793,
+          "cagr_pct": 32.5,
           "max_dd_pct": 78.4,
-          "mar": 0.38,
-          "sharpe": 0.72
+          "mar": 0.41,
+          "sharpe": 0.75
         },
         "trades": 26,
         "win_rate_pct": 69.2,
@@ -837,109 +837,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.4306822851648378,
           "cagr_pct": 104.4,
           "max_dd_pct": 8.9,
           "mar": 11.67,
           "sharpe": 2.48,
           "hold": {
-            "multiplier": 0.8898491514770585,
-            "cagr_pct": -20.8,
+            "multiplier": 0.9839228295819936,
+            "cagr_pct": -3.2,
             "max_dd_pct": 53.6,
-            "mar": -0.39,
-            "sharpe": -0.08
+            "mar": -0.06,
+            "sharpe": 0.26
           },
           "trades": 4,
           "win_rate_pct": 75.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.3253267300363352,
           "cagr_pct": 32.6,
           "max_dd_pct": 19.7,
           "mar": 1.65,
           "sharpe": 1.14,
           "hold": {
-            "multiplier": 0.42486308050116295,
-            "cagr_pct": -57.5,
+            "multiplier": 0.4629699674710644,
+            "cagr_pct": -53.7,
             "max_dd_pct": 61.4,
-            "mar": -0.94,
-            "sharpe": -1.05
+            "mar": -0.88,
+            "sharpe": -0.9
           },
           "trades": 8,
           "win_rate_pct": 62.5
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
+          "since": "2024-12-06",
+          "until": "2026-12-06",
           "multiplier": 2.6528919745342585,
           "cagr_pct": 62.9,
           "max_dd_pct": 19.7,
           "mar": 3.2,
           "sharpe": 1.64,
           "hold": {
-            "multiplier": 0.24012042062415198,
-            "cagr_pct": -51.0,
+            "multiplier": 0.25836956980622283,
+            "cagr_pct": -49.2,
             "max_dd_pct": 78.4,
-            "mar": -0.65,
-            "sharpe": -0.55
+            "mar": -0.63,
+            "sharpe": -0.5
           },
           "trades": 14,
           "win_rate_pct": 71.4
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 17.26267840623761,
-          "cagr_pct": 106.6,
+          "cagr_pct": 106.5,
           "max_dd_pct": 19.7,
           "mar": 5.41,
           "sharpe": 1.95,
           "hold": {
-            "multiplier": 5.668668668668669,
-            "cagr_pct": 55.6,
+            "multiplier": 6.126126126126127,
+            "cagr_pct": 58.6,
             "max_dd_pct": 78.4,
-            "mar": 0.71,
-            "sharpe": 0.94
+            "mar": 0.75,
+            "sharpe": 0.96
           },
           "trades": 29,
           "win_rate_pct": 69.0
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 10.684226400433497,
-          "cagr_pct": 61.8,
+          "cagr_pct": 61.7,
           "max_dd_pct": 42.5,
           "mar": 1.45,
           "sharpe": 1.37,
           "hold": {
-            "multiplier": 0.31626270523846756,
-            "cagr_pct": -20.8,
+            "multiplier": 0.34178487657768347,
+            "cagr_pct": -19.6,
             "max_dd_pct": 94.6,
-            "mar": -0.22,
-            "sharpe": 0.21
+            "mar": -0.21,
+            "sharpe": 0.23
           },
           "trades": 36,
           "win_rate_pct": 58.3
         },
         "full": {
           "since": "2020-08-11",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 62.70081,
-          "cagr_pct": 92.6,
+          "cagr_pct": 92.5,
           "max_dd_pct": 56.6,
           "mar": 1.63,
           "sharpe": 1.5,
           "hold": {
-            "multiplier": 17.16840988328028,
-            "cagr_pct": 56.9,
+            "multiplier": 18.553888130968623,
+            "cagr_pct": 58.8,
             "max_dd_pct": 96.3,
-            "mar": 0.59,
-            "sharpe": 0.96
+            "mar": 0.61,
+            "sharpe": 0.97
           },
           "trades": 45,
           "win_rate_pct": 57.8
@@ -968,11 +968,11 @@
         "mar": 2.64,
         "sharpe": 1.89,
         "hold": {
-          "multiplier": 2.802428771602055,
-          "cagr_pct": 33.2,
+          "multiplier": 2.8584773470340963,
+          "cagr_pct": 33.9,
           "max_dd_pct": 80.3,
-          "mar": 0.41,
-          "sharpe": 0.74
+          "mar": 0.42,
+          "sharpe": 0.75
         },
         "trades": 19,
         "win_rate_pct": 52.6,
@@ -1002,11 +1002,11 @@
           "mar": 19.09,
           "sharpe": 2.71,
           "hold": {
-            "multiplier": 0.9606147934678194,
-            "cagr_pct": -7.7,
+            "multiplier": 0.9798270893371758,
+            "cagr_pct": -4.0,
             "max_dd_pct": 54.5,
-            "mar": -0.14,
-            "sharpe": 0.19
+            "mar": -0.07,
+            "sharpe": 0.26
           },
           "trades": 3,
           "win_rate_pct": 66.7
@@ -1020,11 +1020,11 @@
           "mar": 3.4,
           "sharpe": 1.52,
           "hold": {
-            "multiplier": 0.45038282540159136,
-            "cagr_pct": -55.0,
+            "multiplier": 0.4593904819096232,
+            "cagr_pct": -54.1,
             "max_dd_pct": 61.5,
-            "mar": -0.89,
-            "sharpe": -0.94
+            "mar": -0.88,
+            "sharpe": -0.9
           },
           "trades": 4,
           "win_rate_pct": 50.0
@@ -1038,11 +1038,11 @@
           "mar": 1.6,
           "sharpe": 1.4,
           "hold": {
-            "multiplier": 0.2562678853628326,
-            "cagr_pct": -49.4,
+            "multiplier": 0.26139324307008927,
+            "cagr_pct": -48.9,
             "max_dd_pct": 80.3,
-            "mar": -0.62,
-            "sharpe": -0.52
+            "mar": -0.61,
+            "sharpe": -0.5
           },
           "trades": 9,
           "win_rate_pct": 55.6
@@ -1056,11 +1056,11 @@
           "mar": 2.59,
           "sharpe": 1.86,
           "hold": {
-            "multiplier": 6.042296072507553,
-            "cagr_pct": 58.1,
+            "multiplier": 6.163141993957704,
+            "cagr_pct": 58.9,
             "max_dd_pct": 80.3,
-            "mar": 0.72,
-            "sharpe": 0.95
+            "mar": 0.73,
+            "sharpe": 0.96
           },
           "trades": 24,
           "win_rate_pct": 50.0
@@ -1074,11 +1074,11 @@
           "mar": 1.84,
           "sharpe": 1.57,
           "hold": {
-            "multiplier": 0.34979303911852155,
-            "cagr_pct": -19.2,
+            "multiplier": 0.35678889990089196,
+            "cagr_pct": -18.9,
             "max_dd_pct": 94.9,
             "mar": -0.2,
-            "sharpe": 0.22
+            "sharpe": 0.23
           },
           "trades": 26,
           "win_rate_pct": 46.2
@@ -1092,10 +1092,10 @@
           "mar": 1.4,
           "sharpe": 1.36,
           "hold": {
-            "multiplier": 19.674066301603435,
-            "cagr_pct": 60.2,
+            "multiplier": 20.067547627635506,
+            "cagr_pct": 60.7,
             "max_dd_pct": 96.5,
-            "mar": 0.62,
+            "mar": 0.63,
             "sharpe": 0.97
           },
           "trades": 34,
@@ -1120,21 +1120,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/sui-1d.series.json",
       "summary": {
         "multiplier": 19.37927,
-        "cagr_pct": 128.2,
+        "cagr_pct": 128.1,
         "max_dd_pct": 17.5,
-        "mar": 7.32,
+        "mar": 7.31,
         "sharpe": 1.62,
         "hold": {
-          "multiplier": 0.4006849315068493,
-          "cagr_pct": -22.5,
+          "multiplier": 0.41894977168949776,
+          "cagr_pct": -21.5,
           "max_dd_pct": 89.5,
-          "mar": -0.25,
-          "sharpe": 0.25
+          "mar": -0.24,
+          "sharpe": 0.26
         },
         "trades": 9,
         "win_rate_pct": 44.4,
         "max_dd_daily_pct": 32.6,
-        "mar_daily": 3.93,
+        "mar_daily": 3.92,
         "max_dd_source": "tradingview",
         "last_change": {
           "date": "2026-10-18",
@@ -1151,55 +1151,55 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.0729268975963981,
           "cagr_pct": 15.1,
           "max_dd_pct": 22.8,
           "mar": 0.66,
           "sharpe": 0.52,
           "hold": {
-            "multiplier": 0.798521256931608,
-            "cagr_pct": -36.2,
+            "multiplier": 0.8177134103885254,
+            "cagr_pct": -33.1,
             "max_dd_pct": 56.0,
-            "mar": -0.65,
-            "sharpe": -0.18
+            "mar": -0.59,
+            "sharpe": -0.12
           },
           "trades": 3,
           "win_rate_pct": 33.3
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.0078593104380815,
           "cagr_pct": 0.8,
           "max_dd_pct": 26.1,
           "mar": 0.03,
           "sharpe": 0.23,
           "hold": {
-            "multiplier": 0.3609718472811415,
-            "cagr_pct": -63.9,
+            "multiplier": 0.3754955876710577,
+            "cagr_pct": -62.5,
             "max_dd_pct": 70.8,
-            "mar": -0.9,
-            "sharpe": -0.82
+            "mar": -0.88,
+            "sharpe": -0.77
           },
           "trades": 4,
           "win_rate_pct": 25.0
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.3602141330027895,
-          "cagr_pct": 16.6,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.3635360678725996,
+          "cagr_pct": 16.8,
           "max_dd_pct": 32.6,
           "mar": 0.51,
           "sharpe": 0.55,
           "hold": {
-            "multiplier": 0.1328476131901405,
-            "cagr_pct": -63.6,
+            "multiplier": 0.1392426074790733,
+            "cagr_pct": -62.7,
             "max_dd_pct": 89.5,
-            "mar": -0.71,
-            "sharpe": -0.58
+            "mar": -0.7,
+            "sharpe": -0.55
           },
           "trades": 6,
           "win_rate_pct": 33.3
@@ -1208,18 +1208,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-05-03",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 19.37927,
-          "cagr_pct": 128.2,
+          "cagr_pct": 128.1,
           "max_dd_pct": 32.6,
-          "mar": 3.93,
+          "mar": 3.92,
           "sharpe": 1.62,
           "hold": {
-            "multiplier": 0.4006849315068493,
-            "cagr_pct": -22.5,
+            "multiplier": 0.41894977168949776,
+            "cagr_pct": -21.5,
             "max_dd_pct": 89.5,
-            "mar": -0.25,
-            "sharpe": 0.25
+            "mar": -0.24,
+            "sharpe": 0.26
           },
           "trades": 9,
           "win_rate_pct": 44.4
@@ -1243,21 +1243,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/sui-1d-ls.series.json",
       "summary": {
         "multiplier": 80.11766,
-        "cagr_pct": 238.8,
+        "cagr_pct": 238.5,
         "max_dd_pct": 17.5,
-        "mar": 13.65,
+        "mar": 13.64,
         "sharpe": 2.17,
         "hold": {
-          "multiplier": 0.4006849315068493,
-          "cagr_pct": -22.5,
+          "multiplier": 0.41894977168949776,
+          "cagr_pct": -21.5,
           "max_dd_pct": 89.5,
-          "mar": -0.25,
-          "sharpe": 0.25
+          "mar": -0.24,
+          "sharpe": 0.26
         },
         "trades": 19,
         "win_rate_pct": 42.1,
         "max_dd_daily_pct": 27.4,
-        "mar_daily": 8.72,
+        "mar_daily": 8.71,
         "max_dd_source": "monthly_curve",
         "last_change": {
           "date": "2026-10-28",
@@ -1274,55 +1274,55 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 0.8458705383301826,
-          "cagr_pct": -28.4,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 0.8562881624216179,
+          "cagr_pct": -26.6,
           "max_dd_pct": 25.3,
-          "mar": -1.12,
-          "sharpe": -0.86,
+          "mar": -1.05,
+          "sharpe": -0.79,
           "hold": {
-            "multiplier": 0.798521256931608,
-            "cagr_pct": -36.2,
+            "multiplier": 0.8177134103885254,
+            "cagr_pct": -33.1,
             "max_dd_pct": 56.0,
-            "mar": -0.65,
-            "sharpe": -0.18
+            "mar": -0.59,
+            "sharpe": -0.12
           },
           "trades": 4,
           "win_rate_pct": 0.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.4861146612127214,
           "cagr_pct": 48.7,
           "max_dd_pct": 25.3,
           "mar": 1.92,
           "sharpe": 1.39,
           "hold": {
-            "multiplier": 0.3609718472811415,
-            "cagr_pct": -63.9,
+            "multiplier": 0.3754955876710577,
+            "cagr_pct": -62.5,
             "max_dd_pct": 70.8,
-            "mar": -0.9,
-            "sharpe": -0.82
+            "mar": -0.88,
+            "sharpe": -0.77
           },
           "trades": 6,
           "win_rate_pct": 33.3
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 4.681615707127518,
-          "cagr_pct": 116.5,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 4.6930513046559925,
+          "cagr_pct": 116.7,
           "max_dd_pct": 26.2,
-          "mar": 4.45,
+          "mar": 4.46,
           "sharpe": 1.68,
           "hold": {
-            "multiplier": 0.1328476131901405,
-            "cagr_pct": -63.6,
+            "multiplier": 0.1392426074790733,
+            "cagr_pct": -62.7,
             "max_dd_pct": 89.5,
-            "mar": -0.71,
-            "sharpe": -0.58
+            "mar": -0.7,
+            "sharpe": -0.55
           },
           "trades": 13,
           "win_rate_pct": 38.5
@@ -1331,18 +1331,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-05-03",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 80.11766,
-          "cagr_pct": 238.8,
+          "cagr_pct": 238.5,
           "max_dd_pct": 27.4,
-          "mar": 8.72,
+          "mar": 8.71,
           "sharpe": 2.17,
           "hold": {
-            "multiplier": 0.4006849315068493,
-            "cagr_pct": -22.5,
+            "multiplier": 0.41894977168949776,
+            "cagr_pct": -21.5,
             "max_dd_pct": 89.5,
-            "mar": -0.25,
-            "sharpe": 0.25
+            "mar": -0.24,
+            "sharpe": 0.26
           },
           "trades": 19,
           "win_rate_pct": 42.1
@@ -1370,21 +1370,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d.series.json",
       "summary": {
         "multiplier": 279.87055576759343,
-        "cagr_pct": 380.0,
+        "cagr_pct": 379.4,
         "max_dd_pct": 24.3,
-        "mar": 15.62,
+        "mar": 15.59,
         "sharpe": 2.54,
         "hold": {
-          "multiplier": 1.5398766233766232,
-          "cagr_pct": 12.8,
+          "multiplier": 1.6411948051948053,
+          "cagr_pct": 14.8,
           "max_dd_pct": 70.7,
-          "mar": 0.18,
-          "sharpe": 0.5
+          "mar": 0.21,
+          "sharpe": 0.53
         },
         "trades": 74,
         "win_rate_pct": 66.2,
         "max_dd_daily_pct": 24.3,
-        "mar_daily": 15.62,
+        "mar_daily": 15.59,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-10-18",
@@ -1401,73 +1401,73 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.6144156902301363,
           "cagr_pct": 160.1,
           "max_dd_pct": 22.8,
           "mar": 7.03,
           "sharpe": 1.9,
           "hold": {
-            "multiplier": 0.8308201660652348,
-            "cagr_pct": -30.9,
+            "multiplier": 0.8959979580333309,
+            "cagr_pct": -19.7,
             "max_dd_pct": 48.1,
-            "mar": -0.64,
-            "sharpe": -0.52
+            "mar": -0.41,
+            "sharpe": -0.2
           },
           "trades": 11,
           "win_rate_pct": 63.6
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.8438970182887318,
-          "cagr_pct": 84.5,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.8423085007894453,
+          "cagr_pct": 84.3,
           "max_dd_pct": 22.8,
-          "mar": 3.71,
+          "mar": 3.7,
           "sharpe": 1.42,
           "hold": {
-            "multiplier": 0.47972592985196,
-            "cagr_pct": -52.1,
+            "multiplier": 0.5132556104079133,
+            "cagr_pct": -48.7,
             "max_dd_pct": 56.5,
-            "mar": -0.92,
-            "sharpe": -1.21
+            "mar": -0.86,
+            "sharpe": -1.06
           },
           "trades": 19,
           "win_rate_pct": 63.2
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 6.778587419632011,
-          "cagr_pct": 160.5,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 6.807931457935309,
+          "cagr_pct": 161.1,
           "max_dd_pct": 22.8,
-          "mar": 7.05,
-          "sharpe": 1.88,
+          "mar": 7.08,
+          "sharpe": 1.89,
           "hold": {
-            "multiplier": 0.3192786170126828,
-            "cagr_pct": -43.5,
+            "multiplier": 0.33625940284766254,
+            "cagr_pct": -42.0,
             "max_dd_pct": 70.7,
-            "mar": -0.62,
-            "sharpe": -0.64
+            "mar": -0.59,
+            "sharpe": -0.59
           },
           "trades": 37,
           "win_rate_pct": 70.3
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 571.9602600000001,
-          "cagr_pct": 403.9,
+          "cagr_pct": 403.3,
           "max_dd_pct": 24.3,
-          "mar": 16.6,
+          "mar": 16.58,
           "sharpe": 2.59,
           "hold": {
-            "multiplier": 2.3661335222453928,
-            "cagr_pct": 24.5,
+            "multiplier": 2.521816349540525,
+            "cagr_pct": 26.5,
             "max_dd_pct": 70.7,
-            "mar": 0.35,
-            "sharpe": 0.66
+            "mar": 0.38,
+            "sharpe": 0.69
           },
           "trades": 85,
           "win_rate_pct": 65.9
@@ -1475,18 +1475,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 571.9602600000001,
-          "cagr_pct": 403.9,
+          "cagr_pct": 403.3,
           "max_dd_pct": 24.3,
-          "mar": 16.6,
+          "mar": 16.58,
           "sharpe": 2.59,
           "hold": {
-            "multiplier": 2.3661335222453928,
-            "cagr_pct": 24.5,
+            "multiplier": 2.521816349540525,
+            "cagr_pct": 26.5,
             "max_dd_pct": 70.7,
-            "mar": 0.35,
-            "sharpe": 0.66
+            "mar": 0.38,
+            "sharpe": 0.69
           },
           "trades": 85,
           "win_rate_pct": 65.9
@@ -1514,21 +1514,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-prop.series.json",
       "summary": {
         "multiplier": 208.41077147990669,
-        "cagr_pct": 342.1,
+        "cagr_pct": 341.6,
         "max_dd_pct": 22.6,
-        "mar": 15.12,
+        "mar": 15.1,
         "sharpe": 2.57,
         "hold": {
-          "multiplier": 2.0649420738288837,
-          "cagr_pct": 22.4,
+          "multiplier": 2.230056846801468,
+          "cagr_pct": 25.0,
           "max_dd_pct": 77.6,
-          "mar": 0.29,
-          "sharpe": 0.64
+          "mar": 0.32,
+          "sharpe": 0.67
         },
         "trades": 69,
         "win_rate_pct": 65.2,
         "max_dd_daily_pct": 22.6,
-        "mar_daily": 15.12,
+        "mar_daily": 15.1,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-10-08",
@@ -1545,109 +1545,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.3454667335696957,
           "cagr_pct": 80.8,
           "max_dd_pct": 19.4,
           "mar": 4.16,
           "sharpe": 1.52,
           "hold": {
-            "multiplier": 0.8761576665513242,
-            "cagr_pct": -23.2,
+            "multiplier": 0.9657717381819995,
+            "cagr_pct": -6.7,
             "max_dd_pct": 53.3,
-            "mar": -0.44,
-            "sharpe": -0.15
+            "mar": -0.13,
+            "sharpe": 0.19
           },
           "trades": 8,
           "win_rate_pct": 62.5
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.4742429289196621,
-          "cagr_pct": 47.5,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.4729728587125805,
+          "cagr_pct": 47.3,
           "max_dd_pct": 19.4,
-          "mar": 2.44,
-          "sharpe": 1.1,
+          "mar": 2.43,
+          "sharpe": 1.09,
           "hold": {
-            "multiplier": 0.4269317173079689,
-            "cagr_pct": -57.3,
+            "multiplier": 0.46436452195177014,
+            "cagr_pct": -53.6,
             "max_dd_pct": 61.2,
-            "mar": -0.94,
-            "sharpe": -1.08
+            "mar": -0.87,
+            "sharpe": -0.93
           },
           "trades": 17,
           "win_rate_pct": 52.9
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 5.367815236264979,
-          "cagr_pct": 131.8,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 5.1455452790727545,
+          "cagr_pct": 127.0,
           "max_dd_pct": 20.9,
-          "mar": 6.29,
-          "sharpe": 1.86,
+          "mar": 6.06,
+          "sharpe": 1.82,
           "hold": {
-            "multiplier": 0.24677724361776565,
-            "cagr_pct": -50.3,
+            "multiplier": 0.26472613192955924,
+            "cagr_pct": -48.6,
             "max_dd_pct": 77.6,
-            "mar": -0.65,
-            "sharpe": -0.58
+            "mar": -0.63,
+            "sharpe": -0.52
           },
           "trades": 35,
           "win_rate_pct": 62.9
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 424.65332035691216,
-          "cagr_pct": 367.1,
+          "cagr_pct": 366.6,
           "max_dd_pct": 22.6,
-          "mar": 16.23,
+          "mar": 16.2,
           "sharpe": 2.62,
           "hold": {
-            "multiplier": 3.987267902052235,
-            "cagr_pct": 42.2,
+            "multiplier": 4.306093714539787,
+            "cagr_pct": 45.0,
             "max_dd_pct": 77.6,
-            "mar": 0.54,
-            "sharpe": 0.84
+            "mar": 0.58,
+            "sharpe": 0.86
           },
           "trades": 80,
           "win_rate_pct": 65.0
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 338.31024800275355,
-          "cagr_pct": 226.2,
+          "cagr_pct": 226.0,
           "max_dd_pct": 38.3,
-          "mar": 5.91,
+          "mar": 5.9,
           "sharpe": 2.17,
           "hold": {
-            "multiplier": 0.32796849594579974,
-            "cagr_pct": -20.3,
+            "multiplier": 0.35419317528987415,
+            "cagr_pct": -19.0,
             "max_dd_pct": 92.0,
-            "mar": -0.22,
-            "sharpe": 0.16
+            "mar": -0.21,
+            "sharpe": 0.18
           },
           "trades": 94,
           "win_rate_pct": 60.6
         },
         "full": {
           "since": "2021-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 933.7532,
-          "cagr_pct": 217.2,
+          "cagr_pct": 217.0,
           "max_dd_pct": 38.7,
-          "mar": 5.62,
+          "mar": 5.61,
           "sharpe": 2.17,
           "hold": {
-            "multiplier": 8.60895,
-            "cagr_pct": 43.8,
+            "multiplier": 9.29733,
+            "cagr_pct": 45.7,
             "max_dd_pct": 94.4,
-            "mar": 0.46,
-            "sharpe": 0.86
+            "mar": 0.48,
+            "sharpe": 0.87
           },
           "trades": 104,
           "win_rate_pct": 59.6
@@ -1675,22 +1675,22 @@
       "tier": "free",
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-zec.series.json",
       "summary": {
-        "multiplier": 3856.1711868221932,
-        "cagr_pct": 896.2,
+        "multiplier": 3855.75161173028,
+        "cagr_pct": 894.4,
         "max_dd_pct": 42.3,
-        "mar": 21.18,
+        "mar": 21.13,
         "sharpe": 2.72,
         "hold": {
-          "multiplier": 3.915445998370908,
-          "cagr_pct": 46.2,
+          "multiplier": 3.9775033479215276,
+          "cagr_pct": 46.8,
           "max_dd_pct": 52.8,
-          "mar": 0.88,
+          "mar": 0.89,
           "sharpe": 0.9
         },
         "trades": 116,
         "win_rate_pct": 55.2,
         "max_dd_daily_pct": 42.3,
-        "mar_daily": 21.18,
+        "mar_daily": 21.13,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-12-06",
@@ -1698,63 +1698,63 @@
           "closed": {
             "asset": "ZEC",
             "side": "long",
-            "return_pct": -12.6
+            "return_pct": -12.61
           },
           "opened": []
         },
-        "open_trade_pct": -12.6,
+        "open_trade_pct": null,
         "rank": 5
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 2.12725430006923,
-          "cagr_pct": 351.1,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 2.127022841745615,
+          "cagr_pct": 351.0,
           "max_dd_pct": 42.3,
-          "mar": 8.3,
+          "mar": 8.29,
           "sharpe": 2.12,
           "hold": {
-            "multiplier": 1.377183355751628,
-            "cagr_pct": 89.4,
+            "multiplier": 1.4514711068567685,
+            "cagr_pct": 110.4,
             "max_dd_pct": 50.9,
-            "mar": 1.76,
-            "sharpe": 1.18
+            "mar": 2.17,
+            "sharpe": 1.31
           },
           "trades": 11,
           "win_rate_pct": 54.5
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 3.7093744913049087,
-          "cagr_pct": 271.3,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 3.7057755939593533,
+          "cagr_pct": 270.9,
           "max_dd_pct": 42.3,
-          "mar": 6.41,
+          "mar": 6.4,
           "sharpe": 1.88,
           "hold": {
-            "multiplier": 0.9902029757675527,
-            "cagr_pct": -1.0,
+            "multiplier": 1.0235001554243084,
+            "cagr_pct": 2.4,
             "max_dd_pct": 50.9,
-            "mar": -0.02,
-            "sharpe": 0.38
+            "mar": 0.05,
+            "sharpe": 0.42
           },
           "trades": 30,
           "win_rate_pct": 53.3
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 80.7333865414162,
-          "cagr_pct": 799.9,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 81.04585022568561,
+          "cagr_pct": 801.6,
           "max_dd_pct": 42.3,
-          "mar": 18.9,
+          "mar": 18.94,
           "sharpe": 2.48,
           "hold": {
-            "multiplier": 0.8719489511371007,
-            "cagr_pct": -6.6,
+            "multiplier": 0.8759577379142597,
+            "cagr_pct": -6.4,
             "max_dd_pct": 52.8,
-            "mar": -0.13,
+            "mar": -0.12,
             "sharpe": 0.28
           },
           "trades": 59,
@@ -1762,18 +1762,18 @@
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
-          "multiplier": 6681.24076,
-          "cagr_pct": 842.4,
+          "until": "2026-12-06",
+          "multiplier": 6680.5138,
+          "cagr_pct": 840.9,
           "max_dd_pct": 42.3,
-          "mar": 19.9,
+          "mar": 19.87,
           "sharpe": 2.69,
           "hold": {
-            "multiplier": 5.664163529423512,
-            "cagr_pct": 55.5,
+            "multiplier": 5.753936948902049,
+            "cagr_pct": 56.1,
             "max_dd_pct": 52.8,
-            "mar": 1.05,
-            "sharpe": 0.99
+            "mar": 1.06,
+            "sharpe": 1.0
           },
           "trades": 131,
           "win_rate_pct": 55.0
@@ -1781,18 +1781,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
-          "multiplier": 6681.24076,
-          "cagr_pct": 842.4,
+          "until": "2026-12-06",
+          "multiplier": 6680.5138,
+          "cagr_pct": 840.9,
           "max_dd_pct": 42.3,
-          "mar": 19.9,
+          "mar": 19.87,
           "sharpe": 2.69,
           "hold": {
-            "multiplier": 5.664163529423512,
-            "cagr_pct": 55.5,
+            "multiplier": 5.753936948902049,
+            "cagr_pct": 56.1,
             "max_dd_pct": 52.8,
-            "mar": 1.05,
-            "sharpe": 0.99
+            "mar": 1.06,
+            "sharpe": 1.0
           },
           "trades": 131,
           "win_rate_pct": 55.0
@@ -1820,22 +1820,22 @@
       "tier": "free",
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-ls-zec.series.json",
       "summary": {
-        "multiplier": 11478.802500274154,
-        "cagr_pct": 1249.7,
+        "multiplier": 11477.553534840503,
+        "cagr_pct": 1247.0,
         "max_dd_pct": 42.3,
-        "mar": 29.54,
-        "sharpe": 2.98,
+        "mar": 29.48,
+        "sharpe": 2.97,
         "hold": {
-          "multiplier": 3.915445998370908,
-          "cagr_pct": 46.2,
+          "multiplier": 3.9775033479215276,
+          "cagr_pct": 46.8,
           "max_dd_pct": 52.8,
-          "mar": 0.88,
+          "mar": 0.89,
           "sharpe": 0.9
         },
         "trades": 126,
         "win_rate_pct": 57.9,
         "max_dd_daily_pct": 42.3,
-        "mar_daily": 29.54,
+        "mar_daily": 29.48,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-12-06",
@@ -1843,63 +1843,63 @@
           "closed": {
             "asset": "ZEC",
             "side": "long",
-            "return_pct": -12.6
+            "return_pct": -12.61
           },
           "opened": []
         },
-        "open_trade_pct": -12.6,
+        "open_trade_pct": null,
         "rank": 2
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 2.1291255137017675,
-          "cagr_pct": 351.9,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 2.1551130657043718,
+          "cagr_pct": 363.0,
           "max_dd_pct": 42.3,
-          "mar": 8.32,
-          "sharpe": 2.11,
+          "mar": 8.58,
+          "sharpe": 2.13,
           "hold": {
-            "multiplier": 1.377183355751628,
-            "cagr_pct": 89.4,
+            "multiplier": 1.4514711068567685,
+            "cagr_pct": 110.4,
             "max_dd_pct": 50.9,
-            "mar": 1.76,
-            "sharpe": 1.18
+            "mar": 2.17,
+            "sharpe": 1.31
           },
           "trades": 12,
           "win_rate_pct": 58.3
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 6.107344551868613,
-          "cagr_pct": 511.5,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 6.101419100354034,
+          "cagr_pct": 510.9,
           "max_dd_pct": 42.3,
-          "mar": 12.09,
+          "mar": 12.08,
           "sharpe": 2.39,
           "hold": {
-            "multiplier": 0.9902029757675527,
-            "cagr_pct": -1.0,
+            "multiplier": 1.0235001554243084,
+            "cagr_pct": 2.4,
             "max_dd_pct": 50.9,
-            "mar": -0.02,
-            "sharpe": 0.38
+            "mar": 0.05,
+            "sharpe": 0.42
           },
           "trades": 34,
           "win_rate_pct": 55.9
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 175.8773489031348,
-          "cagr_pct": 1228.5,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 176.55804023040656,
+          "cagr_pct": 1231.1,
           "max_dd_pct": 42.3,
-          "mar": 29.04,
+          "mar": 29.1,
           "sharpe": 2.78,
           "hold": {
-            "multiplier": 0.8719489511371007,
-            "cagr_pct": -6.6,
+            "multiplier": 0.8759577379142597,
+            "cagr_pct": -6.4,
             "max_dd_pct": 52.8,
-            "mar": -0.13,
+            "mar": -0.12,
             "sharpe": 0.28
           },
           "trades": 66,
@@ -1907,18 +1907,18 @@
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
-          "multiplier": 19888.288,
-          "cagr_pct": 1144.2,
+          "until": "2026-12-06",
+          "multiplier": 19886.124030000003,
+          "cagr_pct": 1142.0,
           "max_dd_pct": 42.3,
-          "mar": 27.05,
+          "mar": 26.99,
           "sharpe": 2.93,
           "hold": {
-            "multiplier": 5.664163529423512,
-            "cagr_pct": 55.5,
+            "multiplier": 5.753936948902049,
+            "cagr_pct": 56.1,
             "max_dd_pct": 52.8,
-            "mar": 1.05,
-            "sharpe": 0.99
+            "mar": 1.06,
+            "sharpe": 1.0
           },
           "trades": 141,
           "win_rate_pct": 57.4
@@ -1926,18 +1926,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
-          "multiplier": 19888.288,
-          "cagr_pct": 1144.2,
+          "until": "2026-12-06",
+          "multiplier": 19886.124030000003,
+          "cagr_pct": 1142.0,
           "max_dd_pct": 42.3,
-          "mar": 27.05,
+          "mar": 26.99,
           "sharpe": 2.93,
           "hold": {
-            "multiplier": 5.664163529423512,
-            "cagr_pct": 55.5,
+            "multiplier": 5.753936948902049,
+            "cagr_pct": 56.1,
             "max_dd_pct": 52.8,
-            "mar": 1.05,
-            "sharpe": 0.99
+            "mar": 1.06,
+            "sharpe": 1.0
           },
           "trades": 141,
           "win_rate_pct": 57.4
@@ -1967,11 +1967,11 @@
         "mar": 6.8,
         "sharpe": 2.4,
         "hold": {
-          "multiplier": 1.7225988255231939,
-          "cagr_pct": 16.3,
+          "multiplier": 1.7533795767154061,
+          "cagr_pct": 16.9,
           "max_dd_pct": 46.2,
-          "mar": 0.35,
-          "sharpe": 0.63
+          "mar": 0.37,
+          "sharpe": 0.65
         },
         "trades": 23,
         "win_rate_pct": 78.3,
@@ -2001,11 +2001,11 @@
           "mar": 8.84,
           "sharpe": 1.87,
           "hold": {
-            "multiplier": 0.808900075416526,
-            "cagr_pct": -34.5,
+            "multiplier": 0.8233541384240259,
+            "cagr_pct": -32.2,
             "max_dd_pct": 34.7,
-            "mar": -0.99,
-            "sharpe": -1.23
+            "mar": -0.93,
+            "sharpe": -1.1
           },
           "trades": 3,
           "win_rate_pct": 66.7
@@ -2019,11 +2019,11 @@
           "mar": 3.76,
           "sharpe": 1.68,
           "hold": {
-            "multiplier": 0.6628148114448628,
-            "cagr_pct": -33.7,
+            "multiplier": 0.6746585080126929,
+            "cagr_pct": -32.6,
             "max_dd_pct": 42.4,
-            "mar": -0.8,
-            "sharpe": -1.11
+            "mar": -0.77,
+            "sharpe": -1.05
           },
           "trades": 4,
           "win_rate_pct": 75.0
@@ -2037,11 +2037,11 @@
           "mar": 4.04,
           "sharpe": 1.75,
           "hold": {
-            "multiplier": 0.7365636019700116,
-            "cagr_pct": -14.2,
+            "multiplier": 0.749725099954078,
+            "cagr_pct": -13.4,
             "max_dd_pct": 46.2,
-            "mar": -0.31,
-            "sharpe": -0.36
+            "mar": -0.29,
+            "sharpe": -0.33
           },
           "trades": 12,
           "win_rate_pct": 75.0
@@ -2055,11 +2055,11 @@
           "mar": 7.67,
           "sharpe": 2.53,
           "hold": {
-            "multiplier": 2.3124437860430667,
-            "cagr_pct": 23.8,
+            "multiplier": 2.353764351092535,
+            "cagr_pct": 24.3,
             "max_dd_pct": 46.2,
-            "mar": 0.52,
-            "sharpe": 0.85
+            "mar": 0.53,
+            "sharpe": 0.86
           },
           "trades": 25,
           "win_rate_pct": 80.0
@@ -2073,11 +2073,11 @@
           "mar": 3.45,
           "sharpe": 2.05,
           "hold": {
-            "multiplier": 1.363164994191169,
-            "cagr_pct": 6.5,
+            "multiplier": 1.3875230988748801,
+            "cagr_pct": 6.9,
             "max_dd_pct": 46.2,
-            "mar": 0.14,
-            "sharpe": 0.35
+            "mar": 0.15,
+            "sharpe": 0.36
           },
           "trades": 37,
           "win_rate_pct": 64.9
@@ -2091,11 +2091,11 @@
           "mar": 2.82,
           "sharpe": 2.02,
           "hold": {
-            "multiplier": 1.737354665606678,
-            "cagr_pct": 9.8,
+            "multiplier": 1.7683990857597138,
+            "cagr_pct": 10.1,
             "max_dd_pct": 56.5,
-            "mar": 0.17,
-            "sharpe": 0.44
+            "mar": 0.18,
+            "sharpe": 0.45
           },
           "trades": 45,
           "win_rate_pct": 64.4
@@ -2120,16 +2120,16 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/btc-gold-1d.series.json",
       "summary": {
         "multiplier": 7.9014199200651465,
-        "cagr_pct": 77.8,
+        "cagr_pct": 77.7,
         "max_dd_pct": 21.8,
         "mar": 3.57,
         "sharpe": 2.04,
         "hold": {
-          "multiplier": 1.664827961270649,
-          "cagr_pct": 15.2,
+          "multiplier": 1.7281953171281235,
+          "cagr_pct": 16.4,
           "max_dd_pct": 46.2,
-          "mar": 0.33,
-          "sharpe": 0.61
+          "mar": 0.36,
+          "sharpe": 0.65
         },
         "trades": 20,
         "win_rate_pct": 60.0,
@@ -2151,109 +2151,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.178145186558077,
           "cagr_pct": 38.7,
           "max_dd_pct": 6.9,
           "mar": 5.59,
           "sharpe": 1.53,
           "hold": {
-            "multiplier": 0.7894024304324401,
-            "cagr_pct": -37.6,
+            "multiplier": 0.8226651996634522,
+            "cagr_pct": -32.3,
             "max_dd_pct": 34.7,
-            "mar": -1.08,
-            "sharpe": -1.39
+            "mar": -0.93,
+            "sharpe": -1.1
           },
           "trades": 1,
           "win_rate_pct": 100.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.4424716837499711,
-          "cagr_pct": 44.3,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.441229245806479,
+          "cagr_pct": 44.2,
           "max_dd_pct": 15.2,
-          "mar": 2.92,
+          "mar": 2.91,
           "sharpe": 1.45,
           "hold": {
-            "multiplier": 0.6514225132143441,
-            "cagr_pct": -34.9,
+            "multiplier": 0.6763894273529613,
+            "cagr_pct": -32.4,
             "max_dd_pct": 42.4,
-            "mar": -0.82,
-            "sharpe": -1.18
+            "mar": -0.76,
+            "sharpe": -1.05
           },
           "trades": 2,
           "win_rate_pct": 100.0
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
+          "since": "2024-12-06",
+          "until": "2026-12-06",
           "multiplier": 2.523844048368266,
           "cagr_pct": 58.9,
           "max_dd_pct": 15.2,
           "mar": 3.88,
           "sharpe": 1.9,
           "hold": {
-            "multiplier": 0.7282764773354857,
-            "cagr_pct": -14.7,
+            "multiplier": 0.7406325304965602,
+            "cagr_pct": -13.9,
             "max_dd_pct": 46.2,
-            "mar": -0.32,
-            "sharpe": -0.36
+            "mar": -0.3,
+            "sharpe": -0.33
           },
           "trades": 8,
           "win_rate_pct": 75.0
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 12.120434183321846,
-          "cagr_pct": 88.8,
+          "cagr_pct": 88.7,
           "max_dd_pct": 21.8,
           "mar": 4.08,
           "sharpe": 2.2,
           "hold": {
-            "multiplier": 2.260492899244432,
-            "cagr_pct": 23.1,
+            "multiplier": 2.3465326951224337,
+            "cagr_pct": 24.2,
             "max_dd_pct": 46.2,
-            "mar": 0.5,
-            "sharpe": 0.83
+            "mar": 0.53,
+            "sharpe": 0.86
           },
           "trades": 24,
           "win_rate_pct": 66.7
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 11.219990031566704,
-          "cagr_pct": 63.4,
+          "cagr_pct": 63.3,
           "max_dd_pct": 21.8,
           "mar": 2.91,
           "sharpe": 1.89,
           "hold": {
-            "multiplier": 1.3192427565508484,
-            "cagr_pct": 5.8,
+            "multiplier": 1.3694563084381852,
+            "cagr_pct": 6.6,
             "max_dd_pct": 46.2,
-            "mar": 0.13,
-            "sharpe": 0.34
+            "mar": 0.14,
+            "sharpe": 0.36
           },
           "trades": 29,
           "win_rate_pct": 58.6
         },
         "full": {
           "since": "2021-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 16.665133403744978,
-          "cagr_pct": 60.8,
+          "cagr_pct": 60.7,
           "max_dd_pct": 28.8,
           "mar": 2.11,
           "sharpe": 1.73,
           "hold": {
-            "multiplier": 1.69953801007257,
-            "cagr_pct": 9.4,
+            "multiplier": 1.764226513859698,
+            "cagr_pct": 10.1,
             "max_dd_pct": 56.5,
-            "mar": 0.17,
-            "sharpe": 0.43
+            "mar": 0.18,
+            "sharpe": 0.45
           },
           "trades": 35,
           "win_rate_pct": 57.1
@@ -2277,21 +2277,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/eth-1d-ls.series.json",
       "summary": {
         "multiplier": 10.856671130211657,
-        "cagr_pct": 94.2,
+        "cagr_pct": 94.1,
         "max_dd_pct": 12.2,
-        "mar": 7.74,
+        "mar": 7.73,
         "sharpe": 2.01,
         "hold": {
-          "multiplier": 0.6980032753842278,
-          "cagr_pct": -9.5,
+          "multiplier": 0.7516376921138826,
+          "cagr_pct": -7.6,
           "max_dd_pct": 72.5,
-          "mar": -0.13,
-          "sharpe": 0.16
+          "mar": -0.11,
+          "sharpe": 0.19
         },
         "trades": 20,
         "win_rate_pct": 55.0,
         "max_dd_daily_pct": 15.2,
-        "mar_daily": 6.22,
+        "mar_daily": 6.21,
         "max_dd_source": "monthly_curve",
         "last_change": {
           "date": "2026-10-08",
@@ -2308,73 +2308,73 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.4427421886864173,
           "cagr_pct": 107.8,
           "max_dd_pct": 7.3,
           "mar": 14.82,
           "sharpe": 2.08,
           "hold": {
-            "multiplier": 0.8398256915498294,
-            "cagr_pct": -29.4,
+            "multiplier": 0.912256560212526,
+            "cagr_pct": -16.7,
             "max_dd_pct": 52.1,
-            "mar": -0.56,
-            "sharpe": -0.34
+            "mar": -0.32,
+            "sharpe": -0.03
           },
           "trades": 1,
           "win_rate_pct": 100.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
+          "since": "2025-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.7510708405702704,
           "cagr_pct": 75.2,
           "max_dd_pct": 11.0,
           "mar": 6.8,
           "sharpe": 1.72,
           "hold": {
-            "multiplier": 0.44006512717669716,
-            "cagr_pct": -56.0,
+            "multiplier": 0.4713402631942753,
+            "cagr_pct": -52.9,
             "max_dd_pct": 60.4,
-            "mar": -0.93,
-            "sharpe": -1.05
+            "mar": -0.88,
+            "sharpe": -0.92
           },
           "trades": 7,
           "win_rate_pct": 42.9
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 3.1183683250301053,
-          "cagr_pct": 76.7,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 2.95174657756192,
+          "cagr_pct": 71.9,
           "max_dd_pct": 12.9,
-          "mar": 5.95,
-          "sharpe": 1.81,
+          "mar": 5.58,
+          "sharpe": 1.74,
           "hold": {
-            "multiplier": 0.3513103666913241,
-            "cagr_pct": -40.7,
+            "multiplier": 0.3580911607529127,
+            "cagr_pct": -40.2,
             "max_dd_pct": 72.5,
-            "mar": -0.56,
-            "sharpe": -0.42
+            "mar": -0.55,
+            "sharpe": -0.4
           },
           "trades": 10,
           "win_rate_pct": 50.0
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 15.485629999999999,
           "cagr_pct": 100.9,
           "max_dd_pct": 15.2,
-          "mar": 6.66,
+          "mar": 6.65,
           "sharpe": 2.07,
           "hold": {
-            "multiplier": 1.107836113101288,
-            "cagr_pct": 2.6,
+            "multiplier": 1.1929619941016714,
+            "cagr_pct": 4.6,
             "max_dd_pct": 72.5,
-            "mar": 0.04,
-            "sharpe": 0.35
+            "mar": 0.06,
+            "sharpe": 0.38
           },
           "trades": 22,
           "win_rate_pct": 59.1
@@ -2382,18 +2382,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 15.485629999999999,
           "cagr_pct": 100.9,
           "max_dd_pct": 15.2,
-          "mar": 6.66,
+          "mar": 6.65,
           "sharpe": 2.07,
           "hold": {
-            "multiplier": 1.107836113101288,
-            "cagr_pct": 2.6,
+            "multiplier": 1.1929619941016714,
+            "cagr_pct": 4.6,
             "max_dd_pct": 72.5,
-            "mar": 0.04,
-            "sharpe": 0.35
+            "mar": 0.06,
+            "sharpe": 0.38
           },
           "trades": 22,
           "win_rate_pct": 59.1
@@ -2422,11 +2422,11 @@
         "mar": 1.71,
         "sharpe": 1.5,
         "hold": {
-          "multiplier": 1.8613620604259535,
-          "cagr_pct": 18.9,
+          "multiplier": 1.8733680039623575,
+          "cagr_pct": 19.1,
           "max_dd_pct": 37.3,
           "mar": 0.51,
-          "sharpe": 0.91
+          "sharpe": 0.92
         },
         "trades": 8,
         "win_rate_pct": 75.0,
@@ -2456,11 +2456,11 @@
           "mar": 1.39,
           "sharpe": 0.89,
           "hold": {
-            "multiplier": 0.8742916034654434,
-            "cagr_pct": -23.5,
+            "multiplier": 0.879930858637087,
+            "cagr_pct": -22.5,
             "max_dd_pct": 25.4,
-            "mar": -0.93,
-            "sharpe": -0.95
+            "mar": -0.89,
+            "sharpe": -0.9
           },
           "trades": 1,
           "win_rate_pct": 100.0
@@ -2474,11 +2474,11 @@
           "mar": 1.47,
           "sharpe": 1.06,
           "hold": {
-            "multiplier": 0.8919587971423825,
-            "cagr_pct": -10.8,
+            "multiplier": 0.8977120072152469,
+            "cagr_pct": -10.2,
             "max_dd_pct": 37.3,
-            "mar": -0.29,
-            "sharpe": -0.24
+            "mar": -0.27,
+            "sharpe": -0.22
           },
           "trades": 1,
           "win_rate_pct": 100.0
@@ -2492,11 +2492,11 @@
           "mar": 2.19,
           "sharpe": 1.57,
           "hold": {
-            "multiplier": 1.4311081492764661,
-            "cagr_pct": 19.6,
+            "multiplier": 1.4403389185072353,
+            "cagr_pct": 20.0,
             "max_dd_pct": 37.3,
-            "mar": 0.53,
-            "sharpe": 0.84
+            "mar": 0.54,
+            "sharpe": 0.85
           },
           "trades": 5,
           "win_rate_pct": 60.0
@@ -2510,11 +2510,11 @@
           "mar": 1.55,
           "sharpe": 1.43,
           "hold": {
-            "multiplier": 2.066019791094008,
-            "cagr_pct": 20.3,
+            "multiplier": 2.0793457943925233,
+            "cagr_pct": 20.5,
             "max_dd_pct": 37.3,
-            "mar": 0.54,
-            "sharpe": 1.0
+            "mar": 0.55,
+            "sharpe": 1.01
           },
           "trades": 8,
           "win_rate_pct": 75.0
@@ -2529,11 +2529,11 @@
           "mar": 1.55,
           "sharpe": 1.43,
           "hold": {
-            "multiplier": 2.066019791094008,
-            "cagr_pct": 20.3,
+            "multiplier": 2.0793457943925233,
+            "cagr_pct": 20.5,
             "max_dd_pct": 37.3,
-            "mar": 0.54,
-            "sharpe": 1.0
+            "mar": 0.55,
+            "sharpe": 1.01
           },
           "trades": 8,
           "win_rate_pct": 75.0
@@ -2562,11 +2562,11 @@
         "mar": 1.65,
         "sharpe": 1.44,
         "hold": {
-          "multiplier": 1.8365606653620352,
-          "cagr_pct": 18.4,
+          "multiplier": 1.850454990215264,
+          "cagr_pct": 18.7,
           "max_dd_pct": 36.1,
-          "mar": 0.51,
-          "sharpe": 0.91
+          "mar": 0.52,
+          "sharpe": 0.92
         },
         "trades": 7,
         "win_rate_pct": 71.4,
@@ -2588,73 +2588,73 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 0.9780406238188363,
           "cagr_pct": -4.3,
           "max_dd_pct": 5.7,
           "mar": -0.76,
           "sharpe": -0.77,
           "hold": {
-            "multiplier": 0.8686958212036081,
-            "cagr_pct": -24.5,
+            "multiplier": 0.8796136735201711,
+            "cagr_pct": -22.6,
             "max_dd_pct": 24.3,
-            "mar": -1.01,
-            "sharpe": -1.0
+            "mar": -0.93,
+            "sharpe": -0.9
           },
           "trades": 1,
           "win_rate_pct": 0.0
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.1218720251840264,
-          "cagr_pct": 12.2,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.1209053540570957,
+          "cagr_pct": 12.1,
           "max_dd_pct": 15.2,
           "mar": 0.8,
-          "sharpe": 0.67,
+          "sharpe": 0.66,
           "hold": {
-            "multiplier": 0.891686777896017,
-            "cagr_pct": -10.8,
+            "multiplier": 0.8976587438145981,
+            "cagr_pct": -10.2,
             "max_dd_pct": 36.1,
-            "mar": -0.3,
-            "sharpe": -0.24
+            "mar": -0.28,
+            "sharpe": -0.22
           },
           "trades": 1,
           "win_rate_pct": 0.0
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
+          "since": "2024-12-06",
+          "until": "2026-12-06",
           "multiplier": 1.6856837364753867,
           "cagr_pct": 29.9,
           "max_dd_pct": 15.2,
           "mar": 1.97,
           "sharpe": 1.43,
           "hold": {
-            "multiplier": 1.4300685714285715,
-            "cagr_pct": 19.6,
+            "multiplier": 1.4397906357061285,
+            "cagr_pct": 20.0,
             "max_dd_pct": 36.1,
-            "mar": 0.54,
-            "sharpe": 0.84
+            "mar": 0.55,
+            "sharpe": 0.85
           },
           "trades": 4,
           "win_rate_pct": 50.0
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 2.38059,
           "cagr_pct": 24.7,
           "max_dd_pct": 15.2,
           "mar": 1.63,
           "sharpe": 1.46,
           "hold": {
-            "multiplier": 2.0580756578947366,
-            "cagr_pct": 20.2,
+            "multiplier": 2.0736458333333334,
+            "cagr_pct": 20.4,
             "max_dd_pct": 36.1,
             "mar": 0.56,
-            "sharpe": 1.0
+            "sharpe": 1.01
           },
           "trades": 8,
           "win_rate_pct": 75.0
@@ -2662,18 +2662,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 2.38059,
           "cagr_pct": 24.7,
           "max_dd_pct": 15.2,
           "mar": 1.63,
           "sharpe": 1.46,
           "hold": {
-            "multiplier": 2.0580756578947366,
-            "cagr_pct": 20.2,
+            "multiplier": 2.0736458333333334,
+            "cagr_pct": 20.4,
             "max_dd_pct": 36.1,
             "mar": 0.56,
-            "sharpe": 1.0
+            "sharpe": 1.01
           },
           "trades": 8,
           "win_rate_pct": 75.0
@@ -2706,11 +2706,11 @@
         "mar": 9.95,
         "sharpe": 2.35,
         "hold": {
-          "multiplier": 1.6439874992535384,
-          "cagr_pct": 14.8,
+          "multiplier": 1.677010968011625,
+          "cagr_pct": 15.5,
           "max_dd_pct": 72.1,
           "mar": 0.21,
-          "sharpe": 0.52
+          "sharpe": 0.53
         },
         "trades": 126,
         "win_rate_pct": 58.7,
@@ -2740,11 +2740,11 @@
           "mar": 9.84,
           "sharpe": 2.02,
           "hold": {
-            "multiplier": 0.878354089782722,
-            "cagr_pct": -22.8,
+            "multiplier": 0.8959979580333309,
+            "cagr_pct": -19.7,
             "max_dd_pct": 48.6,
-            "mar": -0.47,
-            "sharpe": -0.29
+            "mar": -0.4,
+            "sharpe": -0.2
           },
           "trades": 15,
           "win_rate_pct": 46.7
@@ -2758,11 +2758,11 @@
           "mar": 5.25,
           "sharpe": 1.57,
           "hold": {
-            "multiplier": 0.5011377220074877,
-            "cagr_pct": -49.9,
+            "multiplier": 0.5112042863297391,
+            "cagr_pct": -48.9,
             "max_dd_pct": 56.5,
-            "mar": -0.88,
-            "sharpe": -1.1
+            "mar": -0.87,
+            "sharpe": -1.06
           },
           "trades": 24,
           "win_rate_pct": 54.2
@@ -2776,11 +2776,11 @@
           "mar": 5.3,
           "sharpe": 1.77,
           "hold": {
-            "multiplier": 0.33412357745943255,
-            "cagr_pct": -42.2,
+            "multiplier": 0.34083525837341866,
+            "cagr_pct": -41.6,
             "max_dd_pct": 72.1,
-            "mar": -0.59,
-            "sharpe": -0.61
+            "mar": -0.58,
+            "sharpe": -0.59
           },
           "trades": 68,
           "win_rate_pct": 55.9
@@ -2794,11 +2794,11 @@
           "mar": 10.48,
           "sharpe": 2.43,
           "hold": {
-            "multiplier": 2.4799515554309965,
-            "cagr_pct": 26.0,
+            "multiplier": 2.5297673859951155,
+            "cagr_pct": 26.6,
             "max_dd_pct": 72.1,
-            "mar": 0.36,
-            "sharpe": 0.68
+            "mar": 0.37,
+            "sharpe": 0.69
           },
           "trades": 138,
           "win_rate_pct": 58.7
@@ -2813,11 +2813,11 @@
           "mar": 10.48,
           "sharpe": 2.43,
           "hold": {
-            "multiplier": 2.4799515554309965,
-            "cagr_pct": 26.0,
+            "multiplier": 2.5297673859951155,
+            "cagr_pct": 26.6,
             "max_dd_pct": 72.1,
-            "mar": 0.36,
-            "sharpe": 0.68
+            "mar": 0.37,
+            "sharpe": 0.69
           },
           "trades": 138,
           "win_rate_pct": 58.7
@@ -2850,11 +2850,11 @@
         "mar": 14.69,
         "sharpe": 2.73,
         "hold": {
-          "multiplier": 1.6440125575331894,
-          "cagr_pct": 14.8,
+          "multiplier": 1.6770226408066617,
+          "cagr_pct": 15.5,
           "max_dd_pct": 72.1,
           "mar": 0.21,
-          "sharpe": 0.52
+          "sharpe": 0.53
         },
         "trades": 136,
         "win_rate_pct": 57.4,
@@ -2884,11 +2884,11 @@
           "mar": 7.35,
           "sharpe": 1.73,
           "hold": {
-            "multiplier": 0.8784348567773117,
-            "cagr_pct": -22.8,
+            "multiplier": 0.8960729262918472,
+            "cagr_pct": -19.7,
             "max_dd_pct": 48.6,
-            "mar": -0.47,
-            "sharpe": -0.29
+            "mar": -0.4,
+            "sharpe": -0.2
           },
           "trades": 16,
           "win_rate_pct": 43.8
@@ -2902,11 +2902,11 @@
           "mar": 10.51,
           "sharpe": 2.26,
           "hold": {
-            "multiplier": 0.5011851680627115,
-            "cagr_pct": -49.9,
+            "multiplier": 0.5112484513736392,
+            "cagr_pct": -48.9,
             "max_dd_pct": 56.5,
-            "mar": -0.88,
-            "sharpe": -1.1
+            "mar": -0.87,
+            "sharpe": -1.06
           },
           "trades": 29,
           "win_rate_pct": 51.7
@@ -2920,11 +2920,11 @@
           "mar": 10.77,
           "sharpe": 2.42,
           "hold": {
-            "multiplier": 0.334099283341128,
-            "cagr_pct": -42.2,
+            "multiplier": 0.34080765373292493,
+            "cagr_pct": -41.6,
             "max_dd_pct": 72.1,
-            "mar": -0.59,
-            "sharpe": -0.61
+            "mar": -0.58,
+            "sharpe": -0.59
           },
           "trades": 76,
           "win_rate_pct": 55.3
@@ -2938,11 +2938,11 @@
           "mar": 14.88,
           "sharpe": 2.78,
           "hold": {
-            "multiplier": 2.411453658536585,
-            "cagr_pct": 25.1,
+            "multiplier": 2.4598731707317074,
+            "cagr_pct": 25.8,
             "max_dd_pct": 72.1,
-            "mar": 0.35,
-            "sharpe": 0.67
+            "mar": 0.36,
+            "sharpe": 0.68
           },
           "trades": 148,
           "win_rate_pct": 57.4
@@ -2957,11 +2957,11 @@
           "mar": 14.88,
           "sharpe": 2.78,
           "hold": {
-            "multiplier": 2.411453658536585,
-            "cagr_pct": 25.1,
+            "multiplier": 2.4598731707317074,
+            "cagr_pct": 25.8,
             "max_dd_pct": 72.1,
-            "mar": 0.35,
-            "sharpe": 0.67
+            "mar": 0.36,
+            "sharpe": 0.68
           },
           "trades": 148,
           "win_rate_pct": 57.4
@@ -2989,21 +2989,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-ls.series.json",
       "summary": {
         "multiplier": 949.1328401006039,
-        "cagr_pct": 574.3,
+        "cagr_pct": 573.3,
         "max_dd_pct": 25.6,
-        "mar": 22.42,
+        "mar": 22.38,
         "sharpe": 2.89,
         "hold": {
-          "multiplier": 1.5398766233766232,
-          "cagr_pct": 12.8,
+          "multiplier": 1.6411948051948053,
+          "cagr_pct": 14.8,
           "max_dd_pct": 70.7,
-          "mar": 0.18,
-          "sharpe": 0.5
+          "mar": 0.21,
+          "sharpe": 0.53
         },
         "trades": 85,
         "win_rate_pct": 64.7,
         "max_dd_daily_pct": 25.6,
-        "mar_daily": 22.42,
+        "mar_daily": 22.38,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-10-28",
@@ -3020,73 +3020,73 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 1.5555637373194844,
-          "cagr_pct": 141.5,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 1.574721890208425,
+          "cagr_pct": 147.5,
           "max_dd_pct": 25.6,
-          "mar": 5.53,
-          "sharpe": 1.75,
+          "mar": 5.76,
+          "sharpe": 1.79,
           "hold": {
-            "multiplier": 0.8308201660652348,
-            "cagr_pct": -30.9,
+            "multiplier": 0.8959979580333309,
+            "cagr_pct": -19.7,
             "max_dd_pct": 48.1,
-            "mar": -0.64,
-            "sharpe": -0.52
+            "mar": -0.41,
+            "sharpe": -0.2
           },
           "trades": 12,
           "win_rate_pct": 58.3
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 2.6132438957761113,
-          "cagr_pct": 161.5,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 2.6109925785375516,
+          "cagr_pct": 161.3,
           "max_dd_pct": 25.6,
-          "mar": 6.31,
+          "mar": 6.3,
           "sharpe": 2.0,
           "hold": {
-            "multiplier": 0.47972592985196,
-            "cagr_pct": -52.1,
+            "multiplier": 0.5132556104079133,
+            "cagr_pct": -48.7,
             "max_dd_pct": 56.5,
-            "mar": -0.92,
-            "sharpe": -1.21
+            "mar": -0.86,
+            "sharpe": -1.06
           },
           "trades": 24,
           "win_rate_pct": 58.3
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 18.092101129715854,
-          "cagr_pct": 325.8,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 18.170419507358687,
+          "cagr_pct": 326.7,
           "max_dd_pct": 25.6,
-          "mar": 12.72,
-          "sharpe": 2.48,
+          "mar": 12.75,
+          "sharpe": 2.49,
           "hold": {
-            "multiplier": 0.3192786170126828,
-            "cagr_pct": -43.5,
+            "multiplier": 0.33625940284766254,
+            "cagr_pct": -42.0,
             "max_dd_pct": 70.7,
-            "mar": -0.62,
-            "sharpe": -0.64
+            "mar": -0.59,
+            "sharpe": -0.59
           },
           "trades": 45,
           "win_rate_pct": 66.7
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 1939.7048200000002,
-          "cagr_pct": 587.7,
+          "cagr_pct": 586.8,
           "max_dd_pct": 25.6,
-          "mar": 22.95,
-          "sharpe": 2.91,
+          "mar": 22.91,
+          "sharpe": 2.9,
           "hold": {
-            "multiplier": 2.3661335222453928,
-            "cagr_pct": 24.5,
+            "multiplier": 2.521816349540525,
+            "cagr_pct": 26.5,
             "max_dd_pct": 70.7,
-            "mar": 0.35,
-            "sharpe": 0.66
+            "mar": 0.38,
+            "sharpe": 0.69
           },
           "trades": 96,
           "win_rate_pct": 64.6
@@ -3094,18 +3094,18 @@
         "since_2022": null,
         "full": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 1939.7048200000002,
-          "cagr_pct": 587.7,
+          "cagr_pct": 586.8,
           "max_dd_pct": 25.6,
-          "mar": 22.95,
-          "sharpe": 2.91,
+          "mar": 22.91,
+          "sharpe": 2.9,
           "hold": {
-            "multiplier": 2.3661335222453928,
-            "cagr_pct": 24.5,
+            "multiplier": 2.521816349540525,
+            "cagr_pct": 26.5,
             "max_dd_pct": 70.7,
-            "mar": 0.35,
-            "sharpe": 0.66
+            "mar": 0.38,
+            "sharpe": 0.69
           },
           "trades": 96,
           "win_rate_pct": 64.6
@@ -3729,21 +3729,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-stocks.series.json",
       "summary": {
         "multiplier": 1000.3106472391984,
-        "cagr_pct": 584.2,
+        "cagr_pct": 583.2,
         "max_dd_pct": 22.6,
-        "mar": 25.83,
-        "sharpe": 3.06,
+        "mar": 25.78,
+        "sharpe": 3.05,
         "hold": {
-          "multiplier": 2.0649420738288837,
-          "cagr_pct": 22.4,
+          "multiplier": 2.230056846801468,
+          "cagr_pct": 25.0,
           "max_dd_pct": 77.6,
-          "mar": 0.29,
-          "sharpe": 0.64
+          "mar": 0.32,
+          "sharpe": 0.67
         },
         "trades": 94,
         "win_rate_pct": 64.9,
         "max_dd_daily_pct": 22.6,
-        "mar_daily": 25.83,
+        "mar_daily": 25.78,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-11-05",
@@ -3760,109 +3760,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
+          "since": "2026-06-06",
+          "until": "2026-12-06",
           "multiplier": 1.5055462806427127,
           "cagr_pct": 126.3,
           "max_dd_pct": 17.6,
           "mar": 7.16,
           "sharpe": 1.83,
           "hold": {
-            "multiplier": 0.8761576665513242,
-            "cagr_pct": -23.2,
+            "multiplier": 0.9657717381819995,
+            "cagr_pct": -6.7,
             "max_dd_pct": 53.3,
-            "mar": -0.44,
-            "sharpe": -0.15
+            "mar": -0.13,
+            "sharpe": 0.19
           },
           "trades": 11,
           "win_rate_pct": 54.5
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 1.565071329746889,
-          "cagr_pct": 56.6,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 1.5637230110216738,
+          "cagr_pct": 56.4,
           "max_dd_pct": 17.6,
-          "mar": 3.21,
-          "sharpe": 1.14,
+          "mar": 3.2,
+          "sharpe": 1.13,
           "hold": {
-            "multiplier": 0.4269317173079689,
-            "cagr_pct": -57.3,
+            "multiplier": 0.46436452195177014,
+            "cagr_pct": -53.6,
             "max_dd_pct": 61.2,
-            "mar": -0.94,
-            "sharpe": -1.08
+            "mar": -0.87,
+            "sharpe": -0.93
           },
           "trades": 23,
           "win_rate_pct": 52.2
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 5.256889395274745,
-          "cagr_pct": 129.4,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 5.062999280359546,
+          "cagr_pct": 125.1,
           "max_dd_pct": 20.9,
-          "mar": 6.18,
-          "sharpe": 1.8,
+          "mar": 5.97,
+          "sharpe": 1.77,
           "hold": {
-            "multiplier": 0.24677724361776565,
-            "cagr_pct": -50.3,
+            "multiplier": 0.26472613192955924,
+            "cagr_pct": -48.6,
             "max_dd_pct": 77.6,
-            "mar": -0.65,
-            "sharpe": -0.58
+            "mar": -0.63,
+            "sharpe": -0.52
           },
           "trades": 49,
           "win_rate_pct": 57.1
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 2121.966347678859,
-          "cagr_pct": 603.6,
+          "cagr_pct": 602.7,
           "max_dd_pct": 22.6,
-          "mar": 26.68,
+          "mar": 26.64,
           "sharpe": 3.07,
           "hold": {
-            "multiplier": 3.987267902052235,
-            "cagr_pct": 42.2,
+            "multiplier": 4.306093714539787,
+            "cagr_pct": 45.0,
             "max_dd_pct": 77.6,
-            "mar": 0.54,
-            "sharpe": 0.84
+            "mar": 0.58,
+            "sharpe": 0.86
           },
           "trades": 107,
           "win_rate_pct": 66.4
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 1866.2740348906723,
-          "cagr_pct": 361.4,
+          "cagr_pct": 361.0,
           "max_dd_pct": 37.4,
-          "mar": 9.66,
+          "mar": 9.65,
           "sharpe": 2.6,
           "hold": {
-            "multiplier": 0.32796849594579974,
-            "cagr_pct": -20.3,
+            "multiplier": 0.35419317528987415,
+            "cagr_pct": -19.0,
             "max_dd_pct": 92.0,
-            "mar": -0.22,
-            "sharpe": 0.16
+            "mar": -0.21,
+            "sharpe": 0.18
           },
           "trades": 120,
           "win_rate_pct": 62.5
         },
         "full": {
           "since": "2021-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 5151.00965,
-          "cagr_pct": 323.2,
+          "cagr_pct": 322.9,
           "max_dd_pct": 37.4,
-          "mar": 8.64,
+          "mar": 8.63,
           "sharpe": 2.53,
           "hold": {
-            "multiplier": 8.60895,
-            "cagr_pct": 43.8,
+            "multiplier": 9.29733,
+            "cagr_pct": 45.7,
             "max_dd_pct": 94.4,
-            "mar": 0.46,
-            "sharpe": 0.86
+            "mar": 0.48,
+            "sharpe": 0.87
           },
           "trades": 130,
           "win_rate_pct": 61.5
@@ -3892,21 +3892,21 @@
       "series_url": "https://how-cl.github.io/strategya-web/latest/rotation-1d-ls-stocks.series.json",
       "summary": {
         "multiplier": 4290.337668675123,
-        "cagr_pct": 926.3,
+        "cagr_pct": 924.4,
         "max_dd_pct": 22.6,
-        "mar": 40.94,
-        "sharpe": 3.45,
+        "mar": 40.86,
+        "sharpe": 3.44,
         "hold": {
-          "multiplier": 2.0649420738288837,
-          "cagr_pct": 22.4,
+          "multiplier": 2.230056846801468,
+          "cagr_pct": 25.0,
           "max_dd_pct": 77.6,
-          "mar": 0.29,
-          "sharpe": 0.64
+          "mar": 0.32,
+          "sharpe": 0.67
         },
         "trades": 104,
         "win_rate_pct": 67.3,
         "max_dd_daily_pct": 22.6,
-        "mar_daily": 40.94,
+        "mar_daily": 40.86,
         "max_dd_source": "daily",
         "last_change": {
           "date": "2026-11-05",
@@ -3923,109 +3923,109 @@
       },
       "kpis_by_window": {
         "6m": {
-          "since": "2026-06-05",
-          "until": "2026-12-05",
-          "multiplier": 1.5047825546468303,
-          "cagr_pct": 126.1,
+          "since": "2026-06-06",
+          "until": "2026-12-06",
+          "multiplier": 1.5233152851049596,
+          "cagr_pct": 131.6,
           "max_dd_pct": 17.6,
-          "mar": 7.15,
-          "sharpe": 1.79,
+          "mar": 7.46,
+          "sharpe": 1.84,
           "hold": {
-            "multiplier": 0.8761576665513242,
-            "cagr_pct": -23.2,
+            "multiplier": 0.9657717381819995,
+            "cagr_pct": -6.7,
             "max_dd_pct": 53.3,
-            "mar": -0.44,
-            "sharpe": -0.15
+            "mar": -0.13,
+            "sharpe": 0.19
           },
           "trades": 11,
           "win_rate_pct": 54.5
         },
         "1y": {
-          "since": "2025-12-05",
-          "until": "2026-12-05",
-          "multiplier": 2.2307722185605283,
-          "cagr_pct": 123.2,
+          "since": "2025-12-06",
+          "until": "2026-12-06",
+          "multiplier": 2.2288503941164817,
+          "cagr_pct": 123.0,
           "max_dd_pct": 21.2,
-          "mar": 5.81,
+          "mar": 5.8,
           "sharpe": 1.76,
           "hold": {
-            "multiplier": 0.4269317173079689,
-            "cagr_pct": -57.3,
+            "multiplier": 0.46436452195177014,
+            "cagr_pct": -53.6,
             "max_dd_pct": 61.2,
-            "mar": -0.94,
-            "sharpe": -1.08
+            "mar": -0.87,
+            "sharpe": -0.93
           },
           "trades": 27,
           "win_rate_pct": 51.9
         },
         "2y": {
-          "since": "2024-12-05",
-          "until": "2026-12-05",
-          "multiplier": 15.263852899568404,
-          "cagr_pct": 291.1,
+          "since": "2024-12-06",
+          "until": "2026-12-06",
+          "multiplier": 14.700875328048753,
+          "cagr_pct": 283.8,
           "max_dd_pct": 21.2,
-          "mar": 13.73,
-          "sharpe": 2.51,
+          "mar": 13.39,
+          "sharpe": 2.48,
           "hold": {
-            "multiplier": 0.24677724361776565,
-            "cagr_pct": -50.3,
+            "multiplier": 0.26472613192955924,
+            "cagr_pct": -48.6,
             "max_dd_pct": 77.6,
-            "mar": -0.65,
-            "sharpe": -0.58
+            "mar": -0.63,
+            "sharpe": -0.52
           },
           "trades": 56,
           "win_rate_pct": 60.7
         },
         "since_2023": {
           "since": "2023-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 9060.600534491594,
-          "cagr_pct": 918.4,
+          "cagr_pct": 916.7,
           "max_dd_pct": 22.6,
-          "mar": 40.6,
+          "mar": 40.52,
           "sharpe": 3.42,
           "hold": {
-            "multiplier": 3.987267902052235,
-            "cagr_pct": 42.2,
+            "multiplier": 4.306093714539787,
+            "cagr_pct": 45.0,
             "max_dd_pct": 77.6,
-            "mar": 0.54,
-            "sharpe": 0.84
+            "mar": 0.58,
+            "sharpe": 0.86
           },
           "trades": 117,
           "win_rate_pct": 68.4
         },
         "since_2022": {
           "since": "2022-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 11276.435303708266,
-          "cagr_pct": 564.8,
+          "cagr_pct": 564.1,
           "max_dd_pct": 32.7,
-          "mar": 17.25,
+          "mar": 17.23,
           "sharpe": 2.93,
           "hold": {
-            "multiplier": 0.32796849594579974,
-            "cagr_pct": -20.3,
+            "multiplier": 0.35419317528987415,
+            "cagr_pct": -19.0,
             "max_dd_pct": 92.0,
-            "mar": -0.22,
-            "sharpe": 0.16
+            "mar": -0.21,
+            "sharpe": 0.18
           },
           "trades": 137,
           "win_rate_pct": 65.0
         },
         "full": {
           "since": "2021-01-01",
-          "until": "2026-12-05",
+          "until": "2026-12-06",
           "multiplier": 31123.525260000002,
-          "cagr_pct": 473.3,
+          "cagr_pct": 472.8,
           "max_dd_pct": 32.7,
-          "mar": 14.45,
+          "mar": 14.44,
           "sharpe": 2.82,
           "hold": {
-            "multiplier": 8.60895,
-            "cagr_pct": 43.8,
+            "multiplier": 9.29733,
+            "cagr_pct": 45.7,
             "max_dd_pct": 94.4,
-            "mar": 0.46,
-            "sharpe": 0.86
+            "mar": 0.48,
+            "sharpe": 0.87
           },
           "trades": 147,
           "win_rate_pct": 63.9
@@ -4194,7 +4194,7 @@
   ],
   "summary_window": {
     "since": "2023-05-03",
-    "until": "2026-12-06",
+    "until": "2026-12-07",
     "ranked_by": "mar",
     "note": "KPIs recomputed on a common window so products are comparable; they differ from each ficha, which uses its own window.",
     "drawdown_note": "max_dd_pct and mar use the drawdown published on each ficha: the harder of its monthly curve and the TradingView reading, never above the daily mark-to-market one. max_dd_daily_pct and mar_daily keep the daily mark-to-market reading. max_dd_source names which one applies.",
