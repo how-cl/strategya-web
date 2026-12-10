@@ -11,9 +11,9 @@
  "rule": "Long when Chandelier Exit (ATR 22, multiplier 3, close extremes) turns to buy; cash when it turns to sell.",
  "credit": "Chandelier Exit by everget (GPL-3.0): https://www.tradingview.com/script/AqXxNS7j-Chandelier-Exit-everget/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-09T00:05:00Z",
- "decision_bar": "2026-12-08",
- "valid_until_utc": "2026-12-10T00:45:00Z",
+ "generated_at_utc": "2026-12-10T00:05:00Z",
+ "decision_bar": "2026-12-09",
+ "valid_until_utc": "2026-12-11T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-08",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-08",
-   "until": "2026-12-08",
+   "since": "2026-06-09",
+   "until": "2026-12-09",
    "cagr_pct": 86.6,
    "max_dd_pct": 10.9,
    "mar": 7.92,
    "sharpe": 1.8,
    "hold": {
-    "cagr_pct": -28.5,
+    "cagr_pct": -15.1,
     "max_dd_pct": 52.1,
-    "mar": -0.55,
-    "sharpe": -0.31,
-    "return_pct": -15.46
+    "mar": -0.29,
+    "sharpe": -0.01,
+    "return_pct": -7.89
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -45,18 +45,18 @@
    "return_pct": 36.7
   },
   "1y": {
-   "since": "2025-12-08",
-   "until": "2026-12-08",
+   "since": "2025-12-09",
+   "until": "2026-12-09",
    "cagr_pct": -8.1,
    "max_dd_pct": 35.0,
    "mar": -0.23,
    "sharpe": -0.09,
    "hold": {
-    "cagr_pct": -54.3,
+    "cagr_pct": -54.5,
     "max_dd_pct": 60.4,
     "mar": -0.9,
-    "sharpe": -0.97,
-    "return_pct": -54.25
+    "sharpe": -0.98,
+    "return_pct": -54.49
    },
    "trades": 4,
    "win_rate_pct": 25.0,
@@ -64,37 +64,37 @@
    "return_pct": -8.08
   },
   "2y": {
-   "since": "2024-12-08",
-   "until": "2026-12-08",
-   "cagr_pct": 16.4,
+   "since": "2024-12-09",
+   "until": "2026-12-09",
+   "cagr_pct": 20.9,
    "max_dd_pct": 51.1,
-   "mar": 0.32,
-   "sharpe": 0.56,
+   "mar": 0.41,
+   "sharpe": 0.66,
    "hold": {
-    "cagr_pct": -40.3,
+    "cagr_pct": -36.2,
     "max_dd_pct": 72.5,
-    "mar": -0.56,
-    "sharpe": -0.41,
-    "return_pct": -64.31
+    "mar": -0.5,
+    "sharpe": -0.31,
+    "return_pct": -59.32
    },
    "trades": 8,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 40.2,
-   "return_pct": 35.46
+   "time_in_market_pct": 40.1,
+   "return_pct": 46.12
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-08",
+   "until": "2026-12-09",
    "cagr_pct": 29.1,
    "max_dd_pct": 51.1,
    "mar": 0.57,
    "sharpe": 0.82,
    "hold": {
-    "cagr_pct": 4.5,
+    "cagr_pct": 6.0,
     "max_dd_pct": 72.5,
-    "mar": 0.06,
-    "sharpe": 0.38,
-    "return_pct": 19.06
+    "mar": 0.08,
+    "sharpe": 0.41,
+    "return_pct": 25.81
    },
    "trades": 17,
    "win_rate_pct": 47.1,
@@ -103,17 +103,17 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-08",
+   "until": "2026-12-09",
    "cagr_pct": 11.2,
    "max_dd_pct": 51.1,
    "mar": 0.22,
    "sharpe": 0.46,
    "hold": {
-    "cagr_pct": -17.8,
+    "cagr_pct": -16.9,
     "max_dd_pct": 74.0,
-    "mar": -0.24,
-    "sharpe": 0.06,
-    "return_pct": -62.05
+    "mar": -0.23,
+    "sharpe": 0.07,
+    "return_pct": -59.9
    },
    "trades": 23,
    "win_rate_pct": 43.5,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-08",
-   "cagr_pct": 57.6,
+   "until": "2026-12-09",
+   "cagr_pct": 57.5,
    "max_dd_pct": 58.0,
    "mar": 0.99,
    "sharpe": 1.11,
    "hold": {
-    "cagr_pct": 7.4,
+    "cagr_pct": 8.1,
     "max_dd_pct": 94.0,
-    "mar": 0.08,
-    "sharpe": 0.51,
-    "return_pct": 89.3
+    "mar": 0.09,
+    "sharpe": 0.52,
+    "return_pct": 100.02
    },
    "trades": 37,
    "win_rate_pct": 51.4,
