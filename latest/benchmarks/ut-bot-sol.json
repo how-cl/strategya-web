@@ -11,140 +11,140 @@
  "rule": "Long on the UT Bot buy signal (ATR 10, key value 1); cash on its sell signal.",
  "credit": "UT Bot Alerts by QuantNomad, open source on TradingView: https://www.tradingview.com/script/n8ss8BID-UT-Bot-Alerts/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-13T00:06:00Z",
- "decision_bar": "2026-12-12",
- "valid_until_utc": "2026-12-14T00:45:00Z",
+ "generated_at_utc": "2026-12-14T00:05:00Z",
+ "decision_bar": "2026-12-13",
+ "valid_until_utc": "2026-12-15T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-12",
-  "action": "SELL at next open"
+  "action": "STAY IN CASH"
  },
  "last_trade": {
-  "entry_date": "2026-09-19",
-  "exit_date": "2026-10-08",
-  "return_pct": 2.97
+  "entry_date": "2026-12-10",
+  "exit_date": "2026-12-13",
+  "return_pct": -8.63
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-12",
-   "until": "2026-12-12",
-   "cagr_pct": 55.2,
-   "max_dd_pct": 18.9,
-   "mar": 2.92,
-   "sharpe": 1.39,
+   "since": "2026-06-13",
+   "until": "2026-12-13",
+   "cagr_pct": 45.5,
+   "max_dd_pct": 19.0,
+   "mar": 2.4,
+   "sharpe": 1.22,
    "hold": {
-    "cagr_pct": -26.9,
+    "cagr_pct": -30.5,
     "max_dd_pct": 53.6,
-    "mar": -0.5,
-    "sharpe": -0.2,
-    "return_pct": -14.53
+    "mar": -0.57,
+    "sharpe": -0.28,
+    "return_pct": -16.64
    },
-   "trades": 5,
-   "win_rate_pct": 60.0,
-   "time_in_market_pct": 38.6,
-   "return_pct": 24.63
+   "trades": 6,
+   "win_rate_pct": 50.0,
+   "time_in_market_pct": 38.0,
+   "return_pct": 20.68
   },
   "1y": {
-   "since": "2025-12-12",
-   "until": "2026-12-12",
-   "cagr_pct": 3.3,
+   "since": "2025-12-13",
+   "until": "2026-12-13",
+   "cagr_pct": 3.2,
    "max_dd_pct": 33.4,
    "mar": 0.1,
    "sharpe": 0.27,
    "hold": {
-    "cagr_pct": -56.8,
+    "cagr_pct": -56.9,
     "max_dd_pct": 61.4,
     "mar": -0.93,
     "sharpe": -1.0,
-    "return_pct": -56.82
+    "return_pct": -56.83
    },
-   "trades": 14,
-   "win_rate_pct": 50.0,
+   "trades": 15,
+   "win_rate_pct": 46.7,
    "time_in_market_pct": 40.2,
-   "return_pct": 3.29
+   "return_pct": 3.19
   },
   "2y": {
-   "since": "2024-12-12",
-   "until": "2026-12-12",
-   "cagr_pct": 15.2,
+   "since": "2024-12-13",
+   "until": "2026-12-13",
+   "cagr_pct": 15.1,
    "max_dd_pct": 47.3,
    "mar": 0.32,
    "sharpe": 0.53,
    "hold": {
-    "cagr_pct": -49.9,
+    "cagr_pct": -49.5,
     "max_dd_pct": 78.4,
-    "mar": -0.64,
-    "sharpe": -0.52,
-    "return_pct": -74.84
+    "mar": -0.63,
+    "sharpe": -0.51,
+    "return_pct": -74.43
    },
-   "trades": 31,
-   "win_rate_pct": 41.9,
+   "trades": 32,
+   "win_rate_pct": 40.6,
    "time_in_market_pct": 42.8,
-   "return_pct": 32.65
+   "return_pct": 32.52
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-12",
-   "cagr_pct": 81.8,
+   "until": "2026-12-13",
+   "cagr_pct": 81.6,
    "max_dd_pct": 47.3,
    "mar": 1.73,
    "sharpe": 1.29,
    "hold": {
-    "cagr_pct": 55.6,
+    "cagr_pct": 55.8,
     "max_dd_pct": 78.4,
     "mar": 0.71,
     "sharpe": 0.94,
-    "return_pct": 471.67
+    "return_pct": 475.28
    },
-   "trades": 69,
-   "win_rate_pct": 42.0,
+   "trades": 70,
+   "win_rate_pct": 41.4,
    "time_in_market_pct": 47.2,
-   "return_pct": 956.09
+   "return_pct": 955.04
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-12",
-   "cagr_pct": 37.4,
+   "until": "2026-12-13",
+   "cagr_pct": 37.3,
    "max_dd_pct": 59.5,
    "mar": 0.63,
    "sharpe": 0.82,
    "hold": {
-    "cagr_pct": -20.6,
+    "cagr_pct": -20.5,
     "max_dd_pct": 94.6,
     "mar": -0.22,
-    "sharpe": 0.21,
-    "return_pct": -68.11
+    "sharpe": 0.22,
+    "return_pct": -67.9
    },
-   "trades": 87,
-   "win_rate_pct": 37.9,
+   "trades": 88,
+   "win_rate_pct": 37.5,
    "time_in_market_pct": 46.2,
-   "return_pct": 380.66
+   "return_pct": 380.18
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-12",
-   "cagr_pct": 71.7,
+   "until": "2026-12-13",
+   "cagr_pct": 71.6,
    "max_dd_pct": 67.4,
    "mar": 1.06,
    "sharpe": 1.09,
    "hold": {
-    "cagr_pct": 56.8,
+    "cagr_pct": 57.0,
     "max_dd_pct": 96.3,
     "mar": 0.59,
     "sharpe": 0.96,
-    "return_pct": 1631.39
+    "return_pct": 1642.31
    },
-   "trades": 114,
-   "win_rate_pct": 38.6,
+   "trades": 115,
+   "win_rate_pct": 38.3,
    "time_in_market_pct": 48.0,
-   "return_pct": 2971.29
+   "return_pct": 2968.22
   }
  },
  "history": {
   "facts": {
-   "closed_trades": 114,
+   "closed_trades": 115,
    "winning_trades": 44,
-   "win_rate_pct": 38.6,
+   "win_rate_pct": 38.3,
    "avg_trade_days": 9.7,
    "best_trade": {
     "entry_date": "2021-01-25",
@@ -157,7 +157,7 @@
     "return_pct": -29.89
    },
    "max_losing_streak": 7,
-   "return_without_top3_pct": 265.6,
+   "return_without_top3_pct": 234.0,
    "years": [
     {
      "year": 2021,
@@ -194,8 +194,8 @@
    "worst_year_vs_hold": 2021
   },
   "text": {
-   "en": "Since 2020 this rule closed 114 trades and won 44 (39%). A trade lasts 10 days on average. Its best trade was +127% (January 2021 to February 2021) and its worst \u221230% (September 2020). Without its three best trades, the other 111 together still gain 266%. Its worst streak was 7 losses in a row. In 2025 it returned +28%; buying and holding Solana returned \u221234%. In 2021 it returned +1,596%; buying and holding Solana returned +11,178%. One of the fastest rules on the table: it trades every few days, so commission weighs on it.",
-   "es": "Desde 2020 esta regla cerr\u00f3 114 operaciones y gan\u00f3 en 44 (39\u00a0%). Una operaci\u00f3n dura en promedio 10 d\u00edas. La mejor fue +127\u00a0% (enero de 2021 a febrero de 2021) y la peor \u221230\u00a0% (septiembre de 2020). Sin sus tres mejores operaciones, las otras 111 juntas igual ganan 266\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2025 rindi\u00f3 +28\u00a0%; comprar y mantener Solana rindi\u00f3 \u221234\u00a0%. En 2021 rindi\u00f3 +1.596\u00a0%; comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Es de las reglas m\u00e1s r\u00e1pidas de la tabla: opera cada pocos d\u00edas, as\u00ed que la comisi\u00f3n pesa."
+   "en": "Since 2020 this rule closed 115 trades and won 44 (38%). A trade lasts 10 days on average. Its best trade was +127% (January 2021 to February 2021) and its worst \u221230% (September 2020). Without its three best trades, the other 112 together still gain 234%. Its worst streak was 7 losses in a row. In 2025 it returned +28%; buying and holding Solana returned \u221234%. In 2021 it returned +1,596%; buying and holding Solana returned +11,178%. One of the fastest rules on the table: it trades every few days, so commission weighs on it.",
+   "es": "Desde 2020 esta regla cerr\u00f3 115 operaciones y gan\u00f3 en 44 (38\u00a0%). Una operaci\u00f3n dura en promedio 10 d\u00edas. La mejor fue +127\u00a0% (enero de 2021 a febrero de 2021) y la peor \u221230\u00a0% (septiembre de 2020). Sin sus tres mejores operaciones, las otras 112 juntas igual ganan 234\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2025 rindi\u00f3 +28\u00a0%; comprar y mantener Solana rindi\u00f3 \u221234\u00a0%. En 2021 rindi\u00f3 +1.596\u00a0%; comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Es de las reglas m\u00e1s r\u00e1pidas de la tabla: opera cada pocos d\u00edas, as\u00ed que la comisi\u00f3n pesa."
   }
  },
  "validation": {
