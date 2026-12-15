@@ -11,9 +11,9 @@
  "rule": "Long when the SAR dots flip below the price; cash when they flip above (0.02, 0.02, 0.2).",
  "credit": "Parabolic SAR by J. Welles Wilder (public domain), TradingView default settings",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-14T00:05:00Z",
- "decision_bar": "2026-12-13",
- "valid_until_utc": "2026-12-15T00:45:00Z",
+ "generated_at_utc": "2026-12-15T00:05:00Z",
+ "decision_bar": "2026-12-14",
+ "valid_until_utc": "2026-12-16T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-03",
@@ -26,37 +26,37 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-13",
-   "until": "2026-12-13",
-   "cagr_pct": 14.4,
+   "since": "2026-06-14",
+   "until": "2026-12-14",
+   "cagr_pct": 7.0,
    "max_dd_pct": 19.6,
-   "mar": 0.73,
-   "sharpe": 0.57,
+   "mar": 0.36,
+   "sharpe": 0.37,
    "hold": {
-    "cagr_pct": -30.5,
-    "max_dd_pct": 53.6,
-    "mar": -0.57,
-    "sharpe": -0.28,
-    "return_pct": -16.64
+    "cagr_pct": -38.5,
+    "max_dd_pct": 54.3,
+    "mar": -0.71,
+    "sharpe": -0.48,
+    "return_pct": -21.6
    },
    "trades": 7,
    "win_rate_pct": 57.1,
-   "time_in_market_pct": 45.7,
-   "return_pct": 6.95
+   "time_in_market_pct": 45.1,
+   "return_pct": 3.44
   },
   "1y": {
-   "since": "2025-12-13",
-   "until": "2026-12-13",
+   "since": "2025-12-14",
+   "until": "2026-12-14",
    "cagr_pct": 4.6,
    "max_dd_pct": 22.1,
    "mar": 0.21,
    "sharpe": 0.3,
    "hold": {
-    "cagr_pct": -56.9,
-    "max_dd_pct": 61.4,
-    "mar": -0.93,
+    "cagr_pct": -56.8,
+    "max_dd_pct": 61.9,
+    "mar": -0.92,
     "sharpe": -1.0,
-    "return_pct": -56.83
+    "return_pct": -56.82
    },
    "trades": 13,
    "win_rate_pct": 46.2,
@@ -64,18 +64,18 @@
    "return_pct": 4.59
   },
   "2y": {
-   "since": "2024-12-13",
-   "until": "2026-12-13",
+   "since": "2024-12-14",
+   "until": "2026-12-14",
    "cagr_pct": -19.1,
    "max_dd_pct": 53.3,
    "mar": -0.36,
    "sharpe": -0.2,
    "hold": {
-    "cagr_pct": -49.5,
-    "max_dd_pct": 78.4,
+    "cagr_pct": -49.6,
+    "max_dd_pct": 78.7,
     "mar": -0.63,
-    "sharpe": -0.51,
-    "return_pct": -74.43
+    "sharpe": -0.52,
+    "return_pct": -74.59
    },
    "trades": 28,
    "win_rate_pct": 42.9,
@@ -84,17 +84,17 @@
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-13",
-   "cagr_pct": 57.8,
+   "until": "2026-12-14",
+   "cagr_pct": 57.7,
    "max_dd_pct": 53.3,
    "mar": 1.08,
    "sharpe": 1.03,
    "hold": {
-    "cagr_pct": 55.8,
-    "max_dd_pct": 78.4,
-    "mar": 0.71,
-    "sharpe": 0.94,
-    "return_pct": 475.28
+    "cagr_pct": 54.6,
+    "max_dd_pct": 78.7,
+    "mar": 0.69,
+    "sharpe": 0.93,
+    "return_pct": 459.36
    },
    "trades": 57,
    "win_rate_pct": 49.1,
@@ -103,36 +103,36 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-13",
+   "until": "2026-12-14",
    "cagr_pct": 26.7,
    "max_dd_pct": 53.3,
    "mar": 0.5,
    "sharpe": 0.68,
    "hold": {
-    "cagr_pct": -20.5,
+    "cagr_pct": -21.0,
     "max_dd_pct": 94.6,
     "mar": -0.22,
-    "sharpe": 0.22,
-    "return_pct": -67.9
+    "sharpe": 0.21,
+    "return_pct": -68.79
    },
    "trades": 70,
    "win_rate_pct": 42.9,
-   "time_in_market_pct": 47.6,
+   "time_in_market_pct": 47.5,
    "return_pct": 222.09
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-13",
-   "cagr_pct": 95.3,
+   "until": "2026-12-14",
+   "cagr_pct": 95.2,
    "max_dd_pct": 66.4,
    "mar": 1.43,
    "sharpe": 1.24,
    "hold": {
-    "cagr_pct": 57.0,
+    "cagr_pct": 56.2,
     "max_dd_pct": 96.3,
-    "mar": 0.59,
-    "sharpe": 0.96,
-    "return_pct": 1642.31
+    "mar": 0.58,
+    "sharpe": 0.95,
+    "return_pct": 1594.1
    },
    "trades": 91,
    "win_rate_pct": 44.0,
