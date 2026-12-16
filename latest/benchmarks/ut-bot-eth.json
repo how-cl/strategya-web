@@ -11,99 +11,99 @@
  "rule": "Long on the UT Bot buy signal (ATR 10, key value 1); cash on its sell signal.",
  "credit": "UT Bot Alerts by QuantNomad, open source on TradingView: https://www.tradingview.com/script/n8ss8BID-UT-Bot-Alerts/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-15T00:05:00Z",
- "decision_bar": "2026-12-14",
- "valid_until_utc": "2026-12-16T00:45:00Z",
+ "generated_at_utc": "2026-12-16T00:05:00Z",
+ "decision_bar": "2026-12-15",
+ "valid_until_utc": "2026-12-17T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-14",
-  "action": "SELL at next open"
+  "action": "STAY IN CASH"
  },
  "last_trade": {
-  "entry_date": "2026-11-05",
-  "exit_date": "2026-11-06",
-  "return_pct": -7.89
+  "entry_date": "2026-12-10",
+  "exit_date": "2026-12-15",
+  "return_pct": -8.5
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-14",
-   "until": "2026-12-14",
-   "cagr_pct": 2.8,
-   "max_dd_pct": 24.8,
-   "mar": 0.11,
-   "sharpe": 0.26,
+   "since": "2026-06-15",
+   "until": "2026-12-15",
+   "cagr_pct": -5.3,
+   "max_dd_pct": 24.9,
+   "mar": -0.21,
+   "sharpe": 0.06,
    "hold": {
-    "cagr_pct": -35.6,
+    "cagr_pct": -40.8,
     "max_dd_pct": 52.1,
-    "mar": -0.68,
-    "sharpe": -0.48,
-    "return_pct": -19.76
+    "mar": -0.78,
+    "sharpe": -0.63,
+    "return_pct": -23.1
    },
-   "trades": 6,
-   "win_rate_pct": 33.3,
-   "time_in_market_pct": 53.3,
-   "return_pct": 1.41
+   "trades": 7,
+   "win_rate_pct": 28.6,
+   "time_in_market_pct": 52.7,
+   "return_pct": -2.67
   },
   "1y": {
-   "since": "2025-12-14",
-   "until": "2026-12-14",
-   "cagr_pct": -16.3,
+   "since": "2025-12-15",
+   "until": "2026-12-15",
+   "cagr_pct": -16.4,
    "max_dd_pct": 28.0,
    "mar": -0.58,
-   "sharpe": -0.26,
+   "sharpe": -0.27,
    "hold": {
-    "cagr_pct": -54.8,
+    "cagr_pct": -53.4,
     "max_dd_pct": 60.4,
-    "mar": -0.91,
-    "sharpe": -0.99,
-    "return_pct": -54.8
+    "mar": -0.89,
+    "sharpe": -0.94,
+    "return_pct": -53.41
    },
-   "trades": 16,
-   "win_rate_pct": 37.5,
+   "trades": 17,
+   "win_rate_pct": 35.3,
    "time_in_market_pct": 50.0,
-   "return_pct": -16.29
+   "return_pct": -16.37
   },
   "2y": {
-   "since": "2024-12-14",
-   "until": "2026-12-14",
-   "cagr_pct": -10.6,
+   "since": "2024-12-15",
+   "until": "2026-12-15",
+   "cagr_pct": -11.7,
    "max_dd_pct": 56.4,
-   "mar": -0.19,
-   "sharpe": -0.0,
+   "mar": -0.21,
+   "sharpe": -0.03,
    "hold": {
-    "cagr_pct": -40.2,
+    "cagr_pct": -41.0,
     "max_dd_pct": 72.5,
-    "mar": -0.55,
-    "sharpe": -0.4,
-    "return_pct": -64.22
+    "mar": -0.57,
+    "sharpe": -0.42,
+    "return_pct": -65.11
    },
-   "trades": 35,
-   "win_rate_pct": 34.3,
-   "time_in_market_pct": 48.0,
-   "return_pct": -20.12
+   "trades": 36,
+   "win_rate_pct": 33.3,
+   "time_in_market_pct": 47.9,
+   "return_pct": -21.99
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-14",
+   "until": "2026-12-15",
    "cagr_pct": 11.2,
    "max_dd_pct": 58.6,
    "mar": 0.19,
    "sharpe": 0.46,
    "hold": {
-    "cagr_pct": 3.7,
+    "cagr_pct": 3.6,
     "max_dd_pct": 72.5,
     "mar": 0.05,
     "sharpe": 0.37,
-    "return_pct": 15.35
+    "return_pct": 15.07
    },
-   "trades": 71,
-   "win_rate_pct": 35.2,
-   "time_in_market_pct": 49.9,
-   "return_pct": 52.11
+   "trades": 72,
+   "win_rate_pct": 34.7,
+   "time_in_market_pct": 49.8,
+   "return_pct": 51.96
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-14",
+   "until": "2026-12-15",
    "cagr_pct": -3.4,
    "max_dd_pct": 58.6,
    "mar": -0.06,
@@ -113,16 +113,16 @@
     "max_dd_pct": 74.0,
     "mar": -0.25,
     "sharpe": 0.05,
-    "return_pct": -63.23
+    "return_pct": -63.32
    },
-   "trades": 91,
-   "win_rate_pct": 36.3,
-   "time_in_market_pct": 48.9,
-   "return_pct": -15.55
+   "trades": 92,
+   "win_rate_pct": 35.9,
+   "time_in_market_pct": 48.8,
+   "return_pct": -15.64
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-14",
+   "until": "2026-12-15",
    "cagr_pct": 24.6,
    "max_dd_pct": 66.2,
    "mar": 0.37,
@@ -132,19 +132,19 @@
     "max_dd_pct": 94.0,
     "mar": 0.07,
     "sharpe": 0.51,
-    "return_pct": 83.39
+    "return_pct": 82.95
    },
-   "trades": 167,
-   "win_rate_pct": 38.9,
-   "time_in_market_pct": 51.7,
-   "return_pct": 617.3
+   "trades": 168,
+   "win_rate_pct": 38.7,
+   "time_in_market_pct": 51.6,
+   "return_pct": 616.58
   }
  },
  "history": {
   "facts": {
-   "closed_trades": 167,
+   "closed_trades": 168,
    "winning_trades": 65,
-   "win_rate_pct": 38.9,
+   "win_rate_pct": 38.7,
    "avg_trade_days": 10.1,
    "best_trade": {
     "entry_date": "2020-12-27",
@@ -157,7 +157,7 @@
     "return_pct": -28.13
    },
    "max_losing_streak": 10,
-   "return_without_top3_pct": 72.1,
+   "return_without_top3_pct": 57.4,
    "years": [
     {
      "year": 2018,
@@ -212,8 +212,8 @@
    "worst_year_vs_hold": 2020
   },
   "text": {
-   "en": "Since 2018 this rule closed 167 trades and won 65 (39%). A trade lasts 10 days on average. Its best trade was +70% (December 2020 to January 2021) and its worst \u221228% (January 2018). Without its three best trades, the other 164 together still gain 72%. Its worst streak was 10 losses in a row. In 2018 it returned \u221222%; buying and holding Ethereum returned \u221283%. In 2020 it returned +212%; buying and holding Ethereum returned +470%. One of the fastest rules on the table: it trades every few days, so commission weighs on it.",
-   "es": "Desde 2018 esta regla cerr\u00f3 167 operaciones y gan\u00f3 en 65 (39\u00a0%). Una operaci\u00f3n dura en promedio 10 d\u00edas. La mejor fue +70\u00a0% (diciembre de 2020 a enero de 2021) y la peor \u221228\u00a0% (enero de 2018). Sin sus tres mejores operaciones, las otras 164 juntas igual ganan 72\u00a0%. Su peor racha fue de 10 p\u00e9rdidas seguidas. En 2018 rindi\u00f3 \u221222\u00a0%; comprar y mantener Ethereum rindi\u00f3 \u221283\u00a0%. En 2020 rindi\u00f3 +212\u00a0%; comprar y mantener Ethereum rindi\u00f3 +470\u00a0%. Es de las reglas m\u00e1s r\u00e1pidas de la tabla: opera cada pocos d\u00edas, as\u00ed que la comisi\u00f3n pesa."
+   "en": "Since 2018 this rule closed 168 trades and won 65 (39%). A trade lasts 10 days on average. Its best trade was +70% (December 2020 to January 2021) and its worst \u221228% (January 2018). Without its three best trades, the other 165 together still gain 57%. Its worst streak was 10 losses in a row. In 2018 it returned \u221222%; buying and holding Ethereum returned \u221283%. In 2020 it returned +212%; buying and holding Ethereum returned +470%. One of the fastest rules on the table: it trades every few days, so commission weighs on it.",
+   "es": "Desde 2018 esta regla cerr\u00f3 168 operaciones y gan\u00f3 en 65 (39\u00a0%). Una operaci\u00f3n dura en promedio 10 d\u00edas. La mejor fue +70\u00a0% (diciembre de 2020 a enero de 2021) y la peor \u221228\u00a0% (enero de 2018). Sin sus tres mejores operaciones, las otras 165 juntas igual ganan 57\u00a0%. Su peor racha fue de 10 p\u00e9rdidas seguidas. En 2018 rindi\u00f3 \u221222\u00a0%; comprar y mantener Ethereum rindi\u00f3 \u221283\u00a0%. En 2020 rindi\u00f3 +212\u00a0%; comprar y mantener Ethereum rindi\u00f3 +470\u00a0%. Es de las reglas m\u00e1s r\u00e1pidas de la tabla: opera cada pocos d\u00edas, as\u00ed que la comisi\u00f3n pesa."
   }
  },
  "validation": {
