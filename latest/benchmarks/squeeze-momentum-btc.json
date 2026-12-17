@@ -11,9 +11,9 @@
  "rule": "Long when the squeeze momentum histogram crosses above zero; cash when it crosses below.",
  "credit": "Squeeze Momentum Indicator by LazyBear: https://www.tradingview.com/script/nqQ1DT5a-Squeeze-Momentum-Indicator-LazyBear/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-16T00:05:00Z",
- "decision_bar": "2026-12-15",
- "valid_until_utc": "2026-12-17T00:45:00Z",
+ "generated_at_utc": "2026-12-17T00:06:00Z",
+ "decision_bar": "2026-12-16",
+ "valid_until_utc": "2026-12-18T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-10",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-15",
-   "until": "2026-12-15",
+   "since": "2026-06-16",
+   "until": "2026-12-16",
    "cagr_pct": 4.3,
    "max_dd_pct": 10.0,
    "mar": 0.43,
    "sharpe": 0.3,
    "hold": {
-    "cagr_pct": -55.3,
+    "cagr_pct": -55.0,
     "max_dd_pct": 50.3,
-    "mar": -1.1,
-    "sharpe": -1.4,
-    "return_pct": -33.2
+    "mar": -1.09,
+    "sharpe": -1.39,
+    "return_pct": -32.95
    },
    "trades": 4,
    "win_rate_pct": 50.0,
@@ -45,94 +45,94 @@
    "return_pct": 2.15
   },
   "1y": {
-   "since": "2025-12-15",
-   "until": "2026-12-15",
-   "cagr_pct": 6.2,
+   "since": "2025-12-16",
+   "until": "2026-12-16",
+   "cagr_pct": 4.5,
    "max_dd_pct": 13.9,
-   "mar": 0.45,
-   "sharpe": 0.37,
+   "mar": 0.32,
+   "sharpe": 0.3,
    "hold": {
-    "cagr_pct": -48.8,
+    "cagr_pct": -49.9,
     "max_dd_pct": 55.6,
-    "mar": -0.88,
-    "sharpe": -1.13,
-    "return_pct": -48.74
+    "mar": -0.9,
+    "sharpe": -1.18,
+    "return_pct": -49.88
    },
    "trades": 7,
    "win_rate_pct": 42.9,
-   "time_in_market_pct": 43.4,
-   "return_pct": 6.23
+   "time_in_market_pct": 43.2,
+   "return_pct": 4.5
   },
   "2y": {
-   "since": "2024-12-15",
-   "until": "2026-12-15",
-   "cagr_pct": -11.3,
+   "since": "2024-12-16",
+   "until": "2026-12-16",
+   "cagr_pct": -12.0,
    "max_dd_pct": 39.6,
-   "mar": -0.29,
-   "sharpe": -0.35,
+   "mar": -0.3,
+   "sharpe": -0.38,
    "hold": {
-    "cagr_pct": -34.9,
+    "cagr_pct": -35.6,
     "max_dd_pct": 65.4,
-    "mar": -0.53,
-    "sharpe": -0.71,
-    "return_pct": -57.59
+    "mar": -0.54,
+    "sharpe": -0.73,
+    "return_pct": -58.48
    },
    "trades": 17,
    "win_rate_pct": 35.3,
-   "time_in_market_pct": 45.7,
-   "return_pct": -21.37
+   "time_in_market_pct": 45.6,
+   "return_pct": -22.55
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 24.9,
    "max_dd_pct": 39.6,
    "mar": 0.63,
    "sharpe": 0.84,
    "hold": {
-    "cagr_pct": 28.2,
+    "cagr_pct": 27.9,
     "max_dd_pct": 65.4,
     "mar": 0.43,
     "sharpe": 0.76,
-    "return_pct": 166.64
+    "return_pct": 165.02
    },
    "trades": 36,
    "win_rate_pct": 41.7,
-   "time_in_market_pct": 53.4,
+   "time_in_market_pct": 53.3,
    "return_pct": 140.87
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 0.3,
    "max_dd_pct": 59.2,
    "mar": 0.0,
    "sharpe": 0.18,
    "hold": {
-    "cagr_pct": -1.5,
+    "cagr_pct": -1.6,
     "max_dd_pct": 66.9,
     "mar": -0.02,
-    "sharpe": 0.23,
-    "return_pct": -7.16
+    "sharpe": 0.22,
+    "return_pct": -7.72
    },
    "trades": 45,
    "win_rate_pct": 35.6,
-   "time_in_market_pct": 51.2,
+   "time_in_market_pct": 51.1,
    "return_pct": 1.46
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 17.4,
    "max_dd_pct": 74.2,
    "mar": 0.23,
    "sharpe": 0.59,
    "hold": {
-    "cagr_pct": 14.3,
+    "cagr_pct": 14.2,
     "max_dd_pct": 81.2,
     "mar": 0.18,
     "sharpe": 0.53,
-    "return_pct": 231.14
+    "return_pct": 229.13
    },
    "trades": 80,
    "win_rate_pct": 36.2,

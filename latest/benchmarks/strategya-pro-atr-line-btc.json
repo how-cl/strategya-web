@@ -11,141 +11,141 @@
  "rule": "Long when the price closes above our volatility line; cash when it closes below it.",
  "credit": "Free indicator by Strategya.pro",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-16T00:05:00Z",
- "decision_bar": "2026-12-15",
- "valid_until_utc": "2026-12-17T00:45:00Z",
+ "generated_at_utc": "2026-12-17T00:06:00Z",
+ "decision_bar": "2026-12-16",
+ "valid_until_utc": "2026-12-18T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-15",
-  "action": "SELL at next open"
+  "action": "STAY IN CASH"
  },
  "last_trade": {
-  "entry_date": "2026-11-23",
-  "exit_date": "2026-11-29",
-  "return_pct": -3.29
+  "entry_date": "2026-12-08",
+  "exit_date": "2026-12-16",
+  "return_pct": -6.78
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-15",
-   "until": "2026-12-15",
-   "cagr_pct": -15.2,
-   "max_dd_pct": 23.4,
-   "mar": -0.65,
-   "sharpe": -0.39,
+   "since": "2026-06-16",
+   "until": "2026-12-16",
+   "cagr_pct": -13.7,
+   "max_dd_pct": 23.5,
+   "mar": -0.58,
+   "sharpe": -0.33,
    "hold": {
-    "cagr_pct": -55.3,
+    "cagr_pct": -55.0,
     "max_dd_pct": 50.3,
-    "mar": -1.1,
-    "sharpe": -1.4,
-    "return_pct": -33.2
+    "mar": -1.09,
+    "sharpe": -1.39,
+    "return_pct": -32.95
    },
-   "trades": 8,
-   "win_rate_pct": 37.5,
-   "time_in_market_pct": 48.9,
-   "return_pct": -7.95
+   "trades": 9,
+   "win_rate_pct": 33.3,
+   "time_in_market_pct": 48.4,
+   "return_pct": -7.13
   },
   "1y": {
-   "since": "2025-12-15",
-   "until": "2026-12-15",
-   "cagr_pct": -10.9,
-   "max_dd_pct": 23.4,
+   "since": "2025-12-16",
+   "until": "2026-12-16",
+   "cagr_pct": -11.0,
+   "max_dd_pct": 23.5,
    "mar": -0.47,
    "sharpe": -0.27,
    "hold": {
-    "cagr_pct": -48.8,
+    "cagr_pct": -49.9,
     "max_dd_pct": 55.6,
-    "mar": -0.88,
-    "sharpe": -1.13,
-    "return_pct": -48.74
+    "mar": -0.9,
+    "sharpe": -1.18,
+    "return_pct": -49.88
    },
-   "trades": 17,
-   "win_rate_pct": 35.3,
+   "trades": 18,
+   "win_rate_pct": 33.3,
    "time_in_market_pct": 47.3,
-   "return_pct": -10.9
+   "return_pct": -10.99
   },
   "2y": {
-   "since": "2024-12-15",
-   "until": "2026-12-15",
-   "cagr_pct": -6.7,
+   "since": "2024-12-16",
+   "until": "2026-12-16",
+   "cagr_pct": -7.5,
    "max_dd_pct": 29.4,
-   "mar": -0.23,
-   "sharpe": -0.09,
+   "mar": -0.25,
+   "sharpe": -0.12,
    "hold": {
-    "cagr_pct": -34.9,
+    "cagr_pct": -35.6,
     "max_dd_pct": 65.4,
-    "mar": -0.53,
-    "sharpe": -0.71,
-    "return_pct": -57.59
+    "mar": -0.54,
+    "sharpe": -0.73,
+    "return_pct": -58.48
    },
-   "trades": 33,
-   "win_rate_pct": 39.4,
-   "time_in_market_pct": 47.6,
-   "return_pct": -12.98
+   "trades": 34,
+   "win_rate_pct": 38.2,
+   "time_in_market_pct": 47.5,
+   "return_pct": -14.37
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 32.0,
    "max_dd_pct": 29.4,
    "mar": 1.09,
    "sharpe": 0.99,
    "hold": {
-    "cagr_pct": 28.2,
+    "cagr_pct": 27.9,
     "max_dd_pct": 65.4,
     "mar": 0.43,
     "sharpe": 0.76,
-    "return_pct": 166.64
+    "return_pct": 165.02
    },
-   "trades": 49,
-   "win_rate_pct": 44.9,
+   "trades": 50,
+   "win_rate_pct": 44.0,
    "time_in_market_pct": 54.0,
-   "return_pct": 199.93
+   "return_pct": 199.63
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 13.3,
    "max_dd_pct": 42.2,
    "mar": 0.31,
    "sharpe": 0.54,
    "hold": {
-    "cagr_pct": -1.5,
+    "cagr_pct": -1.6,
     "max_dd_pct": 66.9,
     "mar": -0.02,
-    "sharpe": 0.23,
-    "return_pct": -7.16
+    "sharpe": 0.22,
+    "return_pct": -7.72
    },
-   "trades": 56,
-   "win_rate_pct": 39.3,
+   "trades": 57,
+   "win_rate_pct": 38.6,
    "time_in_market_pct": 47.7,
-   "return_pct": 85.48
+   "return_pct": 85.29
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-15",
+   "until": "2026-12-16",
    "cagr_pct": 23.7,
    "max_dd_pct": 58.5,
    "mar": 0.41,
    "sharpe": 0.72,
    "hold": {
-    "cagr_pct": 14.3,
+    "cagr_pct": 14.2,
     "max_dd_pct": 81.2,
     "mar": 0.18,
     "sharpe": 0.53,
-    "return_pct": 231.14
+    "return_pct": 229.13
    },
-   "trades": 83,
-   "win_rate_pct": 41.0,
-   "time_in_market_pct": 48.9,
-   "return_pct": 572.43
+   "trades": 84,
+   "win_rate_pct": 40.5,
+   "time_in_market_pct": 48.8,
+   "return_pct": 571.75
   }
  },
  "history": {
   "facts": {
-   "closed_trades": 83,
+   "closed_trades": 84,
    "winning_trades": 34,
-   "win_rate_pct": 41.0,
-   "avg_trade_days": 19.2,
+   "win_rate_pct": 40.5,
+   "avg_trade_days": 19.0,
    "best_trade": {
     "entry_date": "2019-03-17",
     "exit_date": "2019-06-05",
@@ -157,7 +157,7 @@
     "return_pct": -35.9
    },
    "max_losing_streak": 8,
-   "return_without_top3_pct": 43.8,
+   "return_without_top3_pct": 34.1,
    "years": [
     {
      "year": 2018,
@@ -212,8 +212,8 @@
    "worst_year_vs_hold": 2023
   },
   "text": {
-   "en": "Since 2018 this rule closed 83 trades and won 34 (41%). A trade lasts about 3 weeks on average. Its best trade was +92% (March 2019 to June 2019) and its worst \u221236% (January 2018). Without its three best trades, the other 80 together still gain 44%. Its worst streak was 8 losses in a row. In 2018 it returned \u221242%; buying and holding Bitcoin returned \u221272%. In 2023 it returned +77%; buying and holding Bitcoin returned +156%. It follows price closely: it switches sides often and pays more commission than a slow rule.",
-   "es": "Desde 2018 esta regla cerr\u00f3 83 operaciones y gan\u00f3 en 34 (41\u00a0%). Una operaci\u00f3n dura en promedio unas 3 semanas. La mejor fue +92\u00a0% (marzo de 2019 a junio de 2019) y la peor \u221236\u00a0% (enero de 2018). Sin sus tres mejores operaciones, las otras 80 juntas igual ganan 44\u00a0%. Su peor racha fue de 8 p\u00e9rdidas seguidas. En 2018 rindi\u00f3 \u221242\u00a0%; comprar y mantener Bitcoin rindi\u00f3 \u221272\u00a0%. En 2023 rindi\u00f3 +77\u00a0%; comprar y mantener Bitcoin rindi\u00f3 +156\u00a0%. Sigue el precio de cerca: cambia de lado a menudo y paga m\u00e1s comisiones que una regla lenta."
+   "en": "Since 2018 this rule closed 84 trades and won 34 (40%). A trade lasts about 3 weeks on average. Its best trade was +92% (March 2019 to June 2019) and its worst \u221236% (January 2018). Without its three best trades, the other 81 together still gain 34%. Its worst streak was 8 losses in a row. In 2018 it returned \u221242%; buying and holding Bitcoin returned \u221272%. In 2023 it returned +77%; buying and holding Bitcoin returned +156%. It follows price closely: it switches sides often and pays more commission than a slow rule.",
+   "es": "Desde 2018 esta regla cerr\u00f3 84 operaciones y gan\u00f3 en 34 (40\u00a0%). Una operaci\u00f3n dura en promedio unas 3 semanas. La mejor fue +92\u00a0% (marzo de 2019 a junio de 2019) y la peor \u221236\u00a0% (enero de 2018). Sin sus tres mejores operaciones, las otras 81 juntas igual ganan 34\u00a0%. Su peor racha fue de 8 p\u00e9rdidas seguidas. En 2018 rindi\u00f3 \u221242\u00a0%; comprar y mantener Bitcoin rindi\u00f3 \u221272\u00a0%. En 2023 rindi\u00f3 +77\u00a0%; comprar y mantener Bitcoin rindi\u00f3 +156\u00a0%. Sigue el precio de cerca: cambia de lado a menudo y paga m\u00e1s comisiones que una regla lenta."
   }
  },
  "validation": {
