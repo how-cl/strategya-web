@@ -11,9 +11,9 @@
  "rule": "Long when Volumatic Trend (length 40) turns up: the smoothed 40-day EMA crosses under the plain 40-day EMA; cash when it turns down. Volume is only drawn, it does not change the signal.",
  "credit": "Volumatic Trend by ChartPrime (MPL-2.0): https://www.tradingview.com/script/4lVTa6J4-Volumatic-Trend-ChartPrime/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-18T00:06:00Z",
- "decision_bar": "2026-12-17",
- "valid_until_utc": "2026-12-19T00:45:00Z",
+ "generated_at_utc": "2026-12-19T00:06:00Z",
+ "decision_bar": "2026-12-18",
+ "valid_until_utc": "2026-12-20T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-24",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-17",
-   "until": "2026-12-17",
+   "since": "2026-06-18",
+   "until": "2026-12-18",
    "cagr_pct": 41.2,
    "max_dd_pct": 7.2,
    "mar": 5.69,
    "sharpe": 1.42,
    "hold": {
-    "cagr_pct": -51.6,
+    "cagr_pct": -47.1,
     "max_dd_pct": 50.3,
-    "mar": -1.03,
-    "sharpe": -1.24,
-    "return_pct": -30.49
+    "mar": -0.94,
+    "sharpe": -1.06,
+    "return_pct": -27.35
    },
    "trades": 4,
    "win_rate_pct": 25.0,
@@ -45,18 +45,18 @@
    "return_pct": 18.86
   },
   "1y": {
-   "since": "2025-12-17",
-   "until": "2026-12-17",
+   "since": "2025-12-18",
+   "until": "2026-12-18",
    "cagr_pct": 12.5,
    "max_dd_pct": 14.2,
    "mar": 0.88,
    "sharpe": 0.61,
    "hold": {
-    "cagr_pct": -48.0,
+    "cagr_pct": -46.5,
     "max_dd_pct": 55.6,
-    "mar": -0.86,
-    "sharpe": -1.1,
-    "return_pct": -48.0
+    "mar": -0.84,
+    "sharpe": -1.04,
+    "return_pct": -46.51
    },
    "trades": 9,
    "win_rate_pct": 22.2,
@@ -64,56 +64,56 @@
    "return_pct": 12.53
   },
   "2y": {
-   "since": "2024-12-17",
-   "until": "2026-12-17",
-   "cagr_pct": 2.0,
+   "since": "2024-12-18",
+   "until": "2026-12-18",
+   "cagr_pct": 5.0,
    "max_dd_pct": 25.9,
-   "mar": 0.08,
-   "sharpe": 0.2,
+   "mar": 0.19,
+   "sharpe": 0.32,
    "hold": {
-    "cagr_pct": -35.0,
+    "cagr_pct": -32.5,
     "max_dd_pct": 65.4,
-    "mar": -0.54,
-    "sharpe": -0.72,
-    "return_pct": -57.75
+    "mar": -0.5,
+    "sharpe": -0.63,
+    "return_pct": -54.35
    },
    "trades": 17,
    "win_rate_pct": 23.5,
-   "time_in_market_pct": 43.9,
-   "return_pct": 3.99
+   "time_in_market_pct": 43.8,
+   "return_pct": 10.15
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-17",
-   "cagr_pct": 42.4,
+   "until": "2026-12-18",
+   "cagr_pct": 42.3,
    "max_dd_pct": 29.5,
    "mar": 1.44,
    "sharpe": 1.22,
    "hold": {
-    "cagr_pct": 28.5,
+    "cagr_pct": 29.1,
     "max_dd_pct": 65.4,
-    "mar": 0.44,
-    "sharpe": 0.77,
-    "return_pct": 169.87
+    "mar": 0.45,
+    "sharpe": 0.78,
+    "return_pct": 175.27
    },
    "trades": 36,
    "win_rate_pct": 30.6,
-   "time_in_market_pct": 55.3,
+   "time_in_market_pct": 55.2,
    "return_pct": 305.06
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-17",
+   "until": "2026-12-18",
    "cagr_pct": 16.0,
    "max_dd_pct": 49.3,
    "mar": 0.32,
    "sharpe": 0.62,
    "hold": {
-    "cagr_pct": -1.2,
+    "cagr_pct": -0.9,
     "max_dd_pct": 66.9,
-    "mar": -0.02,
-    "sharpe": 0.23,
-    "return_pct": -6.03
+    "mar": -0.01,
+    "sharpe": 0.24,
+    "return_pct": -4.15
    },
    "trades": 45,
    "win_rate_pct": 26.7,
@@ -122,21 +122,21 @@
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-17",
+   "until": "2026-12-18",
    "cagr_pct": 34.3,
    "max_dd_pct": 56.7,
    "mar": 0.6,
    "sharpe": 0.91,
    "hold": {
-    "cagr_pct": 14.5,
+    "cagr_pct": 14.7,
     "max_dd_pct": 81.2,
     "mar": 0.18,
     "sharpe": 0.54,
-    "return_pct": 235.15
+    "return_pct": 241.87
    },
    "trades": 77,
    "win_rate_pct": 26.0,
-   "time_in_market_pct": 50.0,
+   "time_in_market_pct": 49.9,
    "return_pct": 1303.56
   }
  },
