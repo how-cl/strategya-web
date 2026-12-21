@@ -11,9 +11,9 @@
  "rule": "Long when the 50-day SMA crosses above the 200-day SMA; cash when it crosses below.",
  "credit": "Classic moving-average crossover (public domain)",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-20T00:06:00Z",
- "decision_bar": "2026-12-19",
- "valid_until_utc": "2026-12-21T00:45:00Z",
+ "generated_at_utc": "2026-12-21T00:05:00Z",
+ "decision_bar": "2026-12-20",
+ "valid_until_utc": "2026-12-22T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-04",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-19",
-   "until": "2026-12-19",
+   "since": "2026-06-20",
+   "until": "2026-12-20",
    "cagr_pct": -66.4,
    "max_dd_pct": 47.5,
    "mar": -1.4,
    "sharpe": -2.85,
    "hold": {
-    "cagr_pct": -45.0,
+    "cagr_pct": -47.8,
     "max_dd_pct": 50.3,
-    "mar": -0.9,
-    "sharpe": -0.98,
-    "return_pct": -25.91
+    "mar": -0.95,
+    "sharpe": -1.08,
+    "return_pct": -27.77
    },
    "trades": 1,
    "win_rate_pct": 0.0,
@@ -45,18 +45,18 @@
    "return_pct": -42.12
   },
   "1y": {
-   "since": "2025-12-19",
-   "until": "2026-12-19",
+   "since": "2025-12-20",
+   "until": "2026-12-20",
    "cagr_pct": -42.1,
    "max_dd_pct": 47.5,
    "mar": -0.89,
    "sharpe": -2.01,
    "hold": {
-    "cagr_pct": -46.6,
+    "cagr_pct": -47.5,
     "max_dd_pct": 55.6,
-    "mar": -0.84,
-    "sharpe": -1.05,
-    "return_pct": -46.59
+    "mar": -0.85,
+    "sharpe": -1.08,
+    "return_pct": -47.44
    },
    "trades": 1,
    "win_rate_pct": 0.0,
@@ -64,37 +64,37 @@
    "return_pct": -42.12
   },
   "2y": {
-   "since": "2024-12-19",
-   "until": "2026-12-19",
-   "cagr_pct": -37.1,
+   "since": "2024-12-20",
+   "until": "2026-12-20",
+   "cagr_pct": -37.2,
    "max_dd_pct": 63.7,
    "mar": -0.58,
    "sharpe": -1.32,
    "hold": {
-    "cagr_pct": -30.5,
+    "cagr_pct": -31.1,
     "max_dd_pct": 65.4,
-    "mar": -0.47,
-    "sharpe": -0.57,
-    "return_pct": -51.7
+    "mar": -0.48,
+    "sharpe": -0.59,
+    "return_pct": -52.51
    },
    "trades": 2,
    "win_rate_pct": 0.0,
-   "time_in_market_pct": 51.3,
-   "return_pct": -60.45
+   "time_in_market_pct": 51.2,
+   "return_pct": -60.58
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-19",
+   "until": "2026-12-20",
    "cagr_pct": 1.9,
    "max_dd_pct": 63.7,
    "mar": 0.03,
    "sharpe": 0.24,
    "hold": {
-    "cagr_pct": 30.0,
+    "cagr_pct": 29.6,
     "max_dd_pct": 65.4,
-    "mar": 0.46,
-    "sharpe": 0.79,
-    "return_pct": 183.31
+    "mar": 0.45,
+    "sharpe": 0.78,
+    "return_pct": 179.49
    },
    "trades": 5,
    "win_rate_pct": 60.0,
@@ -103,17 +103,17 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-19",
+   "until": "2026-12-20",
    "cagr_pct": -0.6,
    "max_dd_pct": 63.7,
    "mar": -0.01,
    "sharpe": 0.16,
    "hold": {
-    "cagr_pct": -0.3,
+    "cagr_pct": -0.5,
     "max_dd_pct": 66.9,
-    "mar": -0.0,
+    "mar": -0.01,
     "sharpe": 0.25,
-    "return_pct": -1.35
+    "return_pct": -2.68
    },
    "trades": 5,
    "win_rate_pct": 60.0,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-19",
+   "until": "2026-12-20",
    "cagr_pct": 17.3,
    "max_dd_pct": 66.8,
    "mar": 0.26,
    "sharpe": 0.58,
    "hold": {
-    "cagr_pct": 15.1,
+    "cagr_pct": 14.9,
     "max_dd_pct": 81.2,
-    "mar": 0.19,
+    "mar": 0.18,
     "sharpe": 0.54,
-    "return_pct": 251.84
+    "return_pct": 247.11
    },
    "trades": 9,
    "win_rate_pct": 55.6,
