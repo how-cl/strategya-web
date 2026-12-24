@@ -11,15 +11,15 @@
  "rule": "Long when HalfTrend (amplitude 2, channel deviation 2) flips up; cash when it flips down.",
  "credit": "HalfTrend by everget (GPL-3.0): https://www.tradingview.com/script/U1SJ8ubc-HalfTrend-everget/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2026-12-23T00:06:00Z",
- "decision_bar": "2026-12-22",
- "valid_until_utc": "2026-12-24T00:45:00Z",
+ "generated_at_utc": "2026-12-24T00:05:00Z",
+ "decision_bar": "2026-12-23",
+ "valid_until_utc": "2026-12-25T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-19",
   "action": "HOLD",
   "entry_price": 0.6104,
-  "open_return_pct": -5.32
+  "open_return_pct": -6.05
  },
  "last_trade": {
   "entry_date": "2026-09-20",
@@ -28,82 +28,82 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-22",
-   "until": "2026-12-22",
-   "cagr_pct": -43.7,
+   "since": "2026-06-23",
+   "until": "2026-12-23",
+   "cagr_pct": -44.6,
    "max_dd_pct": 34.7,
-   "mar": -1.26,
-   "sharpe": -0.87,
+   "mar": -1.28,
+   "sharpe": -0.9,
    "hold": {
-    "cagr_pct": -35.5,
+    "cagr_pct": -33.6,
     "max_dd_pct": 58.3,
-    "mar": -0.61,
-    "sharpe": -0.16,
-    "return_pct": -19.71
+    "mar": -0.58,
+    "sharpe": -0.12,
+    "return_pct": -18.56
    },
    "trades": 4,
    "win_rate_pct": 25.0,
-   "time_in_market_pct": 34.2,
-   "return_pct": -25.02
+   "time_in_market_pct": 34.8,
+   "return_pct": -25.59
   },
   "1y": {
-   "since": "2025-12-22",
-   "until": "2026-12-22",
-   "cagr_pct": -34.1,
+   "since": "2025-12-23",
+   "until": "2026-12-23",
+   "cagr_pct": -34.6,
    "max_dd_pct": 51.3,
-   "mar": -0.66,
-   "sharpe": -0.56,
+   "mar": -0.67,
+   "sharpe": -0.58,
    "hold": {
-    "cagr_pct": -60.5,
+    "cagr_pct": -60.1,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.72,
-    "return_pct": -60.49
+    "mar": -0.83,
+    "sharpe": -0.71,
+    "return_pct": -60.07
    },
    "trades": 8,
    "win_rate_pct": 25.0,
-   "time_in_market_pct": 32.2,
-   "return_pct": -34.05
+   "time_in_market_pct": 32.5,
+   "return_pct": -34.55
   },
   "2y": {
-   "since": "2024-12-22",
-   "until": "2026-12-22",
-   "cagr_pct": -45.4,
+   "since": "2024-12-23",
+   "until": "2026-12-23",
+   "cagr_pct": -47.9,
    "max_dd_pct": 77.6,
-   "mar": -0.59,
-   "sharpe": -0.73,
+   "mar": -0.62,
+   "sharpe": -0.82,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -65.2,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.6,
-    "return_pct": -86.64
+    "mar": -0.72,
+    "sharpe": -0.66,
+    "return_pct": -87.84
    },
    "trades": 17,
    "win_rate_pct": 23.5,
    "time_in_market_pct": 37.9,
-   "return_pct": -70.17
+   "return_pct": -72.85
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-22",
-   "cagr_pct": 17.6,
+   "until": "2026-12-23",
+   "cagr_pct": 17.3,
    "max_dd_pct": 77.6,
-   "mar": 0.23,
-   "sharpe": 0.57,
+   "mar": 0.22,
+   "sharpe": 0.56,
    "hold": {
-    "cagr_pct": -21.6,
+    "cagr_pct": -21.8,
     "max_dd_pct": 90.0,
     "mar": -0.24,
-    "sharpe": 0.26,
-    "return_pct": -58.77
+    "sharpe": 0.25,
+    "return_pct": -59.08
    },
    "trades": 27,
    "win_rate_pct": 29.6,
    "time_in_market_pct": 41.4,
-   "return_pct": 80.35
+   "return_pct": 78.98
   }
  },
  "history": {

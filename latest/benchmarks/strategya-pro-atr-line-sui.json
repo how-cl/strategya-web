@@ -11,9 +11,9 @@
  "rule": "Long when the price closes above our volatility line; cash when it closes below it.",
  "credit": "Free indicator by Strategya.pro",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2026-12-23T00:06:00Z",
- "decision_bar": "2026-12-22",
- "valid_until_utc": "2026-12-24T00:45:00Z",
+ "generated_at_utc": "2026-12-24T00:05:00Z",
+ "decision_bar": "2026-12-23",
+ "valid_until_utc": "2026-12-25T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-21",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-22",
-   "until": "2026-12-22",
+   "since": "2026-06-23",
+   "until": "2026-12-23",
    "cagr_pct": 0.9,
    "max_dd_pct": 18.0,
    "mar": 0.05,
    "sharpe": 0.24,
    "hold": {
-    "cagr_pct": -35.5,
+    "cagr_pct": -33.6,
     "max_dd_pct": 58.3,
-    "mar": -0.61,
-    "sharpe": -0.16,
-    "return_pct": -19.71
+    "mar": -0.58,
+    "sharpe": -0.12,
+    "return_pct": -18.56
    },
    "trades": 7,
    "win_rate_pct": 28.6,
@@ -45,18 +45,18 @@
    "return_pct": 0.47
   },
   "1y": {
-   "since": "2025-12-22",
-   "until": "2026-12-22",
+   "since": "2025-12-23",
+   "until": "2026-12-23",
    "cagr_pct": -1.9,
    "max_dd_pct": 29.3,
    "mar": -0.06,
    "sharpe": 0.2,
    "hold": {
-    "cagr_pct": -60.5,
+    "cagr_pct": -60.1,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.72,
-    "return_pct": -60.49
+    "mar": -0.83,
+    "sharpe": -0.71,
+    "return_pct": -60.07
    },
    "trades": 14,
    "win_rate_pct": 28.6,
@@ -64,39 +64,39 @@
    "return_pct": -1.9
   },
   "2y": {
-   "since": "2024-12-22",
-   "until": "2026-12-22",
-   "cagr_pct": -46.5,
+   "since": "2024-12-23",
+   "until": "2026-12-23",
+   "cagr_pct": -48.8,
    "max_dd_pct": 79.4,
-   "mar": -0.59,
-   "sharpe": -0.84,
+   "mar": -0.61,
+   "sharpe": -0.93,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -65.2,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.6,
-    "return_pct": -86.64
+    "mar": -0.72,
+    "sharpe": -0.66,
+    "return_pct": -87.84
    },
    "trades": 34,
    "win_rate_pct": 20.6,
-   "time_in_market_pct": 37.6,
-   "return_pct": -71.37
+   "time_in_market_pct": 37.5,
+   "return_pct": -73.75
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-22",
+   "until": "2026-12-23",
    "cagr_pct": -8.2,
    "max_dd_pct": 79.4,
    "mar": -0.1,
    "sharpe": 0.2,
    "hold": {
-    "cagr_pct": -21.6,
+    "cagr_pct": -21.8,
     "max_dd_pct": 90.0,
     "mar": -0.24,
-    "sharpe": 0.26,
-    "return_pct": -58.77
+    "sharpe": 0.25,
+    "return_pct": -59.08
    },
    "trades": 47,
    "win_rate_pct": 25.5,
