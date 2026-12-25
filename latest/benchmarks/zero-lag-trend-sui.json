@@ -11,9 +11,9 @@
  "rule": "Long when Zero Lag Trend Signals (ZLEMA 70, band multiplier 1.2) turns bullish; cash when it turns bearish.",
  "credit": "Zero Lag Trend Signals (MTF) by AlgoAlpha (MPL-2.0): https://www.tradingview.com/script/tHK4O1Fi-Zero-Lag-Trend-Signals-MTF-AlgoAlpha/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2026-12-24T00:05:00Z",
- "decision_bar": "2026-12-23",
- "valid_until_utc": "2026-12-25T00:45:00Z",
+ "generated_at_utc": "2026-12-25T00:06:00Z",
+ "decision_bar": "2026-12-24",
+ "valid_until_utc": "2026-12-26T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-17",
@@ -26,37 +26,37 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-23",
-   "until": "2026-12-23",
-   "cagr_pct": 91.6,
+   "since": "2026-06-24",
+   "until": "2026-12-24",
+   "cagr_pct": 102.1,
    "max_dd_pct": 22.8,
-   "mar": 4.01,
-   "sharpe": 1.32,
+   "mar": 4.47,
+   "sharpe": 1.4,
    "hold": {
-    "cagr_pct": -33.6,
+    "cagr_pct": -27.4,
     "max_dd_pct": 58.3,
-    "mar": -0.58,
-    "sharpe": -0.12,
-    "return_pct": -18.56
+    "mar": -0.47,
+    "sharpe": -0.01,
+    "return_pct": -14.85
    },
    "trades": 0,
    "win_rate_pct": null,
-   "time_in_market_pct": 63.6,
-   "return_pct": 38.5
+   "time_in_market_pct": 63.0,
+   "return_pct": 42.26
   },
   "1y": {
-   "since": "2025-12-23",
-   "until": "2026-12-23",
+   "since": "2025-12-24",
+   "until": "2026-12-24",
    "cagr_pct": -49.5,
    "max_dd_pct": 70.4,
    "mar": -0.7,
    "sharpe": -0.91,
    "hold": {
-    "cagr_pct": -60.1,
+    "cagr_pct": -58.8,
     "max_dd_pct": 72.3,
-    "mar": -0.83,
-    "sharpe": -0.71,
-    "return_pct": -60.07
+    "mar": -0.81,
+    "sharpe": -0.67,
+    "return_pct": -58.76
    },
    "trades": 2,
    "win_rate_pct": 0.0,
@@ -64,18 +64,18 @@
    "return_pct": -49.48
   },
   "2y": {
-   "since": "2024-12-23",
-   "until": "2026-12-23",
+   "since": "2024-12-24",
+   "until": "2026-12-24",
    "cagr_pct": -26.8,
    "max_dd_pct": 73.3,
    "mar": -0.37,
    "sharpe": -0.27,
    "hold": {
-    "cagr_pct": -65.2,
+    "cagr_pct": -64.4,
     "max_dd_pct": 90.0,
     "mar": -0.72,
-    "sharpe": -0.66,
-    "return_pct": -87.84
+    "sharpe": -0.63,
+    "return_pct": -87.32
    },
    "trades": 5,
    "win_rate_pct": 20.0,
@@ -86,21 +86,21 @@
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-23",
+   "until": "2026-12-24",
    "cagr_pct": 24.5,
    "max_dd_pct": 73.3,
    "mar": 0.33,
    "sharpe": 0.65,
    "hold": {
-    "cagr_pct": -21.8,
+    "cagr_pct": -21.4,
     "max_dd_pct": 90.0,
     "mar": -0.24,
-    "sharpe": 0.25,
-    "return_pct": -59.08
+    "sharpe": 0.26,
+    "return_pct": -58.35
    },
    "trades": 10,
    "win_rate_pct": 40.0,
-   "time_in_market_pct": 36.1,
+   "time_in_market_pct": 36.0,
    "return_pct": 122.27
   }
  },
