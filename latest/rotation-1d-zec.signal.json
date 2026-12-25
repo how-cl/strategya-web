@@ -9,33 +9,27 @@
     "symbol": "BINANCE:BTCUSDT",
     "md5": "8bccc8b550adc6e66a488a91e95e45df"
   },
-  "decision_bar_label": "2026-12-24T00:00Z",
-  "decision_close_utc": "2026-12-24T00:00:00Z",
-  "valid_until_utc": "2026-12-25T00:00:00Z",
-  "generated_at_utc": "2026-12-24T00:04:00Z",
+  "decision_bar_label": "2026-12-25T00:00Z",
+  "decision_close_utc": "2026-12-25T00:00:00Z",
+  "valid_until_utc": "2026-12-26T00:00:00Z",
+  "generated_at_utc": "2026-12-25T00:04:00Z",
   "data_as_of": {
-    "BTC": "2026-12-24"
+    "BTC": "2026-12-25"
   },
   "cash_asset": "USDT",
   "reference_price": null,
-  "action": "SELL",
+  "action": "HOLD",
   "positions": [],
-  "previous_positions": [
-    {
-      "asset": "ZEC",
-      "side": "long",
-      "weight": 1.0
-    }
-  ],
+  "previous_positions": [],
   "last_trade": {
     "asset": "ZEC",
     "side": "long",
     "entry_date": "2026-12-23",
     "exit_date": "2026-12-24",
     "days": 1,
-    "return_pct": -9.1
+    "return_pct": -9.11
   },
   "status": "ok",
-  "notes": "Pending fill: the last candle decided; the order executes at the next candle open, which in a 24/7 market is right after the decision close. entry_price = decision close (provisional).",
-  "checksum": "sha256:19cad83ad505a4ef79503aa2cf24f984ba04aa605970c2bb4ae694be3b478e02"
+  "notes": "",
+  "checksum": "sha256:b119faac43e1465f625a7256c4ae8b1bad9a5636d22470d55c29f8254648a33b"
 }
