@@ -11,9 +11,9 @@
  "rule": "Long when the close breaks the prior 20-day high; cash when it breaks the prior 10-day low.",
  "credit": "Donchian channel breakout in the style of the Turtle Traders (public domain), on daily closes",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-25T00:06:00Z",
- "decision_bar": "2026-12-24",
- "valid_until_utc": "2026-12-26T00:45:00Z",
+ "generated_at_utc": "2026-12-26T00:05:00Z",
+ "decision_bar": "2026-12-25",
+ "valid_until_utc": "2026-12-27T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-07",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-24",
-   "until": "2026-12-24",
+   "since": "2026-06-25",
+   "until": "2026-12-25",
    "cagr_pct": 26.9,
    "max_dd_pct": 12.7,
    "mar": 2.12,
    "sharpe": 0.93,
    "hold": {
-    "cagr_pct": -19.2,
+    "cagr_pct": -17.8,
     "max_dd_pct": 55.6,
-    "mar": -0.34,
-    "sharpe": -0.04,
-    "return_pct": -10.12
+    "mar": -0.32,
+    "sharpe": -0.01,
+    "return_pct": -9.36
    },
    "trades": 3,
    "win_rate_pct": 66.7,
@@ -45,18 +45,18 @@
    "return_pct": 12.69
   },
   "1y": {
-   "since": "2025-12-24",
-   "until": "2026-12-24",
+   "since": "2025-12-25",
+   "until": "2026-12-25",
    "cagr_pct": -10.4,
    "max_dd_pct": 27.7,
    "mar": -0.38,
    "sharpe": -0.24,
    "hold": {
-    "cagr_pct": -50.1,
+    "cagr_pct": -48.9,
     "max_dd_pct": 63.0,
-    "mar": -0.79,
-    "sharpe": -0.77,
-    "return_pct": -50.04
+    "mar": -0.78,
+    "sharpe": -0.73,
+    "return_pct": -48.88
    },
    "trades": 6,
    "win_rate_pct": 33.3,
@@ -64,8 +64,8 @@
    "return_pct": -10.38
   },
   "2y": {
-   "since": "2024-12-24",
-   "until": "2026-12-24",
+   "since": "2024-12-25",
+   "until": "2026-12-25",
    "cagr_pct": -6.5,
    "max_dd_pct": 33.7,
    "mar": -0.19,
@@ -75,7 +75,7 @@
     "max_dd_pct": 79.3,
     "mar": -0.56,
     "sharpe": -0.39,
-    "return_pct": -68.94
+    "return_pct": -68.91
    },
    "trades": 10,
    "win_rate_pct": 40.0,
@@ -84,17 +84,17 @@
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-24",
-   "cagr_pct": 38.3,
+   "until": "2026-12-25",
+   "cagr_pct": 38.2,
    "max_dd_pct": 59.9,
    "mar": 0.64,
    "sharpe": 0.84,
    "hold": {
-    "cagr_pct": 57.7,
+    "cagr_pct": 57.8,
     "max_dd_pct": 79.3,
     "mar": 0.73,
-    "sharpe": 0.95,
-    "return_pct": 512.81
+    "sharpe": 0.96,
+    "return_pct": 514.41
    },
    "trades": 23,
    "win_rate_pct": 39.1,
@@ -103,17 +103,17 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 14.3,
    "max_dd_pct": 71.0,
    "mar": 0.2,
    "sharpe": 0.51,
    "hold": {
-    "cagr_pct": -19.4,
+    "cagr_pct": -19.3,
     "max_dd_pct": 94.6,
     "mar": -0.2,
     "sharpe": 0.23,
-    "return_pct": -65.81
+    "return_pct": -65.72
    },
    "trades": 27,
    "win_rate_pct": 33.3,
@@ -122,7 +122,7 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 86.9,
    "max_dd_pct": 72.5,
    "mar": 1.2,
@@ -132,11 +132,11 @@
     "max_dd_pct": 96.3,
     "mar": 0.6,
     "sharpe": 0.97,
-    "return_pct": 1756.0
+    "return_pct": 1760.85
    },
    "trades": 32,
    "win_rate_pct": 40.6,
-   "time_in_market_pct": 37.0,
+   "time_in_market_pct": 36.9,
    "return_pct": 5267.6
   }
  },

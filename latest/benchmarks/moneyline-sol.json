@@ -11,9 +11,9 @@
  "rule": "Long when Community MoneyLine (ATR 7, depth 3.5, Heikin Ashi) flips Bullish; cash when it flips Bearish.",
  "credit": "Community MoneyLine by rafstar_kaczmarek, open source on TradingView: https://www.tradingview.com/script/8PKjTIwv-Community-MoneyLine/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-25T00:06:00Z",
- "decision_bar": "2026-12-24",
- "valid_until_utc": "2026-12-26T00:45:00Z",
+ "generated_at_utc": "2026-12-26T00:05:00Z",
+ "decision_bar": "2026-12-25",
+ "valid_until_utc": "2026-12-27T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-08",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-24",
-   "until": "2026-12-24",
+   "since": "2026-06-25",
+   "until": "2026-12-25",
    "cagr_pct": 99.2,
    "max_dd_pct": 12.6,
    "mar": 7.86,
    "sharpe": 1.89,
    "hold": {
-    "cagr_pct": -19.2,
+    "cagr_pct": -17.8,
     "max_dd_pct": 55.6,
-    "mar": -0.34,
-    "sharpe": -0.04,
-    "return_pct": -10.12
+    "mar": -0.32,
+    "sharpe": -0.01,
+    "return_pct": -9.36
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -45,18 +45,18 @@
    "return_pct": 41.24
   },
   "1y": {
-   "since": "2025-12-24",
-   "until": "2026-12-24",
+   "since": "2025-12-25",
+   "until": "2026-12-25",
    "cagr_pct": -4.8,
    "max_dd_pct": 39.8,
    "mar": -0.12,
    "sharpe": 0.02,
    "hold": {
-    "cagr_pct": -50.1,
+    "cagr_pct": -48.9,
     "max_dd_pct": 63.0,
-    "mar": -0.79,
-    "sharpe": -0.77,
-    "return_pct": -50.04
+    "mar": -0.78,
+    "sharpe": -0.73,
+    "return_pct": -48.88
    },
    "trades": 4,
    "win_rate_pct": 25.0,
@@ -64,8 +64,8 @@
    "return_pct": -4.83
   },
   "2y": {
-   "since": "2024-12-24",
-   "until": "2026-12-24",
+   "since": "2024-12-25",
+   "until": "2026-12-25",
    "cagr_pct": -21.2,
    "max_dd_pct": 59.2,
    "mar": -0.36,
@@ -75,7 +75,7 @@
     "max_dd_pct": 79.3,
     "mar": -0.56,
     "sharpe": -0.39,
-    "return_pct": -68.94
+    "return_pct": -68.91
    },
    "trades": 8,
    "win_rate_pct": 25.0,
@@ -84,36 +84,36 @@
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-24",
-   "cagr_pct": 53.5,
+   "until": "2026-12-25",
+   "cagr_pct": 53.4,
    "max_dd_pct": 69.9,
    "mar": 0.76,
    "sharpe": 0.99,
    "hold": {
-    "cagr_pct": 57.7,
+    "cagr_pct": 57.8,
     "max_dd_pct": 79.3,
     "mar": 0.73,
-    "sharpe": 0.95,
-    "return_pct": 512.81
+    "sharpe": 0.96,
+    "return_pct": 514.41
    },
    "trades": 16,
    "win_rate_pct": 37.5,
-   "time_in_market_pct": 52.7,
+   "time_in_market_pct": 52.6,
    "return_pct": 449.33
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 22.2,
    "max_dd_pct": 69.9,
    "mar": 0.32,
    "sharpe": 0.63,
    "hold": {
-    "cagr_pct": -19.4,
+    "cagr_pct": -19.3,
     "max_dd_pct": 94.6,
     "mar": -0.2,
     "sharpe": 0.23,
-    "return_pct": -65.81
+    "return_pct": -65.72
    },
    "trades": 20,
    "win_rate_pct": 30.0,
@@ -122,8 +122,8 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-24",
-   "cagr_pct": 125.0,
+   "until": "2026-12-25",
+   "cagr_pct": 124.9,
    "max_dd_pct": 69.9,
    "mar": 1.79,
    "sharpe": 1.41,
@@ -132,11 +132,11 @@
     "max_dd_pct": 96.3,
     "mar": 0.6,
     "sharpe": 0.97,
-    "return_pct": 1756.0
+    "return_pct": 1760.85
    },
    "trades": 23,
    "win_rate_pct": 34.8,
-   "time_in_market_pct": 49.8,
+   "time_in_market_pct": 49.7,
    "return_pct": 17385.35
   }
  },

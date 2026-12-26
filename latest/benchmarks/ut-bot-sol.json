@@ -11,15 +11,15 @@
  "rule": "Long on the UT Bot buy signal (ATR 10, key value 1); cash on its sell signal.",
  "credit": "UT Bot Alerts by QuantNomad, open source on TradingView: https://www.tradingview.com/script/n8ss8BID-UT-Bot-Alerts/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2026-12-25T00:06:00Z",
- "decision_bar": "2026-12-24",
- "valid_until_utc": "2026-12-26T00:45:00Z",
+ "generated_at_utc": "2026-12-26T00:05:00Z",
+ "decision_bar": "2026-12-25",
+ "valid_until_utc": "2026-12-27T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-19",
   "action": "HOLD",
   "entry_price": 60.29,
-  "open_return_pct": 1.54
+  "open_return_pct": 1.81
  },
  "last_trade": {
   "entry_date": "2026-12-10",
@@ -28,47 +28,47 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-24",
-   "until": "2026-12-24",
-   "cagr_pct": 46.7,
+   "since": "2026-06-25",
+   "until": "2026-12-25",
+   "cagr_pct": 47.5,
    "max_dd_pct": 22.1,
-   "mar": 2.11,
-   "sharpe": 1.24,
+   "mar": 2.15,
+   "sharpe": 1.25,
    "hold": {
-    "cagr_pct": -19.2,
+    "cagr_pct": -17.8,
     "max_dd_pct": 55.6,
-    "mar": -0.34,
-    "sharpe": -0.04,
-    "return_pct": -10.12
+    "mar": -0.32,
+    "sharpe": -0.01,
+    "return_pct": -9.36
    },
    "trades": 6,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 37.5,
-   "return_pct": 21.17
+   "time_in_market_pct": 38.0,
+   "return_pct": 21.49
   },
   "1y": {
-   "since": "2025-12-24",
-   "until": "2026-12-24",
-   "cagr_pct": 4.7,
+   "since": "2025-12-25",
+   "until": "2026-12-25",
+   "cagr_pct": 5.0,
    "max_dd_pct": 33.4,
-   "mar": 0.14,
-   "sharpe": 0.31,
+   "mar": 0.15,
+   "sharpe": 0.32,
    "hold": {
-    "cagr_pct": -50.1,
+    "cagr_pct": -48.9,
     "max_dd_pct": 63.0,
-    "mar": -0.79,
-    "sharpe": -0.77,
-    "return_pct": -50.04
+    "mar": -0.78,
+    "sharpe": -0.73,
+    "return_pct": -48.88
    },
    "trades": 15,
    "win_rate_pct": 46.7,
-   "time_in_market_pct": 41.5,
-   "return_pct": 4.67
+   "time_in_market_pct": 41.8,
+   "return_pct": 4.95
   },
   "2y": {
-   "since": "2024-12-24",
-   "until": "2026-12-24",
-   "cagr_pct": 16.0,
+   "since": "2024-12-25",
+   "until": "2026-12-25",
+   "cagr_pct": 16.1,
    "max_dd_pct": 47.3,
    "mar": 0.34,
    "sharpe": 0.55,
@@ -77,54 +77,54 @@
     "max_dd_pct": 79.3,
     "mar": -0.56,
     "sharpe": -0.39,
-    "return_pct": -68.94
+    "return_pct": -68.91
    },
    "trades": 32,
    "win_rate_pct": 40.6,
-   "time_in_market_pct": 43.5,
-   "return_pct": 34.43
+   "time_in_market_pct": 43.6,
+   "return_pct": 34.78
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 81.5,
    "max_dd_pct": 47.3,
    "mar": 1.72,
    "sharpe": 1.29,
    "hold": {
-    "cagr_pct": 57.7,
+    "cagr_pct": 57.8,
     "max_dd_pct": 79.3,
     "mar": 0.73,
-    "sharpe": 0.95,
-    "return_pct": 512.81
+    "sharpe": 0.96,
+    "return_pct": 514.41
    },
    "trades": 70,
    "win_rate_pct": 41.4,
    "time_in_market_pct": 47.2,
-   "return_pct": 970.24
+   "return_pct": 973.04
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 37.5,
    "max_dd_pct": 59.5,
    "mar": 0.63,
    "sharpe": 0.82,
    "hold": {
-    "cagr_pct": -19.4,
+    "cagr_pct": -19.3,
     "max_dd_pct": 94.6,
     "mar": -0.2,
     "sharpe": 0.23,
-    "return_pct": -65.81
+    "return_pct": -65.72
    },
    "trades": 88,
    "win_rate_pct": 37.5,
    "time_in_market_pct": 46.2,
-   "return_pct": 387.1
+   "return_pct": 388.38
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-24",
+   "until": "2026-12-25",
    "cagr_pct": 71.6,
    "max_dd_pct": 67.4,
    "mar": 1.06,
@@ -134,12 +134,12 @@
     "max_dd_pct": 96.3,
     "mar": 0.6,
     "sharpe": 0.97,
-    "return_pct": 1756.0
+    "return_pct": 1760.85
    },
    "trades": 115,
    "win_rate_pct": 38.3,
    "time_in_market_pct": 48.0,
-   "return_pct": 3012.44
+   "return_pct": 3020.57
   }
  },
  "history": {

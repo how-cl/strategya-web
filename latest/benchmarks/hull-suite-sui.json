@@ -11,15 +11,15 @@
  "rule": "Long when the Hull MA 55 turns up (crosses above its value 2 bars ago); cash when it turns down.",
  "credit": "Hull Suite by InSilico, open source on TradingView: https://www.tradingview.com/script/hg92pFwS-Hull-Suite/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2026-12-25T00:06:00Z",
- "decision_bar": "2026-12-24",
- "valid_until_utc": "2026-12-26T00:45:00Z",
+ "generated_at_utc": "2026-12-26T00:05:00Z",
+ "decision_bar": "2026-12-25",
+ "valid_until_utc": "2026-12-27T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-22",
   "action": "HOLD",
   "entry_price": 0.578,
-  "open_return_pct": 1.0
+  "open_return_pct": 1.76
  },
  "last_trade": {
   "entry_date": "2026-09-21",
@@ -28,82 +28,82 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-24",
-   "until": "2026-12-24",
-   "cagr_pct": -18.1,
+   "since": "2026-06-25",
+   "until": "2026-12-25",
+   "cagr_pct": -16.9,
    "max_dd_pct": 26.8,
-   "mar": -0.68,
-   "sharpe": -0.1,
+   "mar": -0.63,
+   "sharpe": -0.08,
    "hold": {
-    "cagr_pct": -27.4,
+    "cagr_pct": -26.0,
     "max_dd_pct": 58.3,
-    "mar": -0.47,
-    "sharpe": -0.01,
-    "return_pct": -14.85
+    "mar": -0.45,
+    "sharpe": 0.01,
+    "return_pct": -13.99
    },
    "trades": 3,
    "win_rate_pct": 33.3,
-   "time_in_market_pct": 40.8,
-   "return_pct": -9.54
+   "time_in_market_pct": 41.3,
+   "return_pct": -8.86
   },
   "1y": {
-   "since": "2025-12-24",
-   "until": "2026-12-24",
-   "cagr_pct": -14.7,
+   "since": "2025-12-25",
+   "until": "2026-12-25",
+   "cagr_pct": -14.0,
    "max_dd_pct": 38.4,
-   "mar": -0.38,
-   "sharpe": -0.01,
+   "mar": -0.37,
+   "sharpe": -0.0,
    "hold": {
-    "cagr_pct": -58.8,
+    "cagr_pct": -56.9,
     "max_dd_pct": 72.3,
-    "mar": -0.81,
-    "sharpe": -0.67,
-    "return_pct": -58.76
+    "mar": -0.79,
+    "sharpe": -0.61,
+    "return_pct": -56.85
    },
    "trades": 7,
    "win_rate_pct": 42.9,
-   "time_in_market_pct": 43.4,
-   "return_pct": -14.66
+   "time_in_market_pct": 43.7,
+   "return_pct": -14.02
   },
   "2y": {
-   "since": "2024-12-24",
-   "until": "2026-12-24",
-   "cagr_pct": -41.1,
-   "max_dd_pct": 69.7,
-   "mar": -0.59,
-   "sharpe": -0.6,
+   "since": "2024-12-25",
+   "until": "2026-12-25",
+   "cagr_pct": -40.1,
+   "max_dd_pct": 69.0,
+   "mar": -0.58,
+   "sharpe": -0.57,
    "hold": {
-    "cagr_pct": -64.4,
+    "cagr_pct": -63.9,
     "max_dd_pct": 90.0,
-    "mar": -0.72,
-    "sharpe": -0.63,
-    "return_pct": -87.32
+    "mar": -0.71,
+    "sharpe": -0.62,
+    "return_pct": -86.92
    },
    "trades": 15,
    "win_rate_pct": 33.3,
    "time_in_market_pct": 39.4,
-   "return_pct": -65.24
+   "return_pct": -64.14
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-24",
-   "cagr_pct": 17.8,
+   "until": "2026-12-25",
+   "cagr_pct": 18.0,
    "max_dd_pct": 70.8,
    "mar": 0.25,
-   "sharpe": 0.57,
+   "sharpe": 0.58,
    "hold": {
-    "cagr_pct": -21.4,
+    "cagr_pct": -21.2,
     "max_dd_pct": 90.0,
     "mar": -0.24,
     "sharpe": 0.26,
-    "return_pct": -58.35
+    "return_pct": -58.03
    },
    "trades": 26,
    "win_rate_pct": 34.6,
    "time_in_market_pct": 44.7,
-   "return_pct": 81.55
+   "return_pct": 82.92
   }
  },
  "history": {
