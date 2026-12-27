@@ -1015,14 +1015,14 @@ html.embed .grid{display:block}
   <div id="stale" role="alert">
     <div class="when-refreshing">
       <span class="tag">⏳ Refreshing signal</span>
-      This page shows the run of <b>2026-12-24 18:02 UTC</b>, valid until <b>2026-12-25 21:00 UTC</b>.
+      This page shows the run of <b>2026-12-27 14:39 UTC</b>, valid until <b>2026-12-28 21:00 UTC</b>.
       The next run is being published (it usually takes under 10 minutes after the candle closes)
       and this page will reload by itself. Until then, the position above is the previous one.
     </div>
     <div class="when-expired">
       <span class="tag">⚠ Signal expired</span>
-    This page shows the run of <b>2026-12-24 18:02 UTC</b>, which was valid until
-    <b>2026-12-25 21:00 UTC</b>. <b>The position above is no longer the current one.</b>
+    This page shows the run of <b>2026-12-27 14:39 UTC</b>, which was valid until
+    <b>2026-12-28 21:00 UTC</b>. <b>The position above is no longer the current one.</b>
     If you are seeing this, the next run was not published: do not act on this page and tell the team.
     </div>
   </div>
@@ -1088,9 +1088,9 @@ html.embed .grid{display:block}
       <a href="https://strategya.pro/simulator?s=rotation-stocks-1d">simulate it</a></p>
     <div class="runstamp">
       <span>product: rotation-stocks-1d</span>
-      <span>run: 2026-12-24 18:02 UTC</span>
-      <span>decision close: 2026-12-24 21:00 UTC</span>
-      <span>valid until: 2026-12-25 21:00 UTC</span>
+      <span>run: 2026-12-27 14:39 UTC</span>
+      <span>decision close: 2026-12-24 18:00 UTC</span>
+      <span>valid until: 2026-12-28 21:00 UTC</span>
       <span>source: EVOL Rotation Stocks 1D v0.2 · preset Even Split · GLD refuge ON · PLTR OFF</span>
     </div>
   </footer>
@@ -1144,11 +1144,11 @@ const PRODUCTO = {
       "par": "GLD"
     }
   ],
-  "exportado": "2026-12-24",
-  "actualizado": "2026-12-24",
-  "corrida": "2026-12-24 18:02 UTC",
-  "cierre": "2026-12-24T21:00Z",
-  "validoHasta": "2026-12-25T21:00:00Z"
+  "exportado": "2026-12-27",
+  "actualizado": "2026-12-27",
+  "corrida": "2026-12-27 14:39 UTC",
+  "cierre": "2026-12-24T18:00Z",
+  "validoHasta": "2026-12-28T21:00:00Z"
 };
 
 /* derivados: se calculan, no se repiten */
@@ -1354,7 +1354,7 @@ const ES_ROT = !!P.universo;
 const TIENE_ACCIONES = P.mercado === "acciones" || (P.universo || []).some(x => x.a === "TSLA" || x.a === "MSTR");
 
 const M = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
-const TODAY = "2026-12-24";   /* fecha de la corrida, UTC */
+const TODAY = "2026-12-27";   /* fecha de la corrida, UTC */
 const ymd = (t) => new Date(t).toISOString().slice(0,10);
 
 /* ======================================================================
