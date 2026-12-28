@@ -11,15 +11,15 @@
  "rule": "Long when the close crosses back above the lower band; cash when it crosses back below the upper band (default settings: 20-day SMA, 2 standard deviations).",
  "credit": "Bollinger Bands by John Bollinger; entry and exit rule of TradingView's built-in Bollinger Bands Strategy, long side only",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-27T00:07:00Z",
- "decision_bar": "2026-12-26",
- "valid_until_utc": "2026-12-28T00:45:00Z",
+ "generated_at_utc": "2026-12-28T00:06:00Z",
+ "decision_bar": "2026-12-27",
+ "valid_until_utc": "2026-12-29T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-10-10",
   "action": "HOLD",
   "entry_price": 2506.52,
-  "open_return_pct": -36.98
+  "open_return_pct": -37.01
  },
  "last_trade": {
   "entry_date": "2026-05-21",
@@ -28,46 +28,46 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-26",
-   "until": "2026-12-26",
-   "cagr_pct": -3.7,
+   "since": "2026-06-27",
+   "until": "2026-12-27",
+   "cagr_pct": -3.2,
    "max_dd_pct": 48.2,
-   "mar": -0.08,
-   "sharpe": 0.2,
+   "mar": -0.07,
+   "sharpe": 0.21,
    "hold": {
-    "cagr_pct": 0.1,
+    "cagr_pct": 0.6,
     "max_dd_pct": 52.1,
-    "mar": 0.0,
-    "sharpe": 0.29,
-    "return_pct": 0.05
+    "mar": 0.01,
+    "sharpe": 0.3,
+    "return_pct": 0.32
    },
    "trades": 0,
    "win_rate_pct": null,
    "time_in_market_pct": 73.9,
-   "return_pct": -1.86
+   "return_pct": -1.61
   },
   "1y": {
-   "since": "2025-12-26",
-   "until": "2026-12-26",
+   "since": "2025-12-27",
+   "until": "2026-12-27",
    "cagr_pct": -49.6,
    "max_dd_pct": 58.1,
    "mar": -0.85,
    "sharpe": -1.0,
    "hold": {
-    "cagr_pct": -46.1,
+    "cagr_pct": -46.5,
     "max_dd_pct": 60.4,
-    "mar": -0.76,
-    "sharpe": -0.69,
-    "return_pct": -46.05
+    "mar": -0.77,
+    "sharpe": -0.7,
+    "return_pct": -46.46
    },
    "trades": 2,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 58.7,
-   "return_pct": -49.58
+   "time_in_market_pct": 59.0,
+   "return_pct": -49.6
   },
   "2y": {
-   "since": "2024-12-26",
-   "until": "2026-12-26",
+   "since": "2024-12-27",
+   "until": "2026-12-27",
    "cagr_pct": -35.7,
    "max_dd_pct": 70.7,
    "mar": -0.51,
@@ -77,16 +77,16 @@
     "max_dd_pct": 72.5,
     "mar": -0.43,
     "sharpe": -0.2,
-    "return_pct": -52.64
+    "return_pct": -52.63
    },
    "trades": 6,
    "win_rate_pct": 50.0,
    "time_in_market_pct": 61.3,
-   "return_pct": -58.67
+   "return_pct": -58.66
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-26",
+   "until": "2026-12-27",
    "cagr_pct": -20.2,
    "max_dd_pct": 76.3,
    "mar": -0.26,
@@ -96,16 +96,16 @@
     "max_dd_pct": 72.5,
     "mar": 0.1,
     "sharpe": 0.42,
-    "return_pct": 31.59
+    "return_pct": 31.54
    },
    "trades": 13,
    "win_rate_pct": 53.8,
    "time_in_market_pct": 51.8,
-   "return_pct": -59.23
+   "return_pct": -59.24
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-26",
+   "until": "2026-12-27",
    "cagr_pct": -27.5,
    "max_dd_pct": 83.3,
    "mar": -0.33,
@@ -115,16 +115,16 @@
     "max_dd_pct": 74.0,
     "mar": -0.22,
     "sharpe": 0.09,
-    "return_pct": -58.05
+    "return_pct": -58.07
    },
    "trades": 16,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 55.8,
-   "return_pct": -79.82
+   "time_in_market_pct": 55.9,
+   "return_pct": -79.83
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-26",
+   "until": "2026-12-27",
    "cagr_pct": -20.9,
    "max_dd_pct": 91.7,
    "mar": -0.23,
@@ -134,7 +134,7 @@
     "max_dd_pct": 94.0,
     "mar": 0.09,
     "sharpe": 0.52,
-    "return_pct": 109.21
+    "return_pct": 109.14
    },
    "trades": 32,
    "win_rate_pct": 53.1,
