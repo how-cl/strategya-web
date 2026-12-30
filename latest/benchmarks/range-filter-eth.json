@@ -11,9 +11,9 @@
  "rule": "Long on the Range Filter buy signal (sampling period 100, multiplier 3); cash on its sell signal.",
  "credit": "Range Filter by DonovanWall, buy/sell version by guikroth: https://www.tradingview.com/script/J8GzFGfD-Range-Filter-Buy-and-Sell-5min-guikroth-version/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-29T00:05:00Z",
- "decision_bar": "2026-12-28",
- "valid_until_utc": "2026-12-30T00:45:00Z",
+ "generated_at_utc": "2026-12-30T00:05:00Z",
+ "decision_bar": "2026-12-29",
+ "valid_until_utc": "2026-12-31T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-08",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-28",
-   "until": "2026-12-28",
+   "since": "2026-06-29",
+   "until": "2026-12-29",
    "cagr_pct": 63.6,
    "max_dd_pct": 10.9,
    "mar": 5.81,
    "sharpe": 1.5,
    "hold": {
-    "cagr_pct": 0.3,
+    "cagr_pct": -9.1,
     "max_dd_pct": 52.1,
-    "mar": 0.01,
-    "sharpe": 0.29,
-    "return_pct": 0.17
+    "mar": -0.17,
+    "sharpe": 0.13,
+    "return_pct": -4.67
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -45,37 +45,37 @@
    "return_pct": 27.97
   },
   "1y": {
-   "since": "2025-12-28",
-   "until": "2026-12-28",
-   "cagr_pct": -3.7,
+   "since": "2025-12-29",
+   "until": "2026-12-29",
+   "cagr_pct": -3.3,
    "max_dd_pct": 36.8,
-   "mar": -0.1,
-   "sharpe": 0.08,
+   "mar": -0.09,
+   "sharpe": 0.09,
    "hold": {
-    "cagr_pct": -46.7,
+    "cagr_pct": -47.7,
     "max_dd_pct": 60.4,
-    "mar": -0.77,
-    "sharpe": -0.71,
-    "return_pct": -46.64
+    "mar": -0.79,
+    "sharpe": -0.74,
+    "return_pct": -47.66
    },
    "trades": 2,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 50.8,
-   "return_pct": -3.73
+   "time_in_market_pct": 50.5,
+   "return_pct": -3.31
   },
   "2y": {
-   "since": "2024-12-28",
-   "until": "2026-12-28",
+   "since": "2024-12-29",
+   "until": "2026-12-29",
    "cagr_pct": -11.6,
    "max_dd_pct": 62.2,
    "mar": -0.19,
    "sharpe": -0.14,
    "hold": {
-    "cagr_pct": -32.0,
+    "cagr_pct": -32.3,
     "max_dd_pct": 72.5,
-    "mar": -0.44,
-    "sharpe": -0.22,
-    "return_pct": -53.74
+    "mar": -0.45,
+    "sharpe": -0.23,
+    "return_pct": -54.19
    },
    "trades": 9,
    "win_rate_pct": 44.4,
@@ -84,17 +84,17 @@
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-28",
+   "until": "2026-12-29",
    "cagr_pct": -6.0,
    "max_dd_pct": 63.1,
    "mar": -0.1,
    "sharpe": 0.05,
    "hold": {
-    "cagr_pct": 7.0,
+    "cagr_pct": 6.4,
     "max_dd_pct": 72.5,
-    "mar": 0.1,
-    "sharpe": 0.42,
-    "return_pct": 31.19
+    "mar": 0.09,
+    "sharpe": 0.41,
+    "return_pct": 28.11
    },
    "trades": 22,
    "win_rate_pct": 40.9,
@@ -103,17 +103,17 @@
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-28",
+   "until": "2026-12-29",
    "cagr_pct": -13.5,
    "max_dd_pct": 64.9,
    "mar": -0.21,
    "sharpe": -0.16,
    "hold": {
-    "cagr_pct": -16.0,
+    "cagr_pct": -16.4,
     "max_dd_pct": 74.0,
     "mar": -0.22,
-    "sharpe": 0.09,
-    "return_pct": -58.18
+    "sharpe": 0.08,
+    "return_pct": -59.16
    },
    "trades": 25,
    "win_rate_pct": 36.0,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-28",
+   "until": "2026-12-29",
    "cagr_pct": 22.9,
    "max_dd_pct": 79.2,
    "mar": 0.29,
    "sharpe": 0.66,
    "hold": {
-    "cagr_pct": 8.5,
+    "cagr_pct": 8.2,
     "max_dd_pct": 94.0,
     "mar": 0.09,
     "sharpe": 0.52,
-    "return_pct": 108.57
+    "return_pct": 103.68
    },
    "trades": 49,
    "win_rate_pct": 42.9,
