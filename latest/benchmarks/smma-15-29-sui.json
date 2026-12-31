@@ -11,9 +11,9 @@
  "rule": "Long when four smoothed moving averages of hl2 (15, 19, 25, 29) line up bullish; cash on a bar where they line up bearish. A mixed bar changes nothing.",
  "credit": "Smoothed moving averages (SMMA, Wilder's RMA; public domain). The four-average recipe is widely published as open source.",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2026-12-30T00:05:00Z",
- "decision_bar": "2026-12-29",
- "valid_until_utc": "2026-12-31T00:45:00Z",
+ "generated_at_utc": "2026-12-31T00:05:00Z",
+ "decision_bar": "2026-12-30",
+ "valid_until_utc": "2027-01-01T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-11-14",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-29",
-   "until": "2026-12-29",
+   "since": "2026-06-30",
+   "until": "2026-12-30",
    "cagr_pct": -54.9,
    "max_dd_pct": 44.6,
    "mar": -1.23,
    "sharpe": -1.36,
    "hold": {
-    "cagr_pct": -38.9,
+    "cagr_pct": -35.2,
     "max_dd_pct": 58.3,
-    "mar": -0.67,
-    "sharpe": -0.23,
-    "return_pct": -21.89
+    "mar": -0.6,
+    "sharpe": -0.15,
+    "return_pct": -19.53
    },
    "trades": 1,
    "win_rate_pct": 0.0,
@@ -45,18 +45,18 @@
    "return_pct": -32.9
   },
   "1y": {
-   "since": "2025-12-29",
-   "until": "2026-12-29",
+   "since": "2025-12-30",
+   "until": "2026-12-30",
    "cagr_pct": -44.5,
    "max_dd_pct": 47.6,
    "mar": -0.94,
    "sharpe": -1.4,
    "hold": {
-    "cagr_pct": -61.9,
+    "cagr_pct": -61.3,
     "max_dd_pct": 72.3,
-    "mar": -0.86,
-    "sharpe": -0.77,
-    "return_pct": -61.88
+    "mar": -0.85,
+    "sharpe": -0.75,
+    "return_pct": -61.26
    },
    "trades": 2,
    "win_rate_pct": 0.0,
@@ -64,43 +64,43 @@
    "return_pct": -44.49
   },
   "2y": {
-   "since": "2024-12-29",
-   "until": "2026-12-29",
-   "cagr_pct": -46.3,
+   "since": "2024-12-30",
+   "until": "2026-12-30",
+   "cagr_pct": -46.8,
    "max_dd_pct": 77.6,
    "mar": -0.6,
-   "sharpe": -0.96,
+   "sharpe": -0.98,
    "hold": {
-    "cagr_pct": -63.4,
+    "cagr_pct": -63.6,
     "max_dd_pct": 90.0,
-    "mar": -0.7,
+    "mar": -0.71,
     "sharpe": -0.61,
-    "return_pct": -86.59
+    "return_pct": -86.71
    },
    "trades": 4,
    "win_rate_pct": 0.0,
-   "time_in_market_pct": 32.8,
-   "return_pct": -71.1
+   "time_in_market_pct": 32.7,
+   "return_pct": -71.71
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-29",
+   "until": "2026-12-30",
    "cagr_pct": 27.3,
    "max_dd_pct": 77.6,
    "mar": 0.35,
    "sharpe": 0.68,
    "hold": {
-    "cagr_pct": -22.6,
+    "cagr_pct": -22.3,
     "max_dd_pct": 90.0,
     "mar": -0.25,
     "sharpe": 0.24,
-    "return_pct": -60.84
+    "return_pct": -60.35
    },
    "trades": 6,
    "win_rate_pct": 33.3,
-   "time_in_market_pct": 37.8,
+   "time_in_market_pct": 37.7,
    "return_pct": 141.83
   }
  },
