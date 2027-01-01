@@ -11,15 +11,15 @@
  "rule": "Long when the MACD line crosses above its signal line; cash when it crosses below.",
  "credit": "MACD by Gerald Appel (public domain), TradingView default settings",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2026-12-31T00:05:00Z",
- "decision_bar": "2026-12-30",
- "valid_until_utc": "2027-01-01T00:45:00Z",
+ "generated_at_utc": "2027-01-01T00:05:00Z",
+ "decision_bar": "2026-12-31",
+ "valid_until_utc": "2027-01-02T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-09",
   "action": "HOLD",
   "entry_price": 1510.13,
-  "open_return_pct": 5.7
+  "open_return_pct": 5.93
  },
  "last_trade": {
   "entry_date": "2026-11-27",
@@ -29,103 +29,103 @@
  "kpis_by_window": {
   "6m": {
    "since": "2026-06-30",
-   "until": "2026-12-30",
-   "cagr_pct": -8.1,
+   "until": "2026-12-31",
+   "cagr_pct": -7.7,
    "max_dd_pct": 40.1,
-   "mar": -0.2,
-   "sharpe": -0.01,
+   "mar": -0.19,
+   "sharpe": -0.0,
    "hold": {
-    "cagr_pct": 3.1,
+    "cagr_pct": 3.5,
     "max_dd_pct": 52.1,
-    "mar": 0.06,
-    "sharpe": 0.34,
-    "return_pct": 1.54
+    "mar": 0.07,
+    "sharpe": 0.35,
+    "return_pct": 1.76
    },
    "trades": 5,
    "win_rate_pct": 60.0,
-   "time_in_market_pct": 46.2,
-   "return_pct": -4.16
+   "time_in_market_pct": 46.5,
+   "return_pct": -3.96
   },
   "1y": {
-   "since": "2025-12-30",
-   "until": "2026-12-30",
-   "cagr_pct": -9.5,
+   "since": "2025-12-31",
+   "until": "2026-12-31",
+   "cagr_pct": -9.2,
    "max_dd_pct": 40.1,
-   "mar": -0.24,
-   "sharpe": -0.03,
+   "mar": -0.23,
+   "sharpe": -0.02,
    "hold": {
-    "cagr_pct": -46.3,
+    "cagr_pct": -46.2,
     "max_dd_pct": 60.4,
     "mar": -0.77,
     "sharpe": -0.69,
-    "return_pct": -46.32
+    "return_pct": -46.17
    },
    "trades": 8,
    "win_rate_pct": 50.0,
    "time_in_market_pct": 48.9,
-   "return_pct": -9.49
+   "return_pct": -9.23
   },
   "2y": {
-   "since": "2024-12-30",
-   "until": "2026-12-30",
-   "cagr_pct": -25.3,
+   "since": "2024-12-31",
+   "until": "2026-12-31",
+   "cagr_pct": -25.2,
    "max_dd_pct": 60.9,
    "mar": -0.41,
    "sharpe": -0.38,
    "hold": {
-    "cagr_pct": -31.1,
+    "cagr_pct": -30.8,
     "max_dd_pct": 72.5,
-    "mar": -0.43,
-    "sharpe": -0.2,
-    "return_pct": -52.52
+    "mar": -0.42,
+    "sharpe": -0.19,
+    "return_pct": -52.08
    },
    "trades": 26,
    "win_rate_pct": 23.1,
-   "time_in_market_pct": 48.8,
-   "return_pct": -44.13
+   "time_in_market_pct": 49.0,
+   "return_pct": -44.01
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-30",
+   "until": "2026-12-31",
    "cagr_pct": 0.3,
    "max_dd_pct": 61.1,
-   "mar": 0.0,
+   "mar": 0.01,
    "sharpe": 0.22,
    "hold": {
     "cagr_pct": 7.4,
     "max_dd_pct": 72.5,
     "mar": 0.1,
     "sharpe": 0.43,
-    "return_pct": 32.98
+    "return_pct": 33.26
    },
    "trades": 54,
    "win_rate_pct": 33.3,
-   "time_in_market_pct": 49.5,
-   "return_pct": 1.12
+   "time_in_market_pct": 49.6,
+   "return_pct": 1.34
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-30",
+   "until": "2026-12-31",
    "cagr_pct": -5.4,
    "max_dd_pct": 61.1,
    "mar": -0.09,
    "sharpe": 0.11,
    "hold": {
-    "cagr_pct": -15.8,
+    "cagr_pct": -15.7,
     "max_dd_pct": 74.0,
     "mar": -0.21,
     "sharpe": 0.09,
-    "return_pct": -57.61
+    "return_pct": -57.52
    },
    "trades": 66,
    "win_rate_pct": 33.3,
    "time_in_market_pct": 50.2,
-   "return_pct": -24.23
+   "return_pct": -24.07
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-30",
-   "cagr_pct": 19.4,
+   "until": "2026-12-31",
+   "cagr_pct": 19.5,
    "max_dd_pct": 69.6,
    "mar": 0.28,
    "sharpe": 0.59,
@@ -134,12 +134,12 @@
     "max_dd_pct": 94.0,
     "mar": 0.09,
     "sharpe": 0.53,
-    "return_pct": 111.42
+    "return_pct": 111.87
    },
    "trades": 121,
    "win_rate_pct": 35.5,
    "time_in_market_pct": 51.6,
-   "return_pct": 393.72
+   "return_pct": 394.78
   }
  },
  "history": {
