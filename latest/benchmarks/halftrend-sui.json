@@ -11,15 +11,15 @@
  "rule": "Long when HalfTrend (amplitude 2, channel deviation 2) flips up; cash when it flips down.",
  "credit": "HalfTrend by everget (GPL-3.0): https://www.tradingview.com/script/U1SJ8ubc-HalfTrend-everget/",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-19",
   "action": "HOLD",
   "entry_price": 0.6104,
-  "open_return_pct": -9.93
+  "open_return_pct": -11.65
  },
  "last_trade": {
   "entry_date": "2026-09-20",
@@ -28,82 +28,82 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": -48.9,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": -50.8,
    "max_dd_pct": 34.7,
-   "mar": -1.41,
-   "sharpe": -1.05,
+   "mar": -1.46,
+   "sharpe": -1.12,
    "hold": {
-    "cagr_pct": -36.4,
+    "cagr_pct": -43.0,
     "max_dd_pct": 58.3,
-    "mar": -0.62,
-    "sharpe": -0.18,
-    "return_pct": -20.39
+    "mar": -0.74,
+    "sharpe": -0.32,
+    "return_pct": -24.64
    },
    "trades": 4,
    "win_rate_pct": 25.0,
-   "time_in_market_pct": 38.9,
-   "return_pct": -28.66
+   "time_in_market_pct": 39.5,
+   "return_pct": -30.03
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -37.3,
+   "since": "2026-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -38.5,
    "max_dd_pct": 51.3,
-   "mar": -0.73,
-   "sharpe": -0.65,
+   "mar": -0.75,
+   "sharpe": -0.69,
    "hold": {
-    "cagr_pct": -60.9,
+    "cagr_pct": -63.4,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.73,
-    "return_pct": -60.85
+    "mar": -0.88,
+    "sharpe": -0.82,
+    "return_pct": -63.37
    },
    "trades": 8,
    "win_rate_pct": 25.0,
-   "time_in_market_pct": 34.7,
-   "return_pct": -37.26
+   "time_in_market_pct": 35.0,
+   "return_pct": -38.46
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -45.2,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -45.7,
    "max_dd_pct": 77.6,
-   "mar": -0.58,
-   "sharpe": -0.74,
+   "mar": -0.59,
+   "sharpe": -0.75,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -64.5,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.61,
-    "return_pct": -86.66
+    "mar": -0.72,
+    "sharpe": -0.64,
+    "return_pct": -87.41
    },
    "trades": 17,
    "win_rate_pct": 23.5,
-   "time_in_market_pct": 38.3,
-   "return_pct": -69.91
+   "time_in_market_pct": 38.4,
+   "return_pct": -70.49
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-31",
-   "cagr_pct": 15.9,
+   "until": "2027-01-01",
+   "cagr_pct": 15.3,
    "max_dd_pct": 77.6,
    "mar": 0.2,
-   "sharpe": 0.55,
+   "sharpe": 0.54,
    "hold": {
-    "cagr_pct": -22.5,
+    "cagr_pct": -22.9,
     "max_dd_pct": 90.0,
     "mar": -0.25,
     "sharpe": 0.24,
-    "return_pct": -60.77
+    "return_pct": -61.52
    },
    "trades": 27,
    "win_rate_pct": 29.6,
-   "time_in_market_pct": 41.7,
-   "return_pct": 71.58
+   "time_in_market_pct": 41.8,
+   "return_pct": 68.3
   }
  },
  "history": {
@@ -136,14 +136,20 @@
      "rule_pct": -52.0,
      "hold_pct": -65.9,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -37.3,
+     "hold_pct": -60.8,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": 2025,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2024
   },
   "text": {
-   "en": "Since 2023 this rule closed 27 trades and won 8 (30%). A trade lasts about 3 weeks on average. Its best trade was +127% (December 2023 to February 2024) and its worst \u221228% (October 2025). Without its three best trades, the other 24 together lose 77%. Its worst streak was 7 losses in a row. In 2025 it returned \u221252%; buying and holding Sui returned \u221266%. In 2024 it returned +417%; buying and holding Sui returned +432%. It flips on short moves: it works in clean trends and piles up small losses when price goes nowhere.",
-   "es": "Desde 2023 esta regla cerr\u00f3 27 operaciones y gan\u00f3 en 8 (30\u00a0%). Una operaci\u00f3n dura en promedio unas 3 semanas. La mejor fue +127\u00a0% (diciembre de 2023 a febrero de 2024) y la peor \u221228\u00a0% (octubre de 2025). Sin sus tres mejores operaciones, las otras 24 juntas pierden 77\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2025 rindi\u00f3 \u221252\u00a0%; comprar y mantener Sui rindi\u00f3 \u221266\u00a0%. En 2024 rindi\u00f3 +417\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Cambia de lado con movimientos cortos: funciona en tendencias limpias y acumula p\u00e9rdidas chicas cuando el precio no avanza."
+   "en": "Since 2023 this rule closed 27 trades and won 8 (30%). A trade lasts about 3 weeks on average. Its best trade was +127% (December 2023 to February 2024) and its worst \u221228% (October 2025). Without its three best trades, the other 24 together lose 77%. Its worst streak was 7 losses in a row. In 2026 it returned \u221237%; buying and holding Sui returned \u221261%. In 2024 it returned +417%; buying and holding Sui returned +432%. It flips on short moves: it works in clean trends and piles up small losses when price goes nowhere.",
+   "es": "Desde 2023 esta regla cerr\u00f3 27 operaciones y gan\u00f3 en 8 (30\u00a0%). Una operaci\u00f3n dura en promedio unas 3 semanas. La mejor fue +127\u00a0% (diciembre de 2023 a febrero de 2024) y la peor \u221228\u00a0% (octubre de 2025). Sin sus tres mejores operaciones, las otras 24 juntas pierden 77\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2026 rindi\u00f3 \u221237\u00a0%; comprar y mantener Sui rindi\u00f3 \u221261\u00a0%. En 2024 rindi\u00f3 +417\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Cambia de lado con movimientos cortos: funciona en tendencias limpias y acumula p\u00e9rdidas chicas cuando el precio no avanza."
   }
  },
  "validation": {

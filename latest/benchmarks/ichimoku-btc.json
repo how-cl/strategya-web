@@ -11,9 +11,9 @@
  "rule": "Long when price closes above the cloud and Tenkan is above Kijun (9, 26, 52); cash when price closes below the cloud.",
  "credit": "Classic Ichimoku Kinko Hyo, 9 / 26 / 52, displacement 26",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-11-05",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
+   "since": "2026-07-01",
+   "until": "2027-01-01",
    "cagr_pct": 19.8,
    "max_dd_pct": 12.2,
    "mar": 1.62,
    "sharpe": 0.81,
    "hold": {
-    "cagr_pct": -28.9,
+    "cagr_pct": -37.5,
     "max_dd_pct": 50.3,
-    "mar": -0.57,
-    "sharpe": -0.42,
-    "return_pct": -15.76
+    "mar": -0.75,
+    "sharpe": -0.67,
+    "return_pct": -21.06
    },
    "trades": 1,
    "win_rate_pct": 100.0,
@@ -45,18 +45,18 @@
    "return_pct": 9.52
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
+   "since": "2026-01-01",
+   "until": "2027-01-01",
    "cagr_pct": -4.0,
    "max_dd_pct": 12.5,
    "mar": -0.32,
    "sharpe": -0.07,
    "hold": {
-    "cagr_pct": -43.7,
+    "cagr_pct": -46.7,
     "max_dd_pct": 55.6,
-    "mar": -0.79,
-    "sharpe": -0.91,
-    "return_pct": -43.66
+    "mar": -0.84,
+    "sharpe": -1.01,
+    "return_pct": -46.67
    },
    "trades": 3,
    "win_rate_pct": 33.3,
@@ -64,75 +64,75 @@
    "return_pct": -3.96
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": 1.5,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": 1.0,
    "max_dd_pct": 31.7,
-   "mar": 0.05,
-   "sharpe": 0.18,
+   "mar": 0.03,
+   "sharpe": 0.16,
    "hold": {
-    "cagr_pct": -27.4,
+    "cagr_pct": -29.2,
     "max_dd_pct": 65.4,
-    "mar": -0.42,
-    "sharpe": -0.47,
-    "return_pct": -47.23
+    "mar": -0.45,
+    "sharpe": -0.52,
+    "return_pct": -49.91
    },
    "trades": 6,
    "win_rate_pct": 33.3,
-   "time_in_market_pct": 41.5,
-   "return_pct": 3.11
+   "time_in_market_pct": 41.3,
+   "return_pct": 2.0
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-31",
+   "until": "2027-01-01",
    "cagr_pct": 21.3,
    "max_dd_pct": 34.6,
    "mar": 0.62,
    "sharpe": 0.75,
    "hold": {
-    "cagr_pct": 31.3,
+    "cagr_pct": 29.9,
     "max_dd_pct": 65.4,
-    "mar": 0.48,
-    "sharpe": 0.81,
-    "return_pct": 197.19
+    "mar": 0.46,
+    "sharpe": 0.79,
+    "return_pct": 185.14
    },
    "trades": 14,
    "win_rate_pct": 42.9,
-   "time_in_market_pct": 57.2,
+   "time_in_market_pct": 57.1,
    "return_pct": 116.56
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-31",
+   "until": "2027-01-01",
    "cagr_pct": 12.4,
    "max_dd_pct": 37.3,
    "mar": 0.33,
    "sharpe": 0.53,
    "hold": {
-    "cagr_pct": 0.7,
+    "cagr_pct": -0.1,
     "max_dd_pct": 66.9,
-    "mar": 0.01,
-    "sharpe": 0.27,
-    "return_pct": 3.48
+    "mar": -0.0,
+    "sharpe": 0.25,
+    "return_pct": -0.72
    },
    "trades": 16,
    "win_rate_pct": 37.5,
-   "time_in_market_pct": 47.3,
+   "time_in_market_pct": 47.2,
    "return_pct": 79.06
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-31",
+   "until": "2027-01-01",
    "cagr_pct": 33.7,
    "max_dd_pct": 51.1,
    "mar": 0.66,
    "sharpe": 0.91,
    "hold": {
-    "cagr_pct": 15.6,
+    "cagr_pct": 15.1,
     "max_dd_pct": 81.2,
     "mar": 0.19,
-    "sharpe": 0.55,
-    "return_pct": 269.08
+    "sharpe": 0.54,
+    "return_pct": 254.12
    },
    "trades": 28,
    "win_rate_pct": 39.3,
@@ -205,6 +205,12 @@
      "year": 2025,
      "rule_pct": 7.4,
      "hold_pct": -6.3,
+     "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -4.0,
+     "hold_pct": -43.7,
      "in_cash_all_year": false
     }
    ],

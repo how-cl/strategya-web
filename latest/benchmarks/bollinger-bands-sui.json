@@ -11,15 +11,15 @@
  "rule": "Long when the close crosses back above the lower band; cash when it crosses back below the upper band (default settings: 20-day SMA, 2 standard deviations).",
  "credit": "Bollinger Bands by John Bollinger; entry and exit rule of TradingView's built-in Bollinger Bands Strategy, long side only",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-11-15",
   "action": "HOLD",
   "entry_price": 0.7375,
-  "open_return_pct": -25.45
+  "open_return_pct": -26.87
  },
  "last_trade": {
   "entry_date": "2026-06-04",
@@ -28,82 +28,82 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": -25.6,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": -33.3,
    "max_dd_pct": 32.9,
-   "mar": -0.78,
-   "sharpe": -0.36,
+   "mar": -1.01,
+   "sharpe": -0.59,
    "hold": {
-    "cagr_pct": -36.4,
+    "cagr_pct": -43.0,
     "max_dd_pct": 58.3,
-    "mar": -0.62,
-    "sharpe": -0.18,
-    "return_pct": -20.39
+    "mar": -0.74,
+    "sharpe": -0.32,
+    "return_pct": -24.64
    },
    "trades": 0,
    "win_rate_pct": null,
    "time_in_market_pct": 55.1,
-   "return_pct": -13.84
+   "return_pct": -18.43
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -26.9,
+   "since": "2026-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -31.6,
    "max_dd_pct": 48.3,
-   "mar": -0.56,
-   "sharpe": -0.24,
+   "mar": -0.65,
+   "sharpe": -0.36,
    "hold": {
-    "cagr_pct": -60.9,
+    "cagr_pct": -63.4,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.73,
-    "return_pct": -60.85
+    "mar": -0.88,
+    "sharpe": -0.82,
+    "return_pct": -63.37
    },
    "trades": 3,
    "win_rate_pct": 33.3,
    "time_in_market_pct": 57.1,
-   "return_pct": -26.89
+   "return_pct": -31.59
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -33.4,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -34.0,
    "max_dd_pct": 72.8,
-   "mar": -0.46,
-   "sharpe": -0.14,
+   "mar": -0.47,
+   "sharpe": -0.16,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -64.5,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.61,
-    "return_pct": -86.66
+    "mar": -0.72,
+    "sharpe": -0.64,
+    "return_pct": -87.41
    },
    "trades": 8,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 64.4,
-   "return_pct": -55.63
+   "time_in_market_pct": 64.6,
+   "return_pct": -56.48
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-31",
-   "cagr_pct": -31.5,
+   "until": "2027-01-01",
+   "cagr_pct": -31.8,
    "max_dd_pct": 77.8,
-   "mar": -0.4,
+   "mar": -0.41,
    "sharpe": -0.19,
    "hold": {
-    "cagr_pct": -22.5,
+    "cagr_pct": -22.9,
     "max_dd_pct": 90.0,
     "mar": -0.25,
     "sharpe": 0.24,
-    "return_pct": -60.77
+    "return_pct": -61.52
    },
    "trades": 12,
    "win_rate_pct": 41.7,
    "time_in_market_pct": 52.7,
-   "return_pct": -74.99
+   "return_pct": -75.47
   }
  },
  "history": {
@@ -136,14 +136,20 @@
      "rule_pct": -39.3,
      "hold_pct": -65.9,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -26.9,
+     "hold_pct": -60.8,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": 2025,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2024
   },
   "text": {
-   "en": "Since 2023 this rule closed 12 trades and won 5 (42%). A trade lasts about 8 weeks on average. Its best trade was +76% (April 2025) and its worst \u221244% (September 2025 to January 2026). Without its three best trades, the other 9 together lose 86%. In 2025 it returned \u221239%; buying and holding Sui returned \u221266%. In 2024 it returned \u22127%; buying and holding Sui returned +432%. It buys dips and sells rallies, the opposite of the rest of the table: in a strongly trending asset it sells too early and buys falls that keep falling.",
-   "es": "Desde 2023 esta regla cerr\u00f3 12 operaciones y gan\u00f3 en 5 (42\u00a0%). Una operaci\u00f3n dura en promedio unas 8 semanas. La mejor fue +76\u00a0% (abril de 2025) y la peor \u221244\u00a0% (septiembre de 2025 a enero de 2026). Sin sus tres mejores operaciones, las otras 9 juntas pierden 86\u00a0%. En 2025 rindi\u00f3 \u221239\u00a0%; comprar y mantener Sui rindi\u00f3 \u221266\u00a0%. En 2024 rindi\u00f3 \u22127\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Compra las ca\u00eddas y vende las subidas, al rev\u00e9s que el resto de la tabla: en un activo con tendencia fuerte vende demasiado pronto y compra ca\u00eddas que siguen cayendo."
+   "en": "Since 2023 this rule closed 12 trades and won 5 (42%). A trade lasts about 8 weeks on average. Its best trade was +76% (April 2025) and its worst \u221244% (September 2025 to January 2026). Without its three best trades, the other 9 together lose 86%. In 2026 it returned \u221227%; buying and holding Sui returned \u221261%. In 2024 it returned \u22127%; buying and holding Sui returned +432%. It buys dips and sells rallies, the opposite of the rest of the table: in a strongly trending asset it sells too early and buys falls that keep falling.",
+   "es": "Desde 2023 esta regla cerr\u00f3 12 operaciones y gan\u00f3 en 5 (42\u00a0%). Una operaci\u00f3n dura en promedio unas 8 semanas. La mejor fue +76\u00a0% (abril de 2025) y la peor \u221244\u00a0% (septiembre de 2025 a enero de 2026). Sin sus tres mejores operaciones, las otras 9 juntas pierden 86\u00a0%. En 2026 rindi\u00f3 \u221227\u00a0%; comprar y mantener Sui rindi\u00f3 \u221261\u00a0%. En 2024 rindi\u00f3 \u22127\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Compra las ca\u00eddas y vende las subidas, al rev\u00e9s que el resto de la tabla: en un activo con tendencia fuerte vende demasiado pronto y compra ca\u00eddas que siguen cayendo."
   }
  },
  "validation": {

@@ -11,9 +11,9 @@
  "rule": "Long when the 14-day RSI crosses above 50; cash when it crosses below 50.",
  "credit": "RSI by J. Welles Wilder (public domain), read as a trend filter",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2020-08-11.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-10-08",
@@ -26,37 +26,37 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": 67.8,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": 51.9,
    "max_dd_pct": 17.7,
-   "mar": 3.84,
-   "sharpe": 1.49,
+   "mar": 2.94,
+   "sharpe": 1.26,
    "hold": {
-    "cagr_pct": -33.9,
+    "cagr_pct": -42.5,
     "max_dd_pct": 55.6,
-    "mar": -0.61,
-    "sharpe": -0.38,
-    "return_pct": -18.81
+    "mar": -0.76,
+    "sharpe": -0.62,
+    "return_pct": -24.31
    },
-   "trades": 7,
-   "win_rate_pct": 28.6,
-   "time_in_market_pct": 43.2,
-   "return_pct": 29.79
+   "trades": 6,
+   "win_rate_pct": 33.3,
+   "time_in_market_pct": 42.7,
+   "return_pct": 23.44
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
+   "since": "2026-01-01",
+   "until": "2027-01-01",
    "cagr_pct": 0.2,
    "max_dd_pct": 35.8,
    "mar": 0.01,
    "sharpe": 0.18,
    "hold": {
-    "cagr_pct": -52.0,
+    "cagr_pct": -53.8,
     "max_dd_pct": 63.0,
-    "mar": -0.83,
-    "sharpe": -0.83,
-    "return_pct": -52.02
+    "mar": -0.85,
+    "sharpe": -0.89,
+    "return_pct": -53.8
    },
    "trades": 18,
    "win_rate_pct": 27.8,
@@ -64,18 +64,18 @@
    "return_pct": 0.24
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
+   "since": "2025-01-01",
+   "until": "2027-01-01",
    "cagr_pct": -2.4,
    "max_dd_pct": 45.2,
    "mar": -0.05,
    "sharpe": 0.16,
    "hold": {
-    "cagr_pct": -43.8,
+    "cagr_pct": -45.1,
     "max_dd_pct": 79.3,
-    "mar": -0.55,
-    "sharpe": -0.38,
-    "return_pct": -68.41
+    "mar": -0.57,
+    "sharpe": -0.41,
+    "return_pct": -69.82
    },
    "trades": 34,
    "win_rate_pct": 29.4,
@@ -84,36 +84,36 @@
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": 70.7,
+   "until": "2027-01-01",
+   "cagr_pct": 70.6,
    "max_dd_pct": 45.2,
    "mar": 1.56,
    "sharpe": 1.17,
    "hold": {
-    "cagr_pct": 56.5,
+    "cagr_pct": 55.6,
     "max_dd_pct": 79.3,
-    "mar": 0.71,
-    "sharpe": 0.95,
-    "return_pct": 498.7
+    "mar": 0.7,
+    "sharpe": 0.94,
+    "return_pct": 486.89
    },
    "trades": 74,
    "win_rate_pct": 29.7,
-   "time_in_market_pct": 49.1,
+   "time_in_market_pct": 49.0,
    "return_pct": 747.35
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": 36.9,
+   "until": "2027-01-01",
+   "cagr_pct": 36.8,
    "max_dd_pct": 59.6,
    "mar": 0.62,
    "sharpe": 0.82,
    "hold": {
-    "cagr_pct": -19.7,
+    "cagr_pct": -20.0,
     "max_dd_pct": 94.6,
     "mar": -0.21,
     "sharpe": 0.22,
-    "return_pct": -66.6
+    "return_pct": -67.26
    },
    "trades": 93,
    "win_rate_pct": 24.7,
@@ -122,17 +122,17 @@
   },
   "full": {
    "since": "2020-08-11",
-   "until": "2026-12-31",
-   "cagr_pct": 112.7,
+   "until": "2027-01-01",
+   "cagr_pct": 112.6,
    "max_dd_pct": 67.3,
-   "mar": 1.68,
+   "mar": 1.67,
    "sharpe": 1.34,
    "hold": {
-    "cagr_pct": 57.4,
+    "cagr_pct": 56.9,
     "max_dd_pct": 96.3,
-    "mar": 0.6,
+    "mar": 0.59,
     "sharpe": 0.96,
-    "return_pct": 1713.25
+    "return_pct": 1677.47
    },
    "trades": 119,
    "win_rate_pct": 23.5,
@@ -188,14 +188,20 @@
      "rule_pct": -5.1,
      "hold_pct": -34.2,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": 0.2,
+     "hold_pct": -52.0,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": 2022,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2021
   },
   "text": {
-   "en": "Since 2020 this rule closed 119 trades and won 28 (24%). A trade lasts 9 days on average. Its best trade was +604% (January 2021 to March 2021) and its worst \u221221% (March 2025). Without its three best trades, the other 116 together still gain 2%. Its worst streak was 15 losses in a row. In 2022 it returned \u221243%; buying and holding Solana returned \u221294%. In 2021 it returned +4,222%; buying and holding Solana returned +11,178%. It trades a lot and wins about one trade in four: many small losses paid for by a few large gains.",
-   "es": "Desde 2020 esta regla cerr\u00f3 119 operaciones y gan\u00f3 en 28 (24\u00a0%). Una operaci\u00f3n dura en promedio 9 d\u00edas. La mejor fue +604\u00a0% (enero de 2021 a marzo de 2021) y la peor \u221221\u00a0% (marzo de 2025). Sin sus tres mejores operaciones, las otras 116 juntas igual ganan 2\u00a0%. Su peor racha fue de 15 p\u00e9rdidas seguidas. En 2022 rindi\u00f3 \u221243\u00a0%; comprar y mantener Solana rindi\u00f3 \u221294\u00a0%. En 2021 rindi\u00f3 +4.222\u00a0%; comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Opera mucho y gana en cerca de una de cada cuatro: muchas p\u00e9rdidas chicas pagadas por pocas ganancias grandes."
+   "en": "Since 2020 this rule closed 119 trades and won 28 (24%). A trade lasts 9 days on average. Its best trade was +604% (January 2021 to March 2021) and its worst \u221221% (March 2025). Without its three best trades, the other 116 together still gain 2%. Its worst streak was 15 losses in a row. In 2026 it returned 0%; buying and holding Solana returned \u221252%. In 2021 it returned +4,222%; buying and holding Solana returned +11,178%. It trades a lot and wins about one trade in four: many small losses paid for by a few large gains.",
+   "es": "Desde 2020 esta regla cerr\u00f3 119 operaciones y gan\u00f3 en 28 (24\u00a0%). Una operaci\u00f3n dura en promedio 9 d\u00edas. La mejor fue +604\u00a0% (enero de 2021 a marzo de 2021) y la peor \u221221\u00a0% (marzo de 2025). Sin sus tres mejores operaciones, las otras 116 juntas igual ganan 2\u00a0%. Su peor racha fue de 15 p\u00e9rdidas seguidas. En 2026 rindi\u00f3 0\u00a0%; comprar y mantener Solana rindi\u00f3 \u221252\u00a0%. En 2021 rindi\u00f3 +4.222\u00a0%; comprar y mantener Solana rindi\u00f3 +11.178\u00a0%. Opera mucho y gana en cerca de una de cada cuatro: muchas p\u00e9rdidas chicas pagadas por pocas ganancias grandes."
   }
  },
  "validation": {

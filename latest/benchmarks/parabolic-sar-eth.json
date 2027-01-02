@@ -11,15 +11,15 @@
  "rule": "Long when the SAR dots flip below the price; cash when they flip above (0.02, 0.02, 0.2).",
  "credit": "Parabolic SAR by J. Welles Wilder (public domain), TradingView default settings",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-01-01.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-18",
   "action": "HOLD",
   "entry_price": 1515.78,
-  "open_return_pct": 5.53
+  "open_return_pct": 2.28
  },
  "last_trade": {
   "entry_date": "2026-11-24",
@@ -28,118 +28,118 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": 29.3,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": 21.5,
    "max_dd_pct": 22.6,
-   "mar": 1.3,
-   "sharpe": 0.81,
+   "mar": 0.95,
+   "sharpe": 0.66,
    "hold": {
-    "cagr_pct": 3.5,
+    "cagr_pct": -7.2,
     "max_dd_pct": 52.1,
-    "mar": 0.07,
-    "sharpe": 0.35,
-    "return_pct": 1.76
+    "mar": -0.14,
+    "sharpe": 0.16,
+    "return_pct": -3.68
    },
    "trades": 7,
    "win_rate_pct": 28.6,
-   "time_in_market_pct": 58.9,
-   "return_pct": 13.82
+   "time_in_market_pct": 59.5,
+   "return_pct": 10.3
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -9.1,
+   "since": "2026-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -12.9,
    "max_dd_pct": 31.8,
-   "mar": -0.29,
-   "sharpe": -0.03,
+   "mar": -0.41,
+   "sharpe": -0.13,
    "hold": {
-    "cagr_pct": -46.2,
+    "cagr_pct": -48.4,
     "max_dd_pct": 60.4,
-    "mar": -0.77,
-    "sharpe": -0.69,
-    "return_pct": -46.17
+    "mar": -0.8,
+    "sharpe": -0.76,
+    "return_pct": -48.4
    },
    "trades": 14,
    "win_rate_pct": 28.6,
    "time_in_market_pct": 56.0,
-   "return_pct": -9.12
+   "return_pct": -12.88
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -30.6,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -31.7,
    "max_dd_pct": 60.2,
-   "mar": -0.51,
-   "sharpe": -0.63,
+   "mar": -0.53,
+   "sharpe": -0.67,
    "hold": {
-    "cagr_pct": -30.8,
+    "cagr_pct": -32.1,
     "max_dd_pct": 72.5,
-    "mar": -0.42,
-    "sharpe": -0.19,
-    "return_pct": -52.08
+    "mar": -0.44,
+    "sharpe": -0.22,
+    "return_pct": -53.87
    },
    "trades": 31,
    "win_rate_pct": 29.0,
-   "time_in_market_pct": 50.8,
-   "return_pct": -51.83
+   "time_in_market_pct": 50.9,
+   "return_pct": -53.32
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": -17.5,
+   "until": "2027-01-01",
+   "cagr_pct": -18.2,
    "max_dd_pct": 78.0,
-   "mar": -0.22,
-   "sharpe": -0.26,
+   "mar": -0.23,
+   "sharpe": -0.28,
    "hold": {
-    "cagr_pct": 7.4,
+    "cagr_pct": 6.6,
     "max_dd_pct": 72.5,
-    "mar": 0.1,
-    "sharpe": 0.43,
-    "return_pct": 33.26
+    "mar": 0.09,
+    "sharpe": 0.41,
+    "return_pct": 29.15
    },
    "trades": 62,
    "win_rate_pct": 32.3,
-   "time_in_market_pct": 50.9,
-   "return_pct": -53.69
+   "time_in_market_pct": 51.0,
+   "return_pct": -55.12
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": -22.5,
+   "until": "2027-01-01",
+   "cagr_pct": -23.0,
    "max_dd_pct": 78.0,
    "mar": -0.29,
-   "sharpe": -0.35,
+   "sharpe": -0.37,
    "hold": {
-    "cagr_pct": -15.7,
+    "cagr_pct": -16.3,
     "max_dd_pct": 74.0,
-    "mar": -0.21,
-    "sharpe": 0.09,
-    "return_pct": -57.52
+    "mar": -0.22,
+    "sharpe": 0.08,
+    "return_pct": -58.83
    },
    "trades": 77,
    "win_rate_pct": 31.2,
-   "time_in_market_pct": 48.8,
-   "return_pct": -71.99
+   "time_in_market_pct": 48.9,
+   "return_pct": -72.86
   },
   "full": {
    "since": "2018-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": 5.8,
+   "until": "2027-01-01",
+   "cagr_pct": 5.4,
    "max_dd_pct": 82.5,
    "mar": 0.07,
    "sharpe": 0.38,
    "hold": {
-    "cagr_pct": 8.7,
+    "cagr_pct": 8.3,
     "max_dd_pct": 94.0,
     "mar": 0.09,
-    "sharpe": 0.53,
-    "return_pct": 111.87
+    "sharpe": 0.52,
+    "return_pct": 105.34
    },
    "trades": 128,
    "win_rate_pct": 37.5,
    "time_in_market_pct": 50.3,
-   "return_pct": 65.92
+   "return_pct": 60.81
   }
  },
  "history": {
@@ -208,14 +208,20 @@
      "rule_pct": -47.0,
      "hold_pct": -11.0,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -9.1,
+     "hold_pct": -46.2,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": 2022,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2020
   },
   "text": {
-   "en": "Since 2018 this rule closed 128 trades and won 48 (38%). A trade lasts 13 days on average. Its best trade was +59% (April 2021 to May 2021) and its worst \u221226% (January 2018 to February 2018). Without its three best trades, the other 125 together lose 60%. Its worst streak was 7 losses in a row. In 2022 it returned \u221240%; buying and holding Ethereum returned \u221268%. In 2020 it returned +248%; buying and holding Ethereum returned +470%. Its line moves closer to price every day: it takes you out quickly and therefore switches sides many times.",
-   "es": "Desde 2018 esta regla cerr\u00f3 128 operaciones y gan\u00f3 en 48 (38\u00a0%). Una operaci\u00f3n dura en promedio 13 d\u00edas. La mejor fue +59\u00a0% (abril de 2021 a mayo de 2021) y la peor \u221226\u00a0% (enero de 2018 a febrero de 2018). Sin sus tres mejores operaciones, las otras 125 juntas pierden 60\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2022 rindi\u00f3 \u221240\u00a0%; comprar y mantener Ethereum rindi\u00f3 \u221268\u00a0%. En 2020 rindi\u00f3 +248\u00a0%; comprar y mantener Ethereum rindi\u00f3 +470\u00a0%. Su l\u00ednea se acerca al precio cada d\u00eda: saca r\u00e1pido de la operaci\u00f3n y por eso cambia de lado muchas veces."
+   "en": "Since 2018 this rule closed 128 trades and won 48 (38%). A trade lasts 13 days on average. Its best trade was +59% (April 2021 to May 2021) and its worst \u221226% (January 2018 to February 2018). Without its three best trades, the other 125 together lose 60%. Its worst streak was 7 losses in a row. In 2026 it returned \u22129%; buying and holding Ethereum returned \u221246%. In 2020 it returned +248%; buying and holding Ethereum returned +470%. Its line moves closer to price every day: it takes you out quickly and therefore switches sides many times.",
+   "es": "Desde 2018 esta regla cerr\u00f3 128 operaciones y gan\u00f3 en 48 (38\u00a0%). Una operaci\u00f3n dura en promedio 13 d\u00edas. La mejor fue +59\u00a0% (abril de 2021 a mayo de 2021) y la peor \u221226\u00a0% (enero de 2018 a febrero de 2018). Sin sus tres mejores operaciones, las otras 125 juntas pierden 60\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2026 rindi\u00f3 \u22129\u00a0%; comprar y mantener Ethereum rindi\u00f3 \u221246\u00a0%. En 2020 rindi\u00f3 +248\u00a0%; comprar y mantener Ethereum rindi\u00f3 +470\u00a0%. Su l\u00ednea se acerca al precio cada d\u00eda: saca r\u00e1pido de la operaci\u00f3n y por eso cambia de lado muchas veces."
   }
  },
  "validation": {

@@ -11,15 +11,15 @@
  "rule": "Long when the Crypto Fear & Greed Index reads Extreme Fear (25 or below); cash when it reads Extreme Greed (76 or above). The index is published once a day; the rule uses the value already published at each daily close.",
  "credit": "Crypto Fear & Greed Index by Alternative.me, used with attribution: https://alternative.me/crypto/fear-and-greed-index/ (not a TradingView script: this rule is not cross-checked against TradingView)",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2018-02-01.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-11-07",
   "action": "HOLD",
   "entry_price": 75867.58,
-  "open_return_pct": -34.91
+  "open_return_pct": -37.55
  },
  "last_trade": {
   "entry_date": "2025-10-13",
@@ -28,118 +28,118 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": -8.7,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": -19.7,
    "max_dd_pct": 43.6,
-   "mar": -0.2,
-   "sharpe": 0.05,
+   "mar": -0.45,
+   "sharpe": -0.21,
    "hold": {
-    "cagr_pct": -28.9,
+    "cagr_pct": -37.5,
     "max_dd_pct": 50.3,
-    "mar": -0.57,
-    "sharpe": -0.42,
-    "return_pct": -15.76
+    "mar": -0.75,
+    "sharpe": -0.67,
+    "return_pct": -21.06
    },
    "trades": 0,
    "win_rate_pct": null,
    "time_in_market_pct": 75.1,
-   "return_pct": -4.47
+   "return_pct": -10.48
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -36.1,
+   "since": "2026-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -39.5,
    "max_dd_pct": 49.6,
-   "mar": -0.73,
-   "sharpe": -0.68,
+   "mar": -0.8,
+   "sharpe": -0.79,
    "hold": {
-    "cagr_pct": -43.7,
+    "cagr_pct": -46.7,
     "max_dd_pct": 55.6,
-    "mar": -0.79,
-    "sharpe": -0.91,
-    "return_pct": -43.66
+    "mar": -0.84,
+    "sharpe": -1.01,
+    "return_pct": -46.67
    },
    "trades": 0,
    "win_rate_pct": null,
    "time_in_market_pct": 87.4,
-   "return_pct": -36.11
+   "return_pct": -39.52
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -23.3,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -24.9,
    "max_dd_pct": 59.3,
-   "mar": -0.39,
-   "sharpe": -0.44,
+   "mar": -0.42,
+   "sharpe": -0.48,
    "hold": {
-    "cagr_pct": -27.4,
+    "cagr_pct": -29.2,
     "max_dd_pct": 65.4,
-    "mar": -0.42,
-    "sharpe": -0.47,
-    "return_pct": -47.23
+    "mar": -0.45,
+    "sharpe": -0.52,
+    "return_pct": -49.91
    },
    "trades": 2,
    "win_rate_pct": 50.0,
-   "time_in_market_pct": 66.5,
-   "return_pct": -41.22
+   "time_in_market_pct": 66.6,
+   "return_pct": -43.61
   },
   "since_2023": {
    "since": "2023-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": 19.4,
+   "until": "2027-01-01",
+   "cagr_pct": 18.2,
    "max_dd_pct": 59.3,
-   "mar": 0.33,
-   "sharpe": 0.65,
+   "mar": 0.31,
+   "sharpe": 0.62,
    "hold": {
-    "cagr_pct": 31.3,
+    "cagr_pct": 29.9,
     "max_dd_pct": 65.4,
-    "mar": 0.48,
-    "sharpe": 0.81,
-    "return_pct": 197.19
+    "mar": 0.46,
+    "sharpe": 0.79,
+    "return_pct": 185.14
    },
    "trades": 3,
    "win_rate_pct": 66.7,
    "time_in_market_pct": 66.4,
-   "return_pct": 103.22
+   "return_pct": 94.98
   },
   "since_2022": {
    "since": "2022-01-01",
-   "until": "2026-12-31",
-   "cagr_pct": -6.7,
+   "until": "2027-01-01",
+   "cagr_pct": -7.5,
    "max_dd_pct": 66.9,
-   "mar": -0.1,
-   "sharpe": 0.08,
+   "mar": -0.11,
+   "sharpe": 0.06,
    "hold": {
-    "cagr_pct": 0.7,
+    "cagr_pct": -0.1,
     "max_dd_pct": 66.9,
-    "mar": 0.01,
-    "sharpe": 0.27,
-    "return_pct": 3.48
+    "mar": -0.0,
+    "sharpe": 0.25,
+    "return_pct": -0.72
    },
    "trades": 3,
    "win_rate_pct": 66.7,
    "time_in_market_pct": 73.1,
-   "return_pct": -29.24
+   "return_pct": -32.11
   },
   "full": {
    "since": "2018-02-01",
-   "until": "2026-12-31",
-   "cagr_pct": -5.3,
+   "until": "2027-01-01",
+   "cagr_pct": -5.7,
    "max_dd_pct": 77.8,
    "mar": -0.07,
-   "sharpe": 0.17,
+   "sharpe": 0.16,
    "hold": {
-    "cagr_pct": 20.7,
+    "cagr_pct": 20.1,
     "max_dd_pct": 76.6,
-    "mar": 0.27,
-    "sharpe": 0.62,
-    "return_pct": 435.34
+    "mar": 0.26,
+    "sharpe": 0.61,
+    "return_pct": 413.64
    },
    "trades": 8,
    "win_rate_pct": 62.5,
    "time_in_market_pct": 71.1,
-   "return_pct": -38.51
+   "return_pct": -41.01
   }
  },
  "history": {
@@ -202,14 +202,20 @@
      "rule_pct": -8.0,
      "hold_pct": -6.3,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -36.1,
+     "hold_pct": -43.7,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": null,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2020
   },
   "text": {
-   "en": "Since 2018 this rule closed 8 trades and won 5 (63%). A trade lasts about 9 months on average. Its best trade was +25% (July 2024 to October 2024) and its worst \u221225% (October 2025 to September 2026). Without its three best trades, the other 5 together lose 49%. In 2020 it returned +51%; buying and holding Bitcoin returned +302%. It buys fear and sells euphoria, the opposite of a trend rule: in long rallies it sells early and waits months for a fear that does not come.",
-   "es": "Desde 2018 esta regla cerr\u00f3 8 operaciones y gan\u00f3 en 5 (63\u00a0%). Una operaci\u00f3n dura en promedio unos 9 meses. La mejor fue +25\u00a0% (julio de 2024 a octubre de 2024) y la peor \u221225\u00a0% (octubre de 2025 a septiembre de 2026). Sin sus tres mejores operaciones, las otras 5 juntas pierden 49\u00a0%. En 2020 rindi\u00f3 +51\u00a0%; comprar y mantener Bitcoin rindi\u00f3 +302\u00a0%. Compra con miedo y vende con euforia, al rev\u00e9s que una regla de tendencia: en las subidas largas vende temprano y espera meses un miedo que no llega."
+   "en": "Since 2018 this rule closed 8 trades and won 5 (63%). A trade lasts about 9 months on average. Its best trade was +25% (July 2024 to October 2024) and its worst \u221225% (October 2025 to September 2026). Without its three best trades, the other 5 together lose 49%. In 2026 it returned \u221236%; buying and holding Bitcoin returned \u221244%. In 2020 it returned +51%; buying and holding Bitcoin returned +302%. It buys fear and sells euphoria, the opposite of a trend rule: in long rallies it sells early and waits months for a fear that does not come.",
+   "es": "Desde 2018 esta regla cerr\u00f3 8 operaciones y gan\u00f3 en 5 (63\u00a0%). Una operaci\u00f3n dura en promedio unos 9 meses. La mejor fue +25\u00a0% (julio de 2024 a octubre de 2024) y la peor \u221225\u00a0% (octubre de 2025 a septiembre de 2026). Sin sus tres mejores operaciones, las otras 5 juntas pierden 49\u00a0%. En 2026 rindi\u00f3 \u221236\u00a0%; comprar y mantener Bitcoin rindi\u00f3 \u221244\u00a0%. En 2020 rindi\u00f3 +51\u00a0%; comprar y mantener Bitcoin rindi\u00f3 +302\u00a0%. Compra con miedo y vende con euforia, al rev\u00e9s que una regla de tendencia: en las subidas largas vende temprano y espera meses un miedo que no llega."
   }
  },
  "validation": null,

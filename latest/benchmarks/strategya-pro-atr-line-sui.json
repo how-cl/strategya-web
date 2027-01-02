@@ -11,9 +11,9 @@
  "rule": "Long when the price closes above our volatility line; cash when it closes below it.",
  "credit": "Free indicator by Strategya.pro",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "cash",
   "since": "2026-12-21",
@@ -26,18 +26,18 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
+   "since": "2026-07-01",
+   "until": "2027-01-01",
    "cagr_pct": 0.9,
    "max_dd_pct": 18.0,
    "mar": 0.05,
    "sharpe": 0.24,
    "hold": {
-    "cagr_pct": -36.4,
+    "cagr_pct": -43.0,
     "max_dd_pct": 58.3,
-    "mar": -0.62,
-    "sharpe": -0.18,
-    "return_pct": -20.39
+    "mar": -0.74,
+    "sharpe": -0.32,
+    "return_pct": -24.64
    },
    "trades": 7,
    "win_rate_pct": 28.6,
@@ -45,18 +45,18 @@
    "return_pct": 0.47
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
+   "since": "2026-01-01",
+   "until": "2027-01-01",
    "cagr_pct": -1.9,
    "max_dd_pct": 29.3,
    "mar": -0.06,
    "sharpe": 0.2,
    "hold": {
-    "cagr_pct": -60.9,
+    "cagr_pct": -63.4,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.73,
-    "return_pct": -60.85
+    "mar": -0.88,
+    "sharpe": -0.82,
+    "return_pct": -63.37
    },
    "trades": 14,
    "win_rate_pct": 28.6,
@@ -64,43 +64,43 @@
    "return_pct": -1.9
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -45.2,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -46.3,
    "max_dd_pct": 79.4,
-   "mar": -0.57,
-   "sharpe": -0.82,
+   "mar": -0.58,
+   "sharpe": -0.86,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -64.5,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.61,
-    "return_pct": -86.66
+    "mar": -0.72,
+    "sharpe": -0.64,
+    "return_pct": -87.41
    },
    "trades": 34,
    "win_rate_pct": 20.6,
-   "time_in_market_pct": 36.4,
-   "return_pct": -69.96
+   "time_in_market_pct": 36.3,
+   "return_pct": -71.1
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-31",
+   "until": "2027-01-01",
    "cagr_pct": -8.2,
    "max_dd_pct": 79.4,
    "mar": -0.1,
    "sharpe": 0.2,
    "hold": {
-    "cagr_pct": -22.5,
+    "cagr_pct": -22.9,
     "max_dd_pct": 90.0,
     "mar": -0.25,
     "sharpe": 0.24,
-    "return_pct": -60.77
+    "return_pct": -61.52
    },
    "trades": 47,
    "win_rate_pct": 25.5,
-   "time_in_market_pct": 45.8,
+   "time_in_market_pct": 45.7,
    "return_pct": -26.83
   }
  },
@@ -134,14 +134,20 @@
      "rule_pct": -69.4,
      "hold_pct": -65.9,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": -1.9,
+     "hold_pct": -60.8,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": null,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2024
   },
   "text": {
-   "en": "Since 2023 this rule closed 47 trades and won 12 (26%). A trade lasts 13 days on average. Its best trade was +131% (October 2024 to January 2025) and its worst \u221224% (June 2023 to July 2023). Without its three best trades, the other 44 together lose 89%. Its worst streak was 7 losses in a row. In 2024 it returned +217%; buying and holding Sui returned +432%. It follows price closely: it switches sides often and pays more commission than a slow rule.",
-   "es": "Desde 2023 esta regla cerr\u00f3 47 operaciones y gan\u00f3 en 12 (26\u00a0%). Una operaci\u00f3n dura en promedio 13 d\u00edas. La mejor fue +131\u00a0% (octubre de 2024 a enero de 2025) y la peor \u221224\u00a0% (junio de 2023 a julio de 2023). Sin sus tres mejores operaciones, las otras 44 juntas pierden 89\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2024 rindi\u00f3 +217\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Sigue el precio de cerca: cambia de lado a menudo y paga m\u00e1s comisiones que una regla lenta."
+   "en": "Since 2023 this rule closed 47 trades and won 12 (26%). A trade lasts 13 days on average. Its best trade was +131% (October 2024 to January 2025) and its worst \u221224% (June 2023 to July 2023). Without its three best trades, the other 44 together lose 89%. Its worst streak was 7 losses in a row. In 2026 it returned \u22122%; buying and holding Sui returned \u221261%. In 2024 it returned +217%; buying and holding Sui returned +432%. It follows price closely: it switches sides often and pays more commission than a slow rule.",
+   "es": "Desde 2023 esta regla cerr\u00f3 47 operaciones y gan\u00f3 en 12 (26\u00a0%). Una operaci\u00f3n dura en promedio 13 d\u00edas. La mejor fue +131\u00a0% (octubre de 2024 a enero de 2025) y la peor \u221224\u00a0% (junio de 2023 a julio de 2023). Sin sus tres mejores operaciones, las otras 44 juntas pierden 89\u00a0%. Su peor racha fue de 7 p\u00e9rdidas seguidas. En 2026 rindi\u00f3 \u22122\u00a0%; comprar y mantener Sui rindi\u00f3 \u221261\u00a0%. En 2024 rindi\u00f3 +217\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Sigue el precio de cerca: cambia de lado a menudo y paga m\u00e1s comisiones que una regla lenta."
   }
  },
  "validation": {

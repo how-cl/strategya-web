@@ -11,15 +11,15 @@
  "rule": "Long when the SAR dots flip below the price; cash when they flip above (0.02, 0.02, 0.2).",
  "credit": "Parabolic SAR by J. Welles Wilder (public domain), TradingView default settings",
  "conditions": "Long only, 100% of equity, 0.1% commission per side, no slippage, fills at next open, default settings, trading from 2023-05-03.",
- "generated_at_utc": "2027-01-01T00:05:00Z",
- "decision_bar": "2026-12-31",
- "valid_until_utc": "2027-01-02T00:45:00Z",
+ "generated_at_utc": "2027-01-02T00:05:00Z",
+ "decision_bar": "2027-01-01",
+ "valid_until_utc": "2027-01-03T00:45:00Z",
  "position": {
   "state": "long",
   "since": "2026-12-19",
   "action": "HOLD",
   "entry_price": 0.6104,
-  "open_return_pct": -9.93
+  "open_return_pct": -11.65
  },
  "last_trade": {
   "entry_date": "2026-12-02",
@@ -28,82 +28,82 @@
  },
  "kpis_by_window": {
   "6m": {
-   "since": "2026-06-30",
-   "until": "2026-12-31",
-   "cagr_pct": 18.1,
-   "max_dd_pct": 27.5,
-   "mar": 0.66,
-   "sharpe": 0.56,
+   "since": "2026-07-01",
+   "until": "2027-01-01",
+   "cagr_pct": 13.6,
+   "max_dd_pct": 28.8,
+   "mar": 0.47,
+   "sharpe": 0.49,
    "hold": {
-    "cagr_pct": -36.4,
+    "cagr_pct": -43.0,
     "max_dd_pct": 58.3,
-    "mar": -0.62,
-    "sharpe": -0.18,
-    "return_pct": -20.39
+    "mar": -0.74,
+    "sharpe": -0.32,
+    "return_pct": -24.64
    },
    "trades": 8,
    "win_rate_pct": 37.5,
-   "time_in_market_pct": 31.9,
-   "return_pct": 8.73
+   "time_in_market_pct": 32.4,
+   "return_pct": 6.65
   },
   "1y": {
-   "since": "2025-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": 38.1,
-   "max_dd_pct": 28.7,
-   "mar": 1.33,
-   "sharpe": 0.83,
+   "since": "2026-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": 29.2,
+   "max_dd_pct": 28.8,
+   "mar": 1.01,
+   "sharpe": 0.72,
    "hold": {
-    "cagr_pct": -60.9,
+    "cagr_pct": -63.4,
     "max_dd_pct": 72.3,
-    "mar": -0.84,
-    "sharpe": -0.73,
-    "return_pct": -60.85
+    "mar": -0.88,
+    "sharpe": -0.82,
+    "return_pct": -63.37
    },
    "trades": 13,
    "win_rate_pct": 38.5,
    "time_in_market_pct": 38.5,
-   "return_pct": 38.04
+   "return_pct": 29.17
   },
   "2y": {
-   "since": "2024-12-31",
-   "until": "2026-12-31",
-   "cagr_pct": -10.1,
+   "since": "2025-01-01",
+   "until": "2027-01-01",
+   "cagr_pct": -11.0,
    "max_dd_pct": 59.7,
-   "mar": -0.17,
-   "sharpe": 0.14,
+   "mar": -0.18,
+   "sharpe": 0.12,
    "hold": {
-    "cagr_pct": -63.5,
+    "cagr_pct": -64.5,
     "max_dd_pct": 90.0,
-    "mar": -0.71,
-    "sharpe": -0.61,
-    "return_pct": -86.66
+    "mar": -0.72,
+    "sharpe": -0.64,
+    "return_pct": -87.41
    },
    "trades": 26,
    "win_rate_pct": 30.8,
-   "time_in_market_pct": 41.9,
-   "return_pct": -19.15
+   "time_in_market_pct": 42.0,
+   "return_pct": -20.69
   },
   "since_2023": null,
   "since_2022": null,
   "full": {
    "since": "2023-05-03",
-   "until": "2026-12-31",
-   "cagr_pct": 25.2,
+   "until": "2027-01-01",
+   "cagr_pct": 24.5,
    "max_dd_pct": 59.7,
-   "mar": 0.42,
-   "sharpe": 0.66,
+   "mar": 0.41,
+   "sharpe": 0.65,
    "hold": {
-    "cagr_pct": -22.5,
+    "cagr_pct": -22.9,
     "max_dd_pct": 90.0,
     "mar": -0.25,
     "sharpe": 0.24,
-    "return_pct": -60.77
+    "return_pct": -61.52
    },
    "trades": 55,
    "win_rate_pct": 38.2,
-   "time_in_market_pct": 45.0,
-   "return_pct": 127.88
+   "time_in_market_pct": 45.1,
+   "return_pct": 123.53
   }
  },
  "history": {
@@ -136,14 +136,20 @@
      "rule_pct": -41.4,
      "hold_pct": -65.9,
      "in_cash_all_year": false
+    },
+    {
+     "year": 2026,
+     "rule_pct": 38.0,
+     "hold_pct": -60.8,
+     "in_cash_all_year": false
     }
    ],
-   "best_year_vs_hold": 2025,
+   "best_year_vs_hold": 2026,
    "worst_year_vs_hold": 2024
   },
   "text": {
-   "en": "Since 2023 this rule closed 55 trades and won 21 (38%). A trade lasts 11 days on average. Its best trade was +77% (September 2024 to October 2024) and its worst \u221228% (October 2025). Without its three best trades, the other 52 together lose 40%. Its worst streak was 5 losses in a row. In 2025 it returned \u221241%; buying and holding Sui returned \u221266%. In 2024 it returned +195%; buying and holding Sui returned +432%. Its line moves closer to price every day: it takes you out quickly and therefore switches sides many times.",
-   "es": "Desde 2023 esta regla cerr\u00f3 55 operaciones y gan\u00f3 en 21 (38\u00a0%). Una operaci\u00f3n dura en promedio 11 d\u00edas. La mejor fue +77\u00a0% (septiembre de 2024 a octubre de 2024) y la peor \u221228\u00a0% (octubre de 2025). Sin sus tres mejores operaciones, las otras 52 juntas pierden 40\u00a0%. Su peor racha fue de 5 p\u00e9rdidas seguidas. En 2025 rindi\u00f3 \u221241\u00a0%; comprar y mantener Sui rindi\u00f3 \u221266\u00a0%. En 2024 rindi\u00f3 +195\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Su l\u00ednea se acerca al precio cada d\u00eda: saca r\u00e1pido de la operaci\u00f3n y por eso cambia de lado muchas veces."
+   "en": "Since 2023 this rule closed 55 trades and won 21 (38%). A trade lasts 11 days on average. Its best trade was +77% (September 2024 to October 2024) and its worst \u221228% (October 2025). Without its three best trades, the other 52 together lose 40%. Its worst streak was 5 losses in a row. In 2026 it returned +38%; buying and holding Sui returned \u221261%. In 2024 it returned +195%; buying and holding Sui returned +432%. Its line moves closer to price every day: it takes you out quickly and therefore switches sides many times.",
+   "es": "Desde 2023 esta regla cerr\u00f3 55 operaciones y gan\u00f3 en 21 (38\u00a0%). Una operaci\u00f3n dura en promedio 11 d\u00edas. La mejor fue +77\u00a0% (septiembre de 2024 a octubre de 2024) y la peor \u221228\u00a0% (octubre de 2025). Sin sus tres mejores operaciones, las otras 52 juntas pierden 40\u00a0%. Su peor racha fue de 5 p\u00e9rdidas seguidas. En 2026 rindi\u00f3 +38\u00a0%; comprar y mantener Sui rindi\u00f3 \u221261\u00a0%. En 2024 rindi\u00f3 +195\u00a0%; comprar y mantener Sui rindi\u00f3 +432\u00a0%. Su l\u00ednea se acerca al precio cada d\u00eda: saca r\u00e1pido de la operaci\u00f3n y por eso cambia de lado muchas veces."
   }
  },
  "validation": {
